@@ -1126,599 +1126,600 @@ Karyotyping By High Resolution Banding HRB-G-Banding Karyotyping Blood,Lab Atoms
 KCT Kaolin Clotting Time,Lab Atoms,3380,1399,All,KCT Kaolin Clotting Time (1):KCT Kaolin Clotting Time
 Kennedy Disease (CAG Repeats),Lab Atoms,15940,11368,All,Kennedy Disease (CAG Repeats) (1):Kennedy Disease (CAG Repeats)
 Ketamine Urine,Lab Atoms,780,728,All,Ketamine Urine (1):Ketamine Urine
-Kidney Function Test (KFT),Organ Health,900,216,All,"Kidney Function Test (KFT) (10):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR"
-Kidney Function Test Advance(P),Organ Health,1330,316,All,"Kidney Function Test Advance (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR"
-KOH MOUNT FUNGUS,Lab Atoms,300,181,All,KOH MOUNT FUNGUS (1):KOH MOUNT FUNGUS
-KRAS Mutation Detection Codon 12/13 Tissue,Lab Atoms,20250,6272,All,KRAS Mutation Detection Codon 12/13 Tissue (1):KRAS Mutation Detection Codon 12/13 Tissue
-Lactate CSF,Lab Atoms,2840,1119,All,Lactate CSF (1):Lactate CSF
-Lactate Plasma,Lab Atoms,1670,882,All,Lactate Plasma (1):Lactate Plasma
-Lambda Light Chains By Flow Cytometry,Lab Atoms,7290,4404,All,Lambda Light Chains By Flow Cytometry (1):Lambda Light Chains By Flow Cytometry
-Lamotrigine Level,Lab Atoms,10980,8036,All,Lamotrigine Level (1):Lamotrigine Level
-LAP Score Leucocyte Alkaline Phosphatase,Lab Atoms,1490,1233,All,LAP Score Leucocyte Alkaline Phosphatase (1):LAP Score Leucocyte Alkaline Phosphatase
-LC 1 Antibody Liver Cytosolic Antigen Type-1,Lab Atoms,4670,2927,All,LC 1 Antibody Liver Cytosolic Antigen Type-1 (1):LC 1 Antibody Liver Cytosolic Antigen Type-1
-LD bodies Leishmania Dodovani bodies Blood,Lab Atoms,1500,1008,All,LD bodies Leishmania Dodovani bodies Blood (1):LD bodies Leishmania Dodovani bodies Blood
-LD bodies Leishmania Dodovani bodies Bone Marrow,Lab Atoms,2570,1008,All,LD bodies Leishmania Dodovani bodies Bone Marrow (1):LD bodies Leishmania Dodovani bodies Bone Marrow
-LD Leigh'S Disease,Lab Atoms,40180,28420,All,LD Leigh'S Disease (1):LD Leigh'S Disease
-LDH Body Fluid,Lab Atoms,651,426,All,LDH Body Fluid (1):LDH Body Fluid
-LDH Isoenzymes Gel Electrophoresis Serum,Lab Atoms,12420,4182,All,LDH Isoenzymes Gel Electrophoresis Serum (1):LDH Isoenzymes Gel Electrophoresis Serum
-LDH Lactate Dehydrogenase Ascitic Fluid,Lab Atoms,1220,426,All,LDH Lactate Dehydrogenase Ascitic Fluid (1):LDH Lactate Dehydrogenase Ascitic Fluid
-LDH Lactate Dehydrogenase Peritoneal Fluid,Lab Atoms,1220,426,All,LDH Lactate Dehydrogenase Peritoneal Fluid (1):LDH Lactate Dehydrogenase Peritoneal Fluid
-LDH Lactate Dehydrogenase Pleural Fluid,Lab Atoms,1220,426,All,LDH Lactate Dehydrogenase Pleural Fluid (1):LDH Lactate Dehydrogenase Pleural Fluid
-LDH Lactate Dehydrogenase Serum,Lab Atoms,590,214,All,LDH Lactate Dehydrogenase Serum (1):LDH Lactate Dehydrogenase Serum
-LDL Cholesterol -Direct,Lab Atoms,710,192,All,LDL Cholesterol -Direct (1):LDL Cholesterol -Direct
-Lead Blood,Lab Atoms,2920,1541,All,Lead Blood (1):Lead Blood
-Lead Urine Spot,Lab Atoms,2920,1541,All,Lead Urine Spot (1):Lead Urine Spot
-Legionella Pneumophila Antigen Detection Urine,Lab Atoms,7500,5488,All,Legionella Pneumophila Antigen Detection Urine (1):Legionella Pneumophila Antigen Detection Urine
-Legionella Pneumophila IgG antibodies,Lab Atoms,4170,2801,All,Legionella Pneumophila IgG antibodies (1):Legionella Pneumophila IgG antibodies
-Legionella Pneumophila IgM antibodies,Lab Atoms,4170,2801,All,Legionella Pneumophila IgM antibodies (1):Legionella Pneumophila IgM antibodies
-Leishmania Antibody-IgG,Lab Atoms,2830,1904,All,Leishmania Antibody-IgG (1):Leishmania Antibody-IgG
-Leishmania Culture Blood,Lab Atoms,1690,1399,All,Leishmania Culture Blood (1):Leishmania Culture Blood
-Leishmania Culture Bone Marrow,Lab Atoms,1690,1399,All,Leishmania Culture Bone Marrow (1):Leishmania Culture Bone Marrow
-Leishmania Culture Liver Aspirate,Lab Atoms,2080,1399,All,Leishmania Culture Liver Aspirate (1):Leishmania Culture Liver Aspirate
-Leishmania Culture Splenic Aspirate,Lab Atoms,2080,1399,All,Leishmania Culture Splenic Aspirate (1):Leishmania Culture Splenic Aspirate
-Leptin Human,Lab Atoms,5000,3920,All,Leptin Human (1):Leptin Human
-Leptospira Detection By Smear Examination,Lab Atoms,810,616,All,Leptospira Detection By Smear Examination (1):Leptospira Detection By Smear Examination
-Leptospira Detection by smear examination CSF,Lab Atoms,950,728,All,Leptospira Detection by smear examination CSF (1):Leptospira Detection by smear examination CSF
-Leptospira Detection By Smear Examination Urine,Lab Atoms,1080,561,All,Leptospira Detection By Smear Examination Urine (1):Leptospira Detection By Smear Examination Urine
-Leptospira DNA detection by PCR Blood,Lab Atoms,3330,2241,All,Leptospira DNA detection by PCR Blood (1):Leptospira DNA detection by PCR Blood
-Leptospira DNA Detection By PCR Urine,Lab Atoms,3330,2241,All,Leptospira DNA Detection By PCR Urine (1):Leptospira DNA Detection By PCR Urine
-Leptospira IgG antibodies,Lab Atoms,1150,1051,All,Leptospira IgG antibodies (1):Leptospira IgG antibodies
-Leptospira IgM antibodies,Lab Atoms,1190,1119,All,Leptospira IgM antibodies (1):Leptospira IgM antibodies
-Leptospira Profile Leptospira IgG IgM Detection,Lab Atoms,3270,2576,All,Leptospira Profile Leptospira IgG IgM Detection (1):Leptospira Profile Leptospira IgG IgM Detection
-Leucine Quantitative Plasma,Lab Atoms,16070,11662,All,Leucine Quantitative Plasma (1):Leucine Quantitative Plasma
-Leucine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Leucine Quantitative Urine 24H (1):Leucine Quantitative Urine 24H
-Leucocyte Esterase,Lab Atoms,500,196,All,Leucocyte Esterase (1):Leucocyte Esterase
-Leukemia -Acute Myleoid Leukemia Panel AML Blood,Lab Atoms,16800,10976,All,Leukemia -Acute Myleoid Leukemia Panel AML Blood (1):Leukemia -Acute Myleoid Leukemia Panel AML Blood
-Leukemia ALL panel by FISH Adult Bone Marrow,Lab Atoms,35100,13068,All,Leukemia ALL panel by FISH Adult Bone Marrow (1):Leukemia ALL panel by FISH Adult Bone Marrow
-Leukemia AML panel by FISH Bone Marrow,Lab Atoms,40500,15680,All,Leukemia AML panel by FISH Bone Marrow (1):Leukemia AML panel by FISH Bone Marrow
-Leukemia AML panel by FISH Leukemic Blood,Lab Atoms,40500,15680,All,Leukemia AML panel by FISH Leukemic Blood (1):Leukemia AML panel by FISH Leukemic Blood
-Leukemia AML Panel By Flowcytometry Blood,Lab Atoms,15830,9932,All,Leukemia AML Panel By Flowcytometry Blood (1):Leukemia AML Panel By Flowcytometry Blood
-Leukemia Characterisation Panel For CLPD Immunophenotyping  Cytogenetic Studies Blood,Lab Atoms,33000,20698,All,Leukemia Characterisation Panel For CLPD Immunophenotyping  Cytogenetic Studies Blood (1):Leukemia Characterisation Panel For CLPD Immunophenotyping  Cytogenetic Studies Blood
-Leukemia Characterisation Panel for CLPD Immunophenotyping  Cytogenetic studies Bone marrow,Lab Atoms,53460,20698,All,Leukemia Characterisation Panel for CLPD Immunophenotyping  Cytogenetic studies Bone marrow (1):Leukemia Characterisation Panel for CLPD Immunophenotyping  Cytogenetic studies Bone marrow
-Leukemia CLL panel by FISH Bone Marrow,Lab Atoms,37800,14636,All,Leukemia CLL panel by FISH Bone Marrow (1):Leukemia CLL panel by FISH Bone Marrow
-Leukemia CLL Panel By FISH Leukemic Blood,Lab Atoms,37800,14636,All,Leukemia CLL Panel By FISH Leukemic Blood (1):Leukemia CLL Panel By FISH Leukemic Blood
-Leukemia CLL Panel By Flowcytometry Blood,Lab Atoms,20000,12544,All,Leukemia CLL Panel By Flowcytometry Blood (1):Leukemia CLL Panel By Flowcytometry Blood
-Leukemia CLL panel by flowcytometry Bone marrow,Lab Atoms,32400,12544,All,Leukemia CLL panel by flowcytometry Bone marrow (1):Leukemia CLL panel by flowcytometry Bone marrow
-Leukemia CMPD Panel by FISH Bone marrow,Lab Atoms,23760,9199,All,Leukemia CMPD Panel by FISH Bone marrow (1):Leukemia CMPD Panel by FISH Bone marrow
-Leukemia eosinophilia panel by FISH Bone Marrow,Lab Atoms,32400,12544,All,Leukemia eosinophilia panel by FISH Bone Marrow (1):Leukemia eosinophilia panel by FISH Bone Marrow
-Leukemia Eosinophilia panel by FISH Leukemic Blood,Lab Atoms,32400,12544,All,Leukemia Eosinophilia panel by FISH Leukemic Blood (1):Leukemia Eosinophilia panel by FISH Leukemic Blood
-Leukemia MDS panel by FISH Bone Marrow,Lab Atoms,24300,9408,All,Leukemia MDS panel by FISH Bone Marrow (1):Leukemia MDS panel by FISH Bone Marrow
-Leukemia MDS panel by FISH Leukemic Blood,Lab Atoms,24300,9408,All,Leukemia MDS panel by FISH Leukemic Blood (1):Leukemia MDS panel by FISH Leukemic Blood
-Leukemia MRD For B ALL,Lab Atoms,38840,28420,All,Leukemia MRD For B ALL (1):Leukemia MRD For B ALL
-Leukemia MRD For Lymphoma/ CLPD/ Lymphoma,Lab Atoms,38840,28420,All,Leukemia MRD For Lymphoma/ CLPD/ Lymphoma (1):Leukemia MRD For Lymphoma/ CLPD/ Lymphoma
-Leukemia Multiple myeloma panel Cytogenetics FISH (11q Del 13q Del 17q Del IGH) Bone Marrow,Lab Atoms,41850,16204,All,Leukemia Multiple myeloma panel Cytogenetics FISH (11q Del 13q Del 17q Del IGH) Bone Marrow (1):Leukemia Multiple myeloma panel Cytogenetics FISH (11q Del 13q Del 17q Del IGH) Bone Marrow
-Leukemia Panel-Ph Like B-ALL Blood,Lab Atoms,72201,47172,All,Leukemia Panel-Ph Like B-ALL Blood (1):Leukemia Panel-Ph Like B-ALL Blood
-LEUKEMIA PANEL-T-ALL BLOOD,Lab Atoms,60801,39724,All,LEUKEMIA PANEL-T-ALL BLOOD (1):LEUKEMIA PANEL-T-ALL BLOOD
-Leukemia-Acute Panel By Flowcytometry Blood,Lab Atoms,18330,11500,All,Leukemia-Acute Panel By Flowcytometry Blood (1):Leukemia-Acute Panel By Flowcytometry Blood
-Leukemia-Acute Panel By Flowcytometry Bone Marrow,Lab Atoms,28350,9932,All,Leukemia-Acute Panel By Flowcytometry Bone Marrow (1):Leukemia-Acute Panel By Flowcytometry Bone Marrow
-Levetiracetam,Lab Atoms,9210,6740,All,Levetiracetam (1):Levetiracetam
-LH-Luteinizing Hormone,Lab Atoms,710,206,All,LH-Luteinizing Hormone (1):LH-Luteinizing Hormone
-LHON Leber'S Hereditary Optic Neuropathy,Lab Atoms,42860,31360,All,LHON Leber'S Hereditary Optic Neuropathy (1):LHON Leber'S Hereditary Optic Neuropathy
-Lipase Serum,Lab Atoms,590,216,All,Lipase Serum (1):Lipase Serum
-Lipase Urine,Lab Atoms,1780,728,All,Lipase Urine (1):Lipase Urine
-Lipid Profile – Advanced Cardiac(P),Organ Health,7600,2099,All,"Lipid Profile – Advanced Cardiac (15):HsCRP High Sensitivity CRP,Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio,Apolipoproteins A1 Serum,Apolipoproteins B Serum,Apolipoproteins B/A1 Serum (Apolipoproteins B-A1-B/A1 Ratio),Homocysteine,Lp(a) Lipoprotein(a) Serum,Apolipoproteins B Serum,Apolipoproteins B/A1 Serum (Apolipoproteins B,A1,B/A1 Ratio) RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio"
-Lipid Profile,Organ Health,650,227,All,"Lipid Profile (9):Cholesterol-Total Serum,HDL Cholesterol Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,CHOL/HDL RATIO,LDL Cholesterol Cal,VLDL Cholesterol Cal,LDL / HDL Cholesterol Ratio Cal,HDL / LDL Cholesterol Ratio Cal"
-Lipid Profile (Non Fasting),Organ Health,750,235,All,"Lipid Profile (Non-Fasting) (9):Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio"
-Lipid Profile Advance,Organ Health,950,238,All,"Lipid Profile Advance (9):Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio"
-Lipid Profile-Extended(P),Organ Health,2370,910,All,"Lipid Profile-Extended (12):Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio,Apolipoproteins A1 Serum,Apolipoproteins B Serum,Apolipoproteins B/A1 Serum (Apolipoproteins B-A1-B/A1 Ratio) RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio"
-Lipoprotein Electrophoresis,Lab Atoms,4170,2801,All,Lipoprotein Electrophoresis (1):Lipoprotein Electrophoresis
-Lithium,Lab Atoms,710,277,All,Lithium (1):Lithium
-Liver Function Test,Organ Health,650,216,All,"Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio"
-Liver Kidney Microsome (LKM) - 1 Antibody,Lab Atoms,2500,1679,All,Liver Kidney Microsome (LKM) - 1 Antibody (1):Liver Kidney Microsome (LKM) - 1 Antibody
-LKM1 By IFA Liver Kidney Microsomes Reflex To End Point Titre,Lab Atoms,3080,2072,All,LKM1 By IFA Liver Kidney Microsomes Reflex To End Point Titre (1):LKM1 By IFA Liver Kidney Microsomes Reflex To End Point Titre
-Lp(a) Lipoprotein(a),Lab Atoms,2260,263,All,Lp(a) Lipoprotein(a) (1):Lp(a) Lipoprotein(a)
-Lp-PLA2 PLAC,Lab Atoms,4170,2801,All,Lp-PLA2 PLAC (1):Lp-PLA2 PLAC
-LUNG CANCER TARGETED THERAPY PANEL,Lab Atoms,60354,37240,All,LUNG CANCER TARGETED THERAPY PANEL (1):LUNG CANCER TARGETED THERAPY PANEL
-Lupus Anticoagulant Confirmatory Test,Lab Atoms,2860,2129,All,Lupus Anticoagulant Confirmatory Test (1):Lupus Anticoagulant Confirmatory Test
-Lyme Borrelia Burgdorferi IgG Antibodies By EIA,Lab Atoms,2830,1904,All,Lyme Borrelia Burgdorferi IgG Antibodies By EIA (1):Lyme Borrelia Burgdorferi IgG Antibodies By EIA
-Lyme Borrelia Burgdorferi IgM Antibodies By EIA,Lab Atoms,2830,1904,All,Lyme Borrelia Burgdorferi IgM Antibodies By EIA (1):Lyme Borrelia Burgdorferi IgM Antibodies By EIA
-LymeBorrelia BurgdorferiIgM antibodies CSF,Lab Atoms,8640,1792,All,LymeBorrelia BurgdorferiIgM antibodies CSF (1):LymeBorrelia BurgdorferiIgM antibodies CSF
-Lymphoma Panel by IHC,Lab Atoms,27000,17640,All,Lymphoma Panel by IHC (1):Lymphoma Panel by IHC
-Lysine Quantitative Plasma,Lab Atoms,15940,11662,All,Lysine Quantitative Plasma (1):Lysine Quantitative Plasma
-Lysine Quantitative Urine,Lab Atoms,15940,11662,All,Lysine Quantitative Urine (1):Lysine Quantitative Urine
-Macro TSH,Lab Atoms,830,561,All,Macro TSH (1):Macro TSH
-MAG Antibodies Demyelinating Disorders,Lab Atoms,5059,4182,All,MAG Antibodies Demyelinating Disorders (1):MAG Antibodies Demyelinating Disorders
-Magnesium Serum,Lab Atoms,590,228,All,Magnesium Serum (1):Magnesium Serum
-Magnesium Urine,Lab Atoms,1540,561,All,Magnesium Urine (1):Magnesium Urine
-Magnesium Urine 24H,Lab Atoms,1540,616,All,Magnesium Urine 24H (1):Magnesium Urine 24H
-Malaria By Real Time PCR,Lab Atoms,3471,2927,All,Malaria By Real Time PCR (1):Malaria By Real Time PCR
-Malaria Detection By QBC,Lab Atoms,500,336,All,Malaria Detection By QBC (1):Malaria Detection By QBC
-Malaria Parasite detection by Smear examination,Lab Atoms,590,186,All,Malaria Parasite detection by Smear examination (1):Malaria Parasite detection by Smear examination
-Malarial Antigen Vivax & Falciparum,Lab Atoms,590,182,All,Malarial Antigen Vivax & Falciparum (1):Malarial Antigen Vivax & Falciparum
-Manganese Blood,Lab Atoms,7430,2801,All,Manganese Blood (1):Manganese Blood
-Manganese Serum,Lab Atoms,4170,3417,All,Manganese Serum (1):Manganese Serum
-Manganese Urine 24H,Lab Atoms,7430,4900,All,Manganese Urine 24H (1):Manganese Urine 24H
-Mantoux Test Tuberculin Test (5TU),Lab Atoms,540,416,All,Mantoux Test Tuberculin Test (5TU) (1):Mantoux Test Tuberculin Test (5TU)
-Maternal Screen With Pre-eclampsia Risk,Lab Atoms,11480,4444,Female,Maternal Screen With Pre-eclampsia Risk (1):Maternal Screen With Pre-eclampsia Risk
-Maternal Screen-1st Trimester Dual Marker Test,Lab Atoms,4050,1131,Female,Maternal Screen-1st Trimester Dual Marker Test (1):Maternal Screen-1st Trimester Dual Marker Test
-Maternal Screen-2nd Trimester Quadruple Marker Test,Lab Atoms,7380,1399,Female,Maternal Screen-2nd Trimester Quadruple Marker Test (1):Maternal Screen-2nd Trimester Quadruple Marker Test
-Maternal Screen-2nd Trimester Triple Marker Test,Lab Atoms,6190,979,Female,Maternal Screen-2nd Trimester Triple Marker Test (1):Maternal Screen-2nd Trimester Triple Marker Test
-MDMA (Qualitative) Ecstasy XTC,Lab Atoms,1080,728,All,MDMA (Qualitative) Ecstasy XTC (1):MDMA (Qualitative) Ecstasy XTC
-Measles (Rubeola) virus IgG antibody,Lab Atoms,2670,1792,All,Measles (Rubeola) virus IgG antibody (1):Measles (Rubeola) virus IgG antibody
-Measles (Rubeola) virus IgG antibody CSF,Lab Atoms,8640,3032,All,Measles (Rubeola) virus IgG antibody CSF (1):Measles (Rubeola) virus IgG antibody CSF
-Measles (Rubeola) virus IgM antibody,Lab Atoms,2670,1792,All,Measles (Rubeola) virus IgM antibody (1):Measles (Rubeola) virus IgM antibody
-Medullary Thyroid Carinoma Mutation Detection Sequencing Method,Lab Atoms,33480,24500,All,Medullary Thyroid Carinoma Mutation Detection Sequencing Method (1):Medullary Thyroid Carinoma Mutation Detection Sequencing Method
-MELAS-Mutation Detection,Lab Atoms,16070,11760,All,MELAS-Mutation Detection (1):MELAS-Mutation Detection
-Meningitis (viral) Panel IgM,Lab Atoms,5706,4809,All,Meningitis (viral) Panel IgM (1):Meningitis (viral) Panel IgM
-Meningitis/Encephalitis panel by FilmArray,Lab Atoms,58764,19340,All,Meningitis/Encephalitis panel by FilmArray (1):Meningitis/Encephalitis panel by FilmArray
-MER (Medical examination Report),Lab Atoms,300,210,All,MER (Medical examination Report) (1):MER (Medical examination Report)
-Mercury Blood,Lab Atoms,3390,3164,All,Mercury Blood (1):Mercury Blood
-Mercury Serum,Lab Atoms,5000,4060,All,Mercury Serum (1):Mercury Serum
-Mercury Urine,Lab Atoms,3390,3164,All,Mercury Urine (1):Mercury Urine
-MERRF Mutation Detection,Lab Atoms,26790,19600,All,MERRF Mutation Detection (1):MERRF Mutation Detection
-MET Amplification FISH,Lab Atoms,34560,25284,All,MET Amplification FISH (1):MET Amplification FISH
-Metabolic Disorder Panel Includes 101 Different Analytes To Diagnose 22 Different Metabolic Disorders,Lab Atoms,43200,23520,All,Metabolic Disorder Panel Includes 101 Different Analytes To Diagnose 22 Different Metabolic Disorders (1):Metabolic Disorder Panel Includes 101 Different Analytes To Diagnose 22 Different Metabolic Disorders
-Metabolic Disorder Screen Inborn Error Of Metabolism,Lab Atoms,8236,3660,All,Metabolic Disorder Screen Inborn Error Of Metabolism (1):Metabolic Disorder Screen Inborn Error Of Metabolism
-Metanephrine -Total HPLC Urine 24H,Lab Atoms,3710,2801,All,Metanephrine -Total HPLC Urine 24H (1):Metanephrine -Total HPLC Urine 24H
-Metanephrine-fractionated Plasma,Lab Atoms,11670,7318,All,Metanephrine-fractionated Plasma (1):Metanephrine-fractionated Plasma
-Metanephrine-Free Plasma,Lab Atoms,5000,4182,All,Metanephrine-Free Plasma (1):Metanephrine-Free Plasma
-Methadone Dolophine,Lab Atoms,920,728,All,Methadone Dolophine (1):Methadone Dolophine
-Methamphetamine Qualitative,Lab Atoms,920,728,All,Methamphetamine Qualitative (1):Methamphetamine Qualitative
-Methaquolone Qualitative,Lab Atoms,270,249,All,Methaquolone Qualitative (1):Methaquolone Qualitative
-Methhaemoglobin,Lab Atoms,2700,1065,All,Methhaemoglobin (1):Methhaemoglobin
-Methionine Quantitative Plasma,Lab Atoms,15940,11662,All,Methionine Quantitative Plasma (1):Methionine Quantitative Plasma
-Methionine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Methionine Quantitative Urine 24H (1):Methionine Quantitative Urine 24H
-Methotrexate,Lab Atoms,5000,3136,All,Methotrexate (1):Methotrexate
-Methyl Malonic Acid Qualitative,Lab Atoms,1170,904,All,Methyl Malonic Acid Qualitative (1):Methyl Malonic Acid Qualitative
-Methyl Malonic Acid Quantitative Urine,Lab Atoms,26790,19600,All,Methyl Malonic Acid Quantitative Urine (1):Methyl Malonic Acid Quantitative Urine
-MGMT by PCR Temozolomide Resistance (MGMT Methylation assay) Tissue,Lab Atoms,44010,17640,All,MGMT by PCR Temozolomide Resistance (MGMT Methylation assay) Tissue (1):MGMT by PCR Temozolomide Resistance (MGMT Methylation assay) Tissue
-MICM By PCR Maternally Inherited Cardiomyopathy,Lab Atoms,18750,13720,All,MICM By PCR Maternally Inherited Cardiomyopathy (1):MICM By PCR Maternally Inherited Cardiomyopathy
-Microalbumin / Creatinine Ratio (Random),Lab Atoms,1676,210,All,Microalbumin / Creatinine Ratio (Random) (1):Microalbumin / Creatinine Ratio (Random)
-Microalbumin / Creatinine Ratio 24hr,Lab Atoms,1586,174,All,Microalbumin / Creatinine Ratio 24hr (1):Microalbumin / Creatinine Ratio 24hr
-Microalbumin Urine 24H,Lab Atoms,1800,169,All,Microalbumin Urine 24H (1):Microalbumin Urine 24H
-Microalbumin Urine Spot,Lab Atoms,1000,169,All,Microalbumin Urine Spot (1):Microalbumin Urine Spot
-Microdeletion 15q11-13,Lab Atoms,17280,11564,All,Microdeletion 15q11-13 (1):Microdeletion 15q11-13
-Microdeletion 22q,Lab Atoms,14310,9408,All,Microdeletion 22q (1):Microdeletion 22q
-Microfilaria Smear Examination,Lab Atoms,750,228,All,Microfilaria Smear Examination (1):Microfilaria Smear Examination
-Microfilarial Antibody Detection IgG & IgM,Lab Atoms,2730,2548,All,Microfilarial Antibody Detection IgG & IgM (1):Microfilarial Antibody Detection IgG & IgM
-Microsporidium Detection by smear examination,Lab Atoms,830,561,All,Microsporidium Detection by smear examination (1):Microsporidium Detection by smear examination
-Mitochondrial (M2) Antibody Reflex to end point titre (AMA),Lab Atoms,3000,2017,All,Mitochondrial (M2) Antibody Reflex to end point titre (AMA) (1):Mitochondrial (M2) Antibody Reflex to end point titre (AMA)
-Mixing Studies (APTT),Lab Atoms,3380,2633,All,Mixing Studies (APTT) (1):Mixing Studies (APTT)
-MLH1 Promoter Hypermethylation,Lab Atoms,13390,9800,All,MLH1 Promoter Hypermethylation (1):MLH1 Promoter Hypermethylation
-MMC-Mutation Detection Maternal Myopathy With Cardiomyopathy,Lab Atoms,18750,13720,All,MMC-Mutation Detection Maternal Myopathy With Cardiomyopathy (1):MMC-Mutation Detection Maternal Myopathy With Cardiomyopathy
-MM-Mutation Detection Mitochondrial Myopathy,Lab Atoms,22770,16660,All,MM-Mutation Detection Mitochondrial Myopathy (1):MM-Mutation Detection Mitochondrial Myopathy
-MPL W515 / S505 Mutation Analysis For Jak2 V617F Negative Cases Blood,Lab Atoms,16070,11760,All,MPL W515 / S505 Mutation Analysis For Jak2 V617F Negative Cases Blood (1):MPL W515 / S505 Mutation Analysis For Jak2 V617F Negative Cases Blood
-MPL W515 / S505 Mutation Analysis For Jak2 V617F Negative Cases Bone Marrow,Lab Atoms,16200,11760,All,MPL W515 / S505 Mutation Analysis For Jak2 V617F Negative Cases Bone Marrow (1):MPL W515 / S505 Mutation Analysis For Jak2 V617F Negative Cases Bone Marrow
-MPO by flowcytometry Cytoplasmic marker,Lab Atoms,3830,2576,All,MPO by flowcytometry Cytoplasmic marker (1):MPO by flowcytometry Cytoplasmic marker
-MPO stain Myeloperoxidase Stain,Lab Atoms,2160,896,All,MPO stain Myeloperoxidase Stain (1):MPO stain Myeloperoxidase Stain
-MTHFR Mutations C677T / A1298C Mutations,Lab Atoms,9670,7074,All,MTHFR Mutations C677T / A1298C Mutations (1):MTHFR Mutations C677T / A1298C Mutations
-Mucopolysaccharides (MPS) Screen Qualitative,Lab Atoms,830,561,All,Mucopolysaccharides (MPS) Screen Qualitative (1):Mucopolysaccharides (MPS) Screen Qualitative
-Mucopolysaccharides (MPS) Type-I,Lab Atoms,13390,9800,All,Mucopolysaccharides (MPS) Type-I (1):Mucopolysaccharides (MPS) Type-I
-Mucopolysaccharides (MPS) Type-VI,Lab Atoms,5630,4116,All,Mucopolysaccharides (MPS) Type-VI (1):Mucopolysaccharides (MPS) Type-VI
-Mumps virus IgG antibody,Lab Atoms,2670,1792,All,Mumps virus IgG antibody (1):Mumps virus IgG antibody
-Mumps virus IgM antibody,Lab Atoms,2670,1792,All,Mumps virus IgM antibody (1):Mumps virus IgM antibody
-MuSK Antibody Muscle Specific Kinase Ab,Lab Atoms,10330,6482,All,MuSK Antibody Muscle Specific Kinase Ab (1):MuSK Antibody Muscle Specific Kinase Ab
-Myasthenia Gravis Profile,Lab Atoms,26730,10349,All,Myasthenia Gravis Profile (1):Myasthenia Gravis Profile
-Mycoplasma Pneumoniae IgG Antibody,Lab Atoms,3420,2296,All,Mycoplasma Pneumoniae IgG Antibody (1):Mycoplasma Pneumoniae IgG Antibody
-Mycoplasma Pneumoniae IgM Antibody,Lab Atoms,3420,2296,All,Mycoplasma Pneumoniae IgM Antibody (1):Mycoplasma Pneumoniae IgM Antibody
-Myoglobin,Lab Atoms,3500,2352,All,Myoglobin (1):Myoglobin
-Myoglobin Spot Urine,Lab Atoms,1430,1345,All,Myoglobin Spot Urine (1):Myoglobin Spot Urine
-Myositis Profile-IgG,Organ Health,25650,18620,All,"Myositis Profile-IgG (16):Mi2,MI-2beta,MDA5,SAE1,TIF1,NXP2,SRP,PL7,PL-12,Jo1,EJ,OJ,PMScl 100,PM Scl 75,Ku,Ro52"
-Myositis Profile-IgG(16 Antigen),Lab Atoms,25450,18620,All,Myositis Profile-IgG(16 Antigen) (1):Myositis Profile-IgG(16 Antigen)
-Myotonic Dystrophy Type 1 19q 13.3,Lab Atoms,18750,13720,All,Myotonic Dystrophy Type 1 19q 13.3 (1):Myotonic Dystrophy Type 1 19q 13.3
-Myotonic Dystrophy Type 2 3q 21,Lab Atoms,24110,17640,All,Myotonic Dystrophy Type 2 3q 21 (1):Myotonic Dystrophy Type 2 3q 21
-N- Acetyl Glucosamine 6 Sulphate Sulphatase,Lab Atoms,17820,11760,All,N- Acetyl Glucosamine 6 Sulphate Sulphatase (1):N- Acetyl Glucosamine 6 Sulphate Sulphatase
-NARP Neurogenic Ataxia Retinitis Pigmentosa,Lab Atoms,18750,12740,All,NARP Neurogenic Ataxia Retinitis Pigmentosa (1):NARP Neurogenic Ataxia Retinitis Pigmentosa
-Neisseria Gonorrhoae Culture & Identification Urethral Discharge,Lab Atoms,1490,1119,All,Neisseria Gonorrhoae Culture & Identification Urethral Discharge (1):Neisseria Gonorrhoae Culture & Identification Urethral Discharge
-Neisseria Gonorrhoae Culture & Identification Vaginal discharge,Lab Atoms,1490,1119,Female,Neisseria Gonorrhoae Culture & Identification Vaginal discharge (1):Neisseria Gonorrhoae Culture & Identification Vaginal discharge
-Neisseria Gonorrhoae Detection By Real Time PCR Urethral Discharge,Lab Atoms,9180,3346,All,Neisseria Gonorrhoae Detection By Real Time PCR Urethral Discharge (1):Neisseria Gonorrhoae Detection By Real Time PCR Urethral Discharge
-Neisseria Gonorrhoae Detection By Real Time PCR Urine,Lab Atoms,9450,6860,All,Neisseria Gonorrhoae Detection By Real Time PCR Urine (1):Neisseria Gonorrhoae Detection By Real Time PCR Urine
-Neisseria Meningitidis ABCY W135 Antigen detection,Lab Atoms,6890,2688,All,Neisseria Meningitidis ABCY W135 Antigen detection (1):Neisseria Meningitidis ABCY W135 Antigen detection
-Neuronal Antibody Profile-1 Paraneoplastic Syndrome Profile 6,Lab Atoms,13330,8364,All,Neuronal Antibody Profile-1 Paraneoplastic Syndrome Profile 6 (1):Neuronal Antibody Profile-1 Paraneoplastic Syndrome Profile 6
-Neuronal Antibody Profile-3 Paraneoplastic Syndrome Profile 12,Lab Atoms,15480,13590,All,Neuronal Antibody Profile-3 Paraneoplastic Syndrome Profile 12 (1):Neuronal Antibody Profile-3 Paraneoplastic Syndrome Profile 12
-Nickel Blood,Lab Atoms,6700,4900,All,Nickel Blood (1):Nickel Blood
-Nickel Serum,Lab Atoms,4170,3025,All,Nickel Serum (1):Nickel Serum
-Nickel Urine Spot,Lab Atoms,3240,3025,All,Nickel Urine Spot (1):Nickel Urine Spot
-Nicotine Metabolite -Qualitative Cotinine Spot Urine,Lab Atoms,300,274,All,Nicotine Metabolite -Qualitative Cotinine Spot Urine (1):Nicotine Metabolite -Qualitative Cotinine Spot Urine
-Nicotine Metabolite Quantitative Cotinine,Lab Atoms,1760,1457,All,Nicotine Metabolite Quantitative Cotinine (1):Nicotine Metabolite Quantitative Cotinine
-Nicotine Metabolite -Quantitative Cotinine Spot Urine,Lab Atoms,1890,1457,All,Nicotine Metabolite -Quantitative Cotinine Spot Urine (1):Nicotine Metabolite -Quantitative Cotinine Spot Urine
-NIPT Non Invasive Prenatal Test,Lab Atoms,23810,11760,Female,NIPT Non Invasive Prenatal Test (1):NIPT Non Invasive Prenatal Test
-NIPT With Microdeletion And Duplication,Lab Atoms,45000,29400,All,NIPT With Microdeletion And Duplication (1):NIPT With Microdeletion And Duplication
-Nitrosonaphthol Test Qualitative Spot Urine,Lab Atoms,58930,43120,All,Nitrosonaphthol Test Qualitative Spot Urine (1):Nitrosonaphthol Test Qualitative Spot Urine
-NMDA Receptor Antibody (NR1) CSF,Lab Atoms,16740,6272,All,NMDA Receptor Antibody (NR1) CSF (1):NMDA Receptor Antibody (NR1) CSF
-NMDA Receptor Antibody (NR1) Serum,Lab Atoms,10000,6272,All,NMDA Receptor Antibody (NR1) Serum (1):NMDA Receptor Antibody (NR1) Serum
-NMO (Aquaporin 4)-IgG CSF,Lab Atoms,12150,4495,All,NMO (Aquaporin 4)-IgG CSF (1):NMO (Aquaporin 4)-IgG CSF
-NMO (Aquaporin 4)-IgG Serum,Lab Atoms,7170,4495,All,NMO (Aquaporin 4)-IgG Serum (1):NMO (Aquaporin 4)-IgG Serum
-NMO With MOG Antibody Profile,Lab Atoms,21938,14335,All,NMO With MOG Antibody Profile (1):NMO With MOG Antibody Profile
-NMO With MOG Antibody Profile For Serum,Lab Atoms,37143,19110,All,NMO With MOG Antibody Profile For Serum (1):NMO With MOG Antibody Profile For Serum
-Nocardia Detection by smear examination Sputum,Lab Atoms,830,561,All,Nocardia Detection by smear examination Sputum (1):Nocardia Detection by smear examination Sputum
-Nocardia Detection by smear examination Tissue,Lab Atoms,740,561,All,Nocardia Detection by smear examination Tissue (1):Nocardia Detection by smear examination Tissue
-NorAdrenaline Nor-epinephrine Plasma,Lab Atoms,4830,3032,All,NorAdrenaline Nor-epinephrine Plasma (1):NorAdrenaline Nor-epinephrine Plasma
-NorAdrenaline Nor-epinephrine Urine 24H,Lab Atoms,4190,3032,All,NorAdrenaline Nor-epinephrine Urine 24H (1):NorAdrenaline Nor-epinephrine Urine 24H
-Nor-Metanephrine Urine 24H,Lab Atoms,3110,2241,All,Nor-Metanephrine Urine 24H (1):Nor-Metanephrine Urine 24H
-Nor-Metanephrine-Free Plasma,Lab Atoms,6670,4182,All,Nor-Metanephrine-Free Plasma (1):Nor-Metanephrine-Free Plasma
-NPM1 Mutations AML Blood,Lab Atoms,10450,7644,All,NPM1 Mutations AML Blood (1):NPM1 Mutations AML Blood
-NPM1 mutations AML Bone Marrow,Lab Atoms,10800,7644,All,NPM1 mutations AML Bone Marrow (1):NPM1 mutations AML Bone Marrow
-NSE Neuron Specific Enolase CSF,Lab Atoms,9180,6272,All,NSE Neuron Specific Enolase CSF (1):NSE Neuron Specific Enolase CSF
-NSE Neuron Specific Enolase Serum,Lab Atoms,5000,3136,All,NSE Neuron Specific Enolase Serum (1):NSE Neuron Specific Enolase Serum
-NT-Pro BNP,Lab Atoms,2260,1380,All,NT-Pro BNP (1):NT-Pro BNP
-NTx N-Tellopeptide (Collagen Crosslinked) Urine 24H,Lab Atoms,5330,3346,All,NTx N-Tellopeptide (Collagen Crosslinked) Urine 24H (1):NTx N-Tellopeptide (Collagen Crosslinked) Urine 24H
-OA PANEL,Wellness Bundle,1400,899,All,"OA PANEL (4):Calcium Total Serum (1):Calcium Total Serum,CRP (C Reactive Protein) Quantitative Serum (1):CRP (C Reactive Protein) Quantitative Serum,RA Test Rheumatoid Arthritis Factor Quantitative (1):RA Test Rheumatoid Arthritis Factor Quantitative,Vitamin D Total-25 Hydroxy (1):Vitamin D Total-25 Hydroxy"
-Occult blood Stool,Lab Atoms,360,189,All,Occult blood Stool (1):Occult blood Stool
-Occult blood Urine,Lab Atoms,300,220,All,Occult blood Urine (1):Occult blood Urine
-Oligoclonal Band By IEF Multiple Sclerosis CSF And Serum,Lab Atoms,6210,4495,All,Oligoclonal Band By IEF Multiple Sclerosis CSF And Serum (1):Oligoclonal Band By IEF Multiple Sclerosis CSF And Serum
-Ornithine Quantitative,Lab Atoms,15940,11662,All,Ornithine Quantitative (1):Ornithine Quantitative
-Ornithine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Ornithine Quantitative Urine 24H (1):Ornithine Quantitative Urine 24H
-Osmolality Serum,Lab Atoms,1070,1008,All,Osmolality Serum (1):Osmolality Serum
-Osmolality Urine,Lab Atoms,1220,1008,All,Osmolality Urine (1):Osmolality Urine
-Osmotic Fragility Test. RBC Fragility Test Na Heparin Blood,Lab Atoms,1150,841,All,Osmotic Fragility Test. RBC Fragility Test Na Heparin Blood (1):Osmotic Fragility Test. RBC Fragility Test Na Heparin Blood
-Osteocalcin BGP-Bone Gla Protein,Lab Atoms,4580,2876,All,Osteocalcin BGP-Bone Gla Protein (1):Osteocalcin BGP-Bone Gla Protein
-Ova And Parasite Detection Concentration Method Stool,Lab Atoms,580,392,All,Ova And Parasite Detection Concentration Method Stool (1):Ova And Parasite Detection Concentration Method Stool
-Ovarian Antibody AOA,Lab Atoms,5500,3450,Female,Ovarian Antibody AOA (1):Ovarian Antibody AOA
-Oxalate Oxalic Acid,Lab Atoms,3080,1037,All,Oxalate Oxalic Acid (1):Oxalate Oxalic Acid
-Oxcarbazepine Metabolite Of Oxcarbamazepine,Lab Atoms,5130,4789,All,Oxcarbazepine Metabolite Of Oxcarbamazepine (1):Oxcarbazepine Metabolite Of Oxcarbamazepine
-Oxycodone Urine,Lab Atoms,780,728,All,Oxycodone Urine (1):Oxycodone Urine
-Oxymorphone Urine,Lab Atoms,780,728,All,Oxymorphone Urine (1):Oxymorphone Urine
-P1NP,Lab Atoms,2750,1849,All,P1NP (1):P1NP
-Palmitoyl Protein Thioesterase Leucocytes Lipofuscinosis,Lab Atoms,12960,8820,All,Palmitoyl Protein Thioesterase Leucocytes Lipofuscinosis (1):Palmitoyl Protein Thioesterase Leucocytes Lipofuscinosis
-P-ANCA,Lab Atoms,1880,1190,All,P-ANCA (1):P-ANCA
-Pancreatic Elastase Stool,Lab Atoms,12250,7000,All,Pancreatic Elastase Stool (1):Pancreatic Elastase Stool
-Panfungal-DNA DNA Detection By PCR Blood,Lab Atoms,15000,6860,All,Panfungal-DNA DNA Detection By PCR Blood (1):Panfungal-DNA DNA Detection By PCR Blood
-Panfungal-DNA DNA detection by PCR Body fluids,Lab Atoms,24300,6860,All,Panfungal-DNA DNA detection by PCR Body fluids (1):Panfungal-DNA DNA detection by PCR Body fluids
-Panfungal-DNA DNA detection by PCR CSF,Lab Atoms,24300,6860,All,Panfungal-DNA DNA detection by PCR CSF (1):Panfungal-DNA DNA detection by PCR CSF
-Panfungal-DNA DNA Detection By PCR Sputum,Lab Atoms,17410,6860,All,Panfungal-DNA DNA Detection By PCR Sputum (1):Panfungal-DNA DNA Detection By PCR Sputum
-Panfungal-DNA DNA detection by PCR Tissue,Lab Atoms,24300,6860,All,Panfungal-DNA DNA detection by PCR Tissue (1):Panfungal-DNA DNA detection by PCR Tissue
-Pap Smear Conventional Method,Lab Atoms,300,196,Female,Pap Smear Conventional Method (1):Pap Smear Conventional Method
-PAP Smear Cytology LBC,Lab Atoms,750,699,Female,PAP Smear Cytology LBC (1):PAP Smear Cytology LBC
-Pap Smear Second Opinion Slides,Lab Atoms,1350,1119,Female,Pap Smear Second Opinion Slides (1):Pap Smear Second Opinion Slides
-PAPPa Pregnancy Associated Plasma Protein,Lab Atoms,3780,1457,Female,PAPPa Pregnancy Associated Plasma Protein (1):PAPPa Pregnancy Associated Plasma Protein
-Paracetamol Acetaminophen,Lab Atoms,1830,1233,All,Paracetamol Acetaminophen (1):Paracetamol Acetaminophen
-Parainfluenza 12 & 3 IgM antibody,Lab Atoms,2830,1904,All,Parainfluenza 12 & 3 IgM antibody (1):Parainfluenza 12 & 3 IgM antibody
-Parietal Cell Antibody,Lab Atoms,3500,2352,All,Parietal Cell Antibody (1):Parietal Cell Antibody
-Parvovirus B19 DNA detection by PCR Amniotic fluid,Lab Atoms,7700,5586,Female,Parvovirus B19 DNA detection by PCR Amniotic fluid (1):Parvovirus B19 DNA detection by PCR Amniotic fluid
-Parvovirus B19 DNA Detection By PCR Blood,Lab Atoms,4750,2979,All,Parvovirus B19 DNA Detection By PCR Blood (1):Parvovirus B19 DNA Detection By PCR Blood
-Parvovirus B19 DNA detection by PCR CSF,Lab Atoms,6330,4595,All,Parvovirus B19 DNA detection by PCR CSF (1):Parvovirus B19 DNA detection by PCR CSF
-Parvovirus B19 IgG antibody,Lab Atoms,3059,2688,All,Parvovirus B19 IgG antibody (1):Parvovirus B19 IgG antibody
-Parvovirus B19 IgM antibody,Lab Atoms,3059,2688,All,Parvovirus B19 IgM antibody (1):Parvovirus B19 IgM antibody
-PAS Stain Blood,Lab Atoms,1170,784,All,PAS Stain Blood (1):PAS Stain Blood
-PAS Stain Bone Marrow,Lab Atoms,1350,784,All,PAS Stain Bone Marrow (1):PAS Stain Bone Marrow
-Paul bunnel test Infectious mononucleosis test,Lab Atoms,1670,1119,All,Paul bunnel test Infectious mononucleosis test (1):Paul bunnel test Infectious mononucleosis test
-PCOD Comprehensive,Wellness Bundle,4000,3099,Female,"PCOD Comprehensive (19):Anti Mullerian Hormone (AMH) (1):Anti Mullerian Hormone (AMH),Blood Glucose Fasting (1):Blood Glucose Fasting,DHEAS Dehydroepiandrostenedione Sulphate (1):DHEAS Dehydroepiandrostenedione Sulphate,FSH-Follicle Stimulating Hormone (1):FSH-Follicle Stimulating Hormone,Insulin - Fasting (1):Insulin - Fasting,LH-Luteinizing Hormone (1):LH-Luteinizing Hormone,Prolactin (1):Prolactin,SHBG Sex Hormone Binding Globulin (1):SHBG Sex Hormone Binding Globulin,Testosterone Total (1):Testosterone Total,TSH Ultra - Sensitive (1):TSH Ultra - Sensitive,Lipid Profile Advance (9):Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio"
-PCP Phencyclidine Phosphate,Lab Atoms,920,784,All,PCP Phencyclidine Phosphate (1):PCP Phencyclidine Phosphate
-PCV Haematocrit,Lab Atoms,300,200,All,PCV Haematocrit (1):PCV Haematocrit
-Peripheral Smear Examination By Pathologist,Lab Atoms,300,211,All,Peripheral Smear Examination By Pathologist (1):Peripheral Smear Examination By Pathologist
-PH Stool,Lab Atoms,300,237,All,PH Stool (1):PH Stool
-Phenobarbitone Gardinal,Lab Atoms,1580,640,All,Phenobarbitone Gardinal (1):Phenobarbitone Gardinal
-Phenylalanine Quantitative Serum,Lab Atoms,15940,11662,All,Phenylalanine Quantitative Serum (1):Phenylalanine Quantitative Serum
-Phenylalanine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Phenylalanine Quantitative Urine 24H (1):Phenylalanine Quantitative Urine 24H
-Phenytoin Eptoin Dilantin,Lab Atoms,1580,1065,All,Phenytoin Eptoin Dilantin (1):Phenytoin Eptoin Dilantin
-Pheochromocytoma Marker Profile-II Plasma and Urine 24H,Lab Atoms,29700,17248,All,Pheochromocytoma Marker Profile-II Plasma and Urine 24H (1):Pheochromocytoma Marker Profile-II Plasma and Urine 24H
-Phospholipid Antibodies (IGM & IGG) Serum Profile,Organ Health,4257,1553,All,"Phospholipid Antibodies (IGM & IGG) Serum Profile (2):PHOSPHOLIPID ANTIBODY IgG,PHOSPHOLIPID ANTIBODY IgM"
-PHOSPHOLIPID ANTIBODY IgG,Lab Atoms,1330,1119,All,PHOSPHOLIPID ANTIBODY IgG (1):PHOSPHOLIPID ANTIBODY IgG
-PHOSPHOLIPID ANTIBODY IgM,Lab Atoms,1330,1119,All,PHOSPHOLIPID ANTIBODY IgM (1):PHOSPHOLIPID ANTIBODY IgM
-Phosphorus-Inorganic Serum,Lab Atoms,470,202,All,Phosphorus-Inorganic Serum (1):Phosphorus-Inorganic Serum
-Phosphorus-Inorganic Urine 24H,Lab Atoms,410,308,All,Phosphorus-Inorganic Urine 24H (1):Phosphorus-Inorganic Urine 24H
-Phosphorus-Inorganic Urine Spot,Lab Atoms,410,308,All,Phosphorus-Inorganic Urine Spot (1):Phosphorus-Inorganic Urine Spot
-Phosphotidylserine IgG antibody,Lab Atoms,1830,1233,All,Phosphotidylserine IgG antibody (1):Phosphotidylserine IgG antibody
-Phosphotidylserine IgM antibody,Lab Atoms,1830,1233,All,Phosphotidylserine IgM antibody (1):Phosphotidylserine IgM antibody
-PLA2 Receptor Antibody,Lab Atoms,12060,8820,All,PLA2 Receptor Antibody (1):PLA2 Receptor Antibody
-Plasminogen Activator Inhibitor-1 (PAI-1) SERPINE-1 4G/5G,Lab Atoms,36160,26460,All,Plasminogen Activator Inhibitor-1 (PAI-1) SERPINE-1 4G/5G (1):Plasminogen Activator Inhibitor-1 (PAI-1) SERPINE-1 4G/5G
-Platelet Antibodies Qualitative Test,Lab Atoms,10000,6272,All,Platelet Antibodies Qualitative Test (1):Platelet Antibodies Qualitative Test
-Platelet Count Thrombocyte count,Lab Atoms,300,195,All,Platelet Count Thrombocyte count (1):Platelet Count Thrombocyte count
-PLGF Placental growth factor,Lab Atoms,9050,3241,Female,PLGF Placental growth factor (1):PLGF Placental growth factor
-Pneumocystis Carinii Detection BAL/Sputum,Lab Atoms,3650,2801,All,Pneumocystis Carinii Detection BAL/Sputum (1):Pneumocystis Carinii Detection BAL/Sputum
-PNH Confirmation Test FLAER Method,Lab Atoms,17410,12348,All,PNH Confirmation Test FLAER Method (1):PNH Confirmation Test FLAER Method
-PNMA2 (MA2 / TA) Antibody Neuronal Antigen For Paraneoplastic Syndromes,Lab Atoms,7500,4704,All,PNMA2 (MA2 / TA) Antibody Neuronal Antigen For Paraneoplastic Syndromes (1):PNMA2 (MA2 / TA) Antibody Neuronal Antigen For Paraneoplastic Syndromes
-Polarising Microscopy For Crystals Includes Cell count Synovial fluid,Lab Atoms,2430,1008,All,Polarising Microscopy For Crystals Includes Cell count Synovial fluid (1):Polarising Microscopy For Crystals Includes Cell count Synovial fluid
-Pompe Disease Enzyme Assay,Lab Atoms,15660,10780,All,Pompe Disease Enzyme Assay (1):Pompe Disease Enzyme Assay
-Porphobilinogen-PBG Quantitative Urine 24H,Lab Atoms,5130,3660,All,Porphobilinogen-PBG Quantitative Urine 24H (1):Porphobilinogen-PBG Quantitative Urine 24H
-Porphobilinogen-PBG Quantitative Urine Spot,Lab Atoms,5830,3660,All,Porphobilinogen-PBG Quantitative Urine Spot (1):Porphobilinogen-PBG Quantitative Urine Spot
-Posaconazole,Lab Atoms,23710,17346,All,Posaconazole (1):Posaconazole
-Potassium Serum,Lab Atoms,430,211,All,Potassium Serum (1):Potassium Serum
-Potassium Urine 24H,Lab Atoms,740,308,All,Potassium Urine 24H (1):Potassium Urine 24H
-PRA Plasma Renin Activity,Lab Atoms,6670,4182,All,PRA Plasma Renin Activity (1):PRA Plasma Renin Activity
-PraderWilli Methylation,Lab Atoms,18750,13720,All,PraderWilli Methylation (1):PraderWilli Methylation
-Pre Albumin Transthyretin,Lab Atoms,5000,3920,All,Pre Albumin Transthyretin (1):Pre Albumin Transthyretin
-Pregnancy Test Qualitative Serum,Lab Atoms,340,281,Female,Pregnancy Test Qualitative Serum (1):Pregnancy Test Qualitative Serum
-Pregnancy Test Qualitative Urine Spot,Lab Atoms,300,248,Female,Pregnancy Test Qualitative Urine Spot (1):Pregnancy Test Qualitative Urine Spot
-Procalcitonin,Lab Atoms,5600,3139,All,Procalcitonin (1):Procalcitonin
-Progesterone (P4),Lab Atoms,1310,238,All,Progesterone (P4) (1):Progesterone (P4)
-Prolactin,Lab Atoms,710,260,All,Prolactin (1):Prolactin
-Prolactin active Monomeric prolactin,Lab Atoms,1500,1008,All,Prolactin active Monomeric prolactin (1):Prolactin active Monomeric prolactin
-Prolactin Tripooled,Lab Atoms,740,204,All,Prolactin Tripooled (1):Prolactin Tripooled
-Protein C Antigen,Lab Atoms,7500,3920,All,Protein C Antigen (1):Protein C Antigen
-Protein Electrophoresis,Lab Atoms,1190,812,All,Protein Electrophoresis (1):Protein Electrophoresis
-Protein Electrophoresis Reflex immunofixation (Qualitative),Lab Atoms,3830,2576,All,Protein Electrophoresis Reflex immunofixation (Qualitative) (1):Protein Electrophoresis Reflex immunofixation (Qualitative)
-Protein Electrophoresis Urine 24H,Lab Atoms,1150,953,All,Protein Electrophoresis Urine 24H (1):Protein Electrophoresis Urine 24H
-Protein S Activity Functional,Lab Atoms,5950,3763,All,Protein S Activity Functional (1):Protein S Activity Functional
-Protein S Antigen (Free),Lab Atoms,7920,5750,All,Protein S Antigen (Free) (1):Protein S Antigen (Free)
-Proteins / Creatinine Ratio Spot Urine,Lab Atoms,300,210,All,Proteins / Creatinine Ratio Spot Urine (1):Proteins / Creatinine Ratio Spot Urine
-Proteins Ascitic Fluid,Lab Atoms,300,207,All,Proteins Ascitic Fluid (1):Proteins Ascitic Fluid
-Proteins CSF,Lab Atoms,740,308,All,Proteins CSF (1):Proteins CSF
-Proteins PleuralFluid,Lab Atoms,740,308,All,Proteins PleuralFluid (1):Proteins PleuralFluid
-Proteins Serum,Lab Atoms,470,203,All,Proteins Serum (1):Proteins Serum
-Proteins SynovialFluid,Lab Atoms,740,308,All,Proteins SynovialFluid (1):Proteins SynovialFluid
-Proteins Urine 24H,Lab Atoms,430,210,All,Proteins Urine 24H (1):Proteins Urine 24H
-Prothrombin (Factor II) Mutation G20210A,Lab Atoms,8330,7056,All,Prothrombin (Factor II) Mutation G20210A (1):Prothrombin (Factor II) Mutation G20210A
-Prothrombin Time (PT) INR,Organ Health,700,294,All,"Prothrombin Time (PT) INR (5):Prothrombin Time (PT),INR Test For PT,Control (MNPT),PT Ratio,ISI"
-PSA Reflex Free PSA,Lab Atoms,800,575,Male,PSA Reflex Free PSA (1):PSA Reflex Free PSA
-PSA-Free Prostate Specific Antigen (Prostate Cancer Marker Test),Lab Atoms,495,255,Male,PSA-Free Prostate Specific Antigen (Prostate Cancer Marker Test) (1):PSA-Free Prostate Specific Antigen (Prostate Cancer Marker Test)
-PSA-total Prostate Specific Antigen (Prostate Cancer Marker Test),Lab Atoms,720,273,Male,PSA-total Prostate Specific Antigen (Prostate Cancer Marker Test) (1):PSA-total Prostate Specific Antigen (Prostate Cancer Marker Test)
-Pseudo Cholinesterase OPC Poisoning,Lab Atoms,1670,1119,All,Pseudo Cholinesterase OPC Poisoning (1):Pseudo Cholinesterase OPC Poisoning
-PTH-Intact Molecule Parathyroid Hormone,Lab Atoms,3330,209,All,PTH-Intact Molecule Parathyroid Hormone (1):PTH-Intact Molecule Parathyroid Hormone
-PUO Profile Pyrexia of Unknown origin,Lab Atoms,9000,5228,All,PUO Profile Pyrexia of Unknown origin (1):PUO Profile Pyrexia of Unknown origin
-Quantiferon-TB Gold Test (QFT) - Interferon Gamma Release Assay (IGRA),Lab Atoms,3810,2489,All,Quantiferon-TB Gold Test (QFT) - Interferon Gamma Release Assay (IGRA) (1):Quantiferon-TB Gold Test (QFT) - Interferon Gamma Release Assay (IGRA)
-RA Test Rheumatoid Arthritis Factor Quantitative,Lab Atoms,620,269,All,RA Test Rheumatoid Arthritis Factor Quantitative (1):RA Test Rheumatoid Arthritis Factor Quantitative
-RA test Rheumatoid Arthritis factor test Synovial Fluid,Lab Atoms,1890,1350,All,RA test Rheumatoid Arthritis factor test Synovial Fluid (1):RA test Rheumatoid Arthritis factor test Synovial Fluid
-Random Blood Sugar,Lab Atoms,300,174,All,Random Blood Sugar (1):Random Blood Sugar
-RBC Folate,Lab Atoms,3170,2129,All,RBC Folate (1):RBC Folate
-Red Blood Cells - Blood,Lab Atoms,300,196,All,Red Blood Cells - Blood (1):Red Blood Cells - Blood
-Reducing Substances Paediatric Urine,Lab Atoms,330,224,All,Reducing Substances Paediatric Urine (1):Reducing Substances Paediatric Urine
-Reducing Substances Stool,Lab Atoms,420,224,All,Reducing Substances Stool (1):Reducing Substances Stool
-Renin Direct,Lab Atoms,5170,3241,All,Renin Direct (1):Renin Direct
-Reticulocyte Count,Lab Atoms,710,228,All,Reticulocyte Count (1):Reticulocyte Count
-Retinol Binding Protien RBP,Lab Atoms,6960,5096,All,Retinol Binding Protien RBP (1):Retinol Binding Protien RBP
-Rett Syndrome MECP2 Sequencing,Lab Atoms,14730,10780,All,Rett Syndrome MECP2 Sequencing (1):Rett Syndrome MECP2 Sequencing
-Rh Antibody Titre Anti D Titre-Automated CAT,Lab Atoms,1420,953,All,Rh Antibody Titre Anti D Titre-Automated CAT (1):Rh Antibody Titre Anti D Titre-Automated CAT
-Ri Antibody Neuronal Antigen For Paraneoplastic Syndromes,Lab Atoms,7500,4704,All,Ri Antibody Neuronal Antigen For Paraneoplastic Syndromes (1):Ri Antibody Neuronal Antigen For Paraneoplastic Syndromes
-Ricketssia PCR,Lab Atoms,13390,9800,All,Ricketssia PCR (1):Ricketssia PCR
-RNP-Sm Antibody,Lab Atoms,2670,1399,All,RNP-Sm Antibody (1):RNP-Sm Antibody
-ROS 1 Rearrangement FISH,Lab Atoms,34550,25284,All,ROS 1 Rearrangement FISH (1):ROS 1 Rearrangement FISH
-Rota virus Antigen detection,Lab Atoms,2170,1457,All,Rota virus Antigen detection (1):Rota virus Antigen detection
-Routine Body Fluid Examination Ascitic Fluid,Lab Atoms,300,210,All,Routine Body Fluid Examination Ascitic Fluid (1):Routine Body Fluid Examination Ascitic Fluid
-Routine Body Fluid Examination(Synovial Fluid),Lab Atoms,1050,210,All,Routine Body Fluid Examination(Synovial Fluid) (1):Routine Body Fluid Examination(Synovial Fluid)
-Routine Examination Reflex To Cytology Ascitic Fluid,Lab Atoms,2160,896,All,Routine Examination Reflex To Cytology Ascitic Fluid (1):Routine Examination Reflex To Cytology Ascitic Fluid
-Routine examination Reflex to cytology Body fluid,Lab Atoms,2160,896,All,Routine examination Reflex to cytology Body fluid (1):Routine examination Reflex to cytology Body fluid
-Routine Examination Reflex To Cytology CSF,Lab Atoms,2160,896,All,Routine Examination Reflex To Cytology CSF (1):Routine Examination Reflex To Cytology CSF
-Routine examination Reflex to cytology Pericardial Fluid,Lab Atoms,2160,896,All,Routine examination Reflex to cytology Pericardial Fluid (1):Routine examination Reflex to cytology Pericardial Fluid
-Routine Examination Reflex To Cytology Pleural Fluid,Lab Atoms,1080,896,All,Routine Examination Reflex To Cytology Pleural Fluid (1):Routine Examination Reflex To Cytology Pleural Fluid
-Routine examination Reflex to cytology Prostatic Fluid,Lab Atoms,2160,896,Male,Routine examination Reflex to cytology Prostatic Fluid (1):Routine examination Reflex to cytology Prostatic Fluid
-Routine examination Reflex to cytology Synovial Fluid,Lab Atoms,2160,896,All,Routine examination Reflex to cytology Synovial Fluid (1):Routine examination Reflex to cytology Synovial Fluid
-RPR,Lab Atoms,590,200,All,RPR (1):RPR
-RSV-Respiratory Syncytial Virus IgG antibody,Lab Atoms,3170,2129,All,RSV-Respiratory Syncytial Virus IgG antibody (1):RSV-Respiratory Syncytial Virus IgG antibody
-RSV-Respiratory Syncytial Virus IgM antibody,Lab Atoms,3170,2129,All,RSV-Respiratory Syncytial Virus IgM antibody (1):RSV-Respiratory Syncytial Virus IgM antibody
-RUBELLA (GERMAN MEASLES) AVIDITY IgG,Lab Atoms,890,673,All,RUBELLA (GERMAN MEASLES) AVIDITY IgG (1):RUBELLA (GERMAN MEASLES) AVIDITY IgG
-Rubella (German measles) virus Avidity test,Lab Atoms,2000,1345,All,Rubella (German measles) virus Avidity test (1):Rubella (German measles) virus Avidity test
-Rubella (German Measles) Virus IgG And IgM Antibody,Lab Atoms,710,255,All,Rubella (German Measles) Virus IgG And IgM Antibody (1):Rubella (German Measles) Virus IgG And IgM Antibody
-Rubella (German Measles) Virus IgG Antibody,Lab Atoms,710,225,All,Rubella (German Measles) Virus IgG Antibody (1):Rubella (German Measles) Virus IgG Antibody
-Rubella (German measles) virus IgM antibody,Lab Atoms,710,224,All,Rubella (German measles) virus IgM antibody (1):Rubella (German measles) virus IgM antibody
-Rubella (German measles) virus RNA detection by PCR Amniotic Fluid,Lab Atoms,8910,5880,Female,Rubella (German measles) virus RNA detection by PCR Amniotic Fluid (1):Rubella (German measles) virus RNA detection by PCR Amniotic Fluid
-Rubella (German Measles) Virus RNA Detection By PCR Blood,Lab Atoms,5000,3136,All,Rubella (German Measles) Virus RNA Detection By PCR Blood (1):Rubella (German Measles) Virus RNA Detection By PCR Blood
-Rubella (German measles) virus RNA detection by PCR CSF,Lab Atoms,8910,5880,All,Rubella (German measles) virus RNA detection by PCR CSF (1):Rubella (German measles) virus RNA detection by PCR CSF
-Rubella (German measles) virus RNA detection by PCR CVS,Lab Atoms,8910,5880,Female,Rubella (German measles) virus RNA detection by PCR CVS (1):Rubella (German measles) virus RNA detection by PCR CVS
-Rubella (German Measles) Virus RNA Detection By PCR Urine,Lab Atoms,8840,5880,All,Rubella (German Measles) Virus RNA Detection By PCR Urine (1):Rubella (German Measles) Virus RNA Detection By PCR Urine
-SCA Comprehensive Panel SCA1 2 3 6 7 12 and 17 Autosomal,Lab Atoms,33480,24500,All,SCA Comprehensive Panel SCA1 2 3 6 7 12 and 17 Autosomal (1):SCA Comprehensive Panel SCA1 2 3 6 7 12 and 17 Autosomal
-SCA1 Spinocerebellar Ataxia Type 1  CAG Repeats,Lab Atoms,4830,3032,All,SCA1 Spinocerebellar Ataxia Type 1  CAG Repeats (1):SCA1 Spinocerebellar Ataxia Type 1  CAG Repeats
-SCA12 Spinocerebellar Ataxia Type 12  CAG Repeats,Lab Atoms,4830,3032,All,SCA12 Spinocerebellar Ataxia Type 12  CAG Repeats (1):SCA12 Spinocerebellar Ataxia Type 12  CAG Repeats
-SCA17 PCR-Fragment Analysis,Lab Atoms,7770,5684,All,SCA17 PCR-Fragment Analysis (1):SCA17 PCR-Fragment Analysis
-SCA2 Spinocerebellar Ataxia Type 2  CAG Repeats,Lab Atoms,4830,3032,All,SCA2 Spinocerebellar Ataxia Type 2  CAG Repeats (1):SCA2 Spinocerebellar Ataxia Type 2  CAG Repeats
-SCA3 (MJD) Spinocerebellar Ataxia Type 3  CAG Repeats,Lab Atoms,4830,3032,All,SCA3 (MJD) Spinocerebellar Ataxia Type 3  CAG Repeats (1):SCA3 (MJD) Spinocerebellar Ataxia Type 3  CAG Repeats
-SCA6 Spinocerebellar Ataxia Type 6  CAG Repeats,Lab Atoms,4830,3032,All,SCA6 Spinocerebellar Ataxia Type 6  CAG Repeats (1):SCA6 Spinocerebellar Ataxia Type 6  CAG Repeats
-SCA7 Spinocerebellar Ataxia Type 7  CAG Repeats,Lab Atoms,4830,3032,All,SCA7 Spinocerebellar Ataxia Type 7  CAG Repeats (1):SCA7 Spinocerebellar Ataxia Type 7  CAG Repeats
-Scl-70 Antibody (Anti-topoisomerase I) Serum,Lab Atoms,2580,1345,All,Scl-70 Antibody (Anti-topoisomerase I) Serum (1):Scl-70 Antibody (Anti-topoisomerase I) Serum
-Scrub Typhus IgG,Lab Atoms,630,312,All,Scrub Typhus IgG (1):Scrub Typhus IgG
-Scrub Typhus IgM,Lab Atoms,420,273,All,Scrub Typhus IgM (1):Scrub Typhus IgM
-Scrub typhus profile Weil felix and scrub typhus-IgM,Lab Atoms,4242,1233,All,Scrub typhus profile Weil felix and scrub typhus-IgM (1):Scrub typhus profile Weil felix and scrub typhus-IgM
-Selenium Blood,Lab Atoms,2100,1799,All,Selenium Blood (1):Selenium Blood
-Selenium Serum,Lab Atoms,4170,3025,All,Selenium Serum (1):Selenium Serum
-Selenium Urine,Lab Atoms,6700,4900,All,Selenium Urine (1):Selenium Urine
-Selenium Urine 24H,Lab Atoms,6700,4900,All,Selenium Urine 24H (1):Selenium Urine 24H
-Serine Quantitative Plasma,Lab Atoms,15940,11662,All,Serine Quantitative Plasma (1):Serine Quantitative Plasma
-Serine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Serine Quantitative Urine 24H (1):Serine Quantitative Urine 24H
-Serotonin 5-Hydroxy Tryptamine Serum,Lab Atoms,5000,4390,All,Serotonin 5-Hydroxy Tryptamine Serum (1):Serotonin 5-Hydroxy Tryptamine Serum
-Serotonin 5-Hydroxy Tryptamine Urine,Lab Atoms,7000,4390,All,Serotonin 5-Hydroxy Tryptamine Urine (1):Serotonin 5-Hydroxy Tryptamine Urine
-Serum Ascites Albumin Gradient (SAAG),Lab Atoms,480,449,All,Serum Ascites Albumin Gradient (SAAG) (1):Serum Ascites Albumin Gradient (SAAG)
-SGOT/AST,Lab Atoms,360,202,All,SGOT/AST (1):SGOT/AST
-SGPT/ALT,Lab Atoms,360,202,All,SGPT/ALT (1):SGPT/ALT
-SHBG Sex Hormone Binding Globulin,Lab Atoms,4700,414,All,SHBG Sex Hormone Binding Globulin (1):SHBG Sex Hormone Binding Globulin
-Sickling Test,Lab Atoms,640,228,All,Sickling Test (1):Sickling Test
-Silver Blood,Lab Atoms,9380,6860,All,Silver Blood (1):Silver Blood
-Sirolimus,Lab Atoms,8330,5228,All,Sirolimus (1):Sirolimus
-SLA Soluble Liver Antigen,Lab Atoms,3500,2927,All,SLA Soluble Liver Antigen (1):SLA Soluble Liver Antigen
-Sm Antibody Smith Antibody,Lab Atoms,2580,1345,All,Sm Antibody Smith Antibody (1):Sm Antibody Smith Antibody
-SMA Carrier Detection Genetic Disorders,Lab Atoms,17410,12740,All,SMA Carrier Detection Genetic Disorders (1):SMA Carrier Detection Genetic Disorders
-Sodium Body Fluid,Lab Atoms,1080,308,All,Sodium Body Fluid (1):Sodium Body Fluid
-Sodium Serum,Lab Atoms,310,211,All,Sodium Serum (1):Sodium Serum
-Sodium Urine 24H,Lab Atoms,740,281,All,Sodium Urine 24H (1):Sodium Urine 24H
-Soluble Transferrin Receptor sTFR,Lab Atoms,1650,1110,All,Soluble Transferrin Receptor sTFR (1):Soluble Transferrin Receptor sTFR
-Spectral Karyotyping (SKY) (m-FISH) 24 Color Painting Blood,Lab Atoms,43200,31360,All,Spectral Karyotyping (SKY) (m-FISH) 24 Color Painting Blood (1):Spectral Karyotyping (SKY) (m-FISH) 24 Color Painting Blood
-Spectral Karyotyping (SKY) (m-FISH) 24 Color Painting Bone Marrow,Lab Atoms,43200,31360,All,Spectral Karyotyping (SKY) (m-FISH) 24 Color Painting Bone Marrow (1):Spectral Karyotyping (SKY) (m-FISH) 24 Color Painting Bone Marrow
-Sperm Antibody-Total ASAB,Lab Atoms,920,755,All,Sperm Antibody-Total ASAB (1):Sperm Antibody-Total ASAB
-Sphingomyelinase Niemann Pick Disease,Lab Atoms,15660,10780,All,Sphingomyelinase Niemann Pick Disease (1):Sphingomyelinase Niemann Pick Disease
-Spinal Muscular Atrophy (SMA ) Microdeletion SMN1 Gene Deletion Blood,Lab Atoms,8840,6468,All,Spinal Muscular Atrophy (SMA ) Microdeletion SMN1 Gene Deletion Blood (1):Spinal Muscular Atrophy (SMA ) Microdeletion SMN1 Gene Deletion Blood
-SRY Deletion,Lab Atoms,8250,4900,All,SRY Deletion (1):SRY Deletion
-SSA-Antibody Ro,Lab Atoms,2580,1345,All,SSA-Antibody Ro (1):SSA-Antibody Ro
-SSB-Antibody La,Lab Atoms,2580,1345,All,SSB-Antibody La (1):SSB-Antibody La
-Stone Analysis,Lab Atoms,980,910,All,Stone Analysis (1):Stone Analysis
-Stone Analysis Gall Bladder Calculus,Lab Atoms,980,910,All,Stone Analysis Gall Bladder Calculus (1):Stone Analysis Gall Bladder Calculus
-Stone Analysis Other calculus,Lab Atoms,1830,1233,All,Stone Analysis Other calculus (1):Stone Analysis Other calculus
-Stone Analysis Urine Calculus,Lab Atoms,1830,910,All,Stone Analysis Urine Calculus (1):Stone Analysis Urine Calculus
-Stool Routine And Microscopic Examination,Organ Health,290,167,All,"Stool Routine And Microscopic Examination (10):Color Stool,Consistency Stool,Mucus Stool,Blood Stool,Pus Cells Stool,RBC Stool,Cysts Stool,Parasites Stool,OVA Stool,Others Stool"
-Streptococcus group B Antigen detection CSF,Lab Atoms,1760,1345,All,Streptococcus group B Antigen detection CSF (1):Streptococcus group B Antigen detection CSF
-Streptococcus group B Antigen detection Serum,Lab Atoms,2000,1345,All,Streptococcus group B Antigen detection Serum (1):Streptococcus group B Antigen detection Serum
-Streptococcus pneumoniae Antigen detection CSF,Lab Atoms,1760,1345,All,Streptococcus pneumoniae Antigen detection CSF (1):Streptococcus pneumoniae Antigen detection CSF
-Streptococcus pneumoniae Antigen detection Serum,Lab Atoms,2000,1345,All,Streptococcus pneumoniae Antigen detection Serum (1):Streptococcus pneumoniae Antigen detection Serum
-Streptococcus pneumoniae Antigen detection Urine,Lab Atoms,1760,1345,All,Streptococcus pneumoniae Antigen detection Urine (1):Streptococcus pneumoniae Antigen detection Urine
-Sucrose Lysis Test Acidified serum test Serum & Blood,Lab Atoms,950,896,All,Sucrose Lysis Test Acidified serum test Serum & Blood (1):Sucrose Lysis Test Acidified serum test Serum & Blood
-Sulfamethoxazole By Elisa,Lab Atoms,429,253,All,Sulfamethoxazole By Elisa (1):Sulfamethoxazole By Elisa
-Swab For MRSA,Lab Atoms,276,251,All,Swab For MRSA (1):Swab For MRSA
-Swasthya Mitra ADVANCE,Wellness Bundle,1300,1099,All,"Swasthya Mitra ADVANCE (68):Blood Glucose Fasting (1):Blood Glucose Fasting,ESR Automated (1):ESR Automated,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width), Neutrophils, Eosinophils, Lymphocytes, Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,KFT With K (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR,Lipid Profile (9):Cholesterol-Total Serum,HDL Cholesterol Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,CHOL/HDL RATIO,LDL Cholesterol Cal,VLDL Cholesterol Cal,LDL / HDL Cholesterol Ratio Cal,HDL / LDL Cholesterol Ratio Cal,Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio,Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive, HbA1c (2):Glycated Hemoglobin (HbA1c),Average blood glucose,Iron Studies (4):Iron Serum,TIBC,UIBC Serum,Transferrin Saturation"
-Swasthya Mitra Antenatal Profile (Random Sugar),Wellness Bundle,1200,999,All,"Swasthya Mitra Antenatal Profile (Random Sugar) (54):Anti HCV Antibody (qualitative) (1):Anti HCV Antibody (qualitative),ESR Automated (1):ESR Automated,Hepatitis B Virus (HBV) HbsAg-Screening Surface Antigen (1):Hepatitis B Virus (HBV) HbsAg-Screening Surface Antigen,HIV 1&2 Antibodies (1):HIV 1&2 Antibodies,Random Blood Sugar (1):Random Blood Sugar,RPR (1):RPR,TSH Ultra - Sensitive (1):TSH Ultra - Sensitive,Blood Group Profile ABO & Rh Typing (manual), Blood (2):Blood Group ABO,Blood Group RH Typing,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,Urine Routine & Microscopy Extended (21):pH Urine,Specific gravity,Urobilinogen,Colour,Transparency,Sugar,Blood,Red Blood Cells,Pus cells (Leukocytes),Epithelial cells,Crystals,Cast,Bacteria,Yeast Cells,Nitrate,URINE KETONE,URINE PROTEIN,Leucocyte Esterase,Bile Pigments (Bilirubin),Others - Urine,Volume - Urine"
-SWASTHYA Mitra APLA Panel,Wellness Bundle,5000,3899,All,"SWASTHYA Mitra APLA Panel (5):Beta 2 Glycoprotein 1 IgG Antibody Serum (1):Beta 2 Glycoprotein 1 IgG Antibody Serum,Beta 2 Glycoprotein 1 IgM Antibody Serum (1):Beta 2 Glycoprotein 1 IgM Antibody Serum,Cardiolipin Antibody ACL-IgG Antibody (1):Cardiolipin Antibody ACL-IgG Antibody,Cardiolipin Antibody ACL-IgM Antibody (1):Cardiolipin Antibody ACL-IgM Antibody,Lupus Anticoagulant Confirmatory Test (1):Lupus Anticoagulant Confirmatory Test"
-SWASTHYA Mitra Arthritis Panel Advance,Wellness Bundle,1500,1274,All,"SWASTHYA Mitra Arthritis Panel Advance (30):ASO Titre Quantitative Serum (1):ASO Titre Quantitative Serum,CRP (C Reactive Protein) Quantitative Serum (1):CRP (C Reactive Protein) Quantitative Serum,ESR Automated (1):ESR Automated,RA Test Rheumatoid Arthritis Factor Quantitative (1):RA Test Rheumatoid Arthritis Factor Quantitative,Uric Acid Serum (1):Uric Acid Serum,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index, CCP (Antibody Cyclic Citrullinated Peptide) (1):CCP (Antibody Cyclic Citrullinated Peptide)"
-SWASTHYA Mitra Arthritis Panel Basic,Wellness Bundle,1000,849,All,"SWASTHYA Mitra Arthritis Panel Basic (29):ASO Titre Quantitative Serum (1):ASO Titre Quantitative Serum,CRP (C Reactive Protein) Quantitative Serum (1):CRP (C Reactive Protein) Quantitative Serum,ESR Automated (1):ESR Automated,RA Test Rheumatoid Arthritis Factor Quantitative (1):RA Test Rheumatoid Arthritis Factor Quantitative,Uric Acid Serum (1):Uric Acid Serum,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index"
-Swasthya Mitra BASIC,Wellness Bundle,1000,799,All,"Swasthya Mitra BASIC (62):Blood Glucose Fasting (1):Blood Glucose Fasting,ESR Automated (1):ESR Automated,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width), Neutrophils, Eosinophils, Lymphocytes, Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,KFT With K (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR,Lipid Profile (9):Cholesterol-Total Serum,HDL Cholesterol Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,CHOL/HDL RATIO,LDL Cholesterol Cal,VLDL Cholesterol Cal,LDL / HDL Cholesterol Ratio Cal,HDL / LDL Cholesterol Ratio Cal,Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio,Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive"
-Swasthya Mitra COMPLETE,Wellness Bundle,2500,1959,All,"Swasthya Mitra COMPLETE (97):Amylase Enzymatic Serum (1):Amylase Enzymatic Serum,Apolipoproteins A1 Serum (1):Apolipoproteins A1 Serum,Apolipoproteins B Serum (1):Apolipoproteins B Serum,Blood Glucose Fasting (1):Blood Glucose Fasting,ESR Automated (1):ESR Automated,Hepatitis B Virus (HBV) HbsAg-Screening Surface Antigen (1):Hepatitis B Virus (HBV) HbsAg-Screening Surface Antigen,HsCRP High Sensitivity CRP (1):HsCRP High Sensitivity CRP,Vitamin B12 Cyanocobalamin (1):Vitamin B12 Cyanocobalamin,Vitamin D Total-25 Hydroxy (1):Vitamin D Total-25 Hydroxy,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,HbA1c (2):Glycated Hemoglobin (HbA1c),Average blood glucose,Iron Studies With Ferritin (5):Ferritin,Iron Serum,TIBC,UIBC Serum,Transferrin Saturation,KFT With K (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR,Lipid Profile (9):Cholesterol-Total Serum,HDL Cholesterol Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,CHOL/HDL RATIO,LDL Cholesterol Cal,VLDL Cholesterol Cal,LDL / HDL Cholesterol Ratio Cal,HDL / LDL Cholesterol Ratio Cal,Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio,Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive,Urine Routine & Microscopy Extended (21):pH Urine,Specific gravity,Urobilinogen,Colour,Transparency,Sugar,Blood,Red Blood Cells,Pus cells (Leukocytes),Epithelial cells,Crystals,Cast,Bacteria,Yeast Cells,Nitrate,URINE KETONE,URINE PROTEIN,Leucocyte Esterase,Bile Pigments (Bilirubin),Others - Urine,Volume - Urine"
-Swasthya Mitra PREMIUM,Wellness Bundle,2100,1372,All,"Swasthya Mitra PREMIUM (70):Blood Glucose Fasting (1):Blood Glucose Fasting,ESR Automated (1):ESR Automated,Vitamin B12 Cyanocobalamin (1):Vitamin B12 Cyanocobalamin, Vitamin D Total-25 Hydroxy (1):Vitamin D Total-25 Hydroxy, COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width), Neutrophils, Eosinophils, Lymphocytes, Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,KFT With K (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR,Lipid Profile (9):Cholesterol-Total Serum,HDL Cholesterol Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,CHOL/HDL RATIO,LDL Cholesterol Cal,VLDL Cholesterol Cal,LDL / HDL Cholesterol Ratio Cal,HDL / LDL Cholesterol Ratio Cal,Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio,Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive, HbA1c (2):Glycated Hemoglobin (HbA1c),Average blood glucose,Iron Studies (4):Iron Serum,TIBC,UIBC Serum,Transferrin Saturation"
-Swasthya Mitra PreOperative Panel,Wellness Bundle,1400,1199,All,"Swasthya Mitra PreOperative Panel (40):Anti HCV Antibody (qualitative) (1):Anti HCV Antibody (qualitative),BUN Urea Nitrogen Serum (1):BUN Urea Nitrogen Serum,Creatinine Serum (1):Creatinine Serum,ESR Automated (1):ESR Automated,Hepatitis B Virus (HBV) HbsAg-Screening Surface Antigen (1):Hepatitis B Virus (HBV) HbsAg-Screening Surface Antigen,HIV 1&2 Antibodies (1):HIV 1&2 Antibodies,Random Blood Sugar (1):Random Blood Sugar,RPR (1):RPR,TSH Ultra - Sensitive (1):TSH Ultra - Sensitive,Blood Group Profile ABO & Rh Typing (manual), Blood (2):Blood Group ABO,Blood Group RH Typing,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,Prothrombin Time (PT) INR (5):Prothrombin Time (PT),INR Test For PT,Control (MNPT),PT Ratio,ISI"
-Swasthya Mitra Super,Wellness Bundle,2300,1568,All,"Swasthya Mitra Super (72):Blood Glucose Fasting (1):Blood Glucose Fasting,CRP (C Reactive Protein) Quantitative Serum (1):CRP (C Reactive Protein) Quantitative Serum,ESR Automated (1):ESR Automated,RA Test Rheumatoid Arthritis Factor Quantitative (1):RA Test Rheumatoid Arthritis Factor Quantitative,Vitamin B12 Cyanocobalamin (1):Vitamin B12 Cyanocobalamin,Vitamin D Total-25 Hydroxy (1):Vitamin D Total-25 Hydroxy,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,HbA1c (2):Glycated Hemoglobin (HbA1c),Average blood glucose,Iron Studies (4):Iron Serum,TIBC,UIBC Serum,Transferrin Saturation,KFT With K (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR,Lipid Profile Advance (9):Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio,Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio,Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive"
-Swasthya Mitra Super With PSA,Wellness Bundle,2500,1627,Male,"Swasthya Mitra Super With PSA (94):Blood Glucose Fasting (1):Blood Glucose Fasting,CRP (C Reactive Protein) Quantitative Serum (1):CRP (C Reactive Protein) Quantitative Serum,ESR Automated (1):ESR Automated,RA Test Rheumatoid Arthritis Factor Quantitative (1):RA Test Rheumatoid Arthritis Factor Quantitative,PSA-total Prostate Specific Antigen (Prostate Cancer Marker Test) (1):PSA-total Prostate Specific Antigen (Prostate Cancer Marker Test), Vitamin B12 Cyanocobalamin (1):Vitamin B12 Cyanocobalamin,Vitamin D Total-25 Hydroxy (1):Vitamin D Total-25 Hydroxy,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,HbA1c (2):Glycated Hemoglobin (HbA1c),Average blood glucose,Iron Studies (4):Iron Serum,TIBC,UIBC Serum,Transferrin Saturation,KFT With K (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR,Lipid Profile Advance (9):Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio,Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio,Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive, Urine Routine & Microscopy Extended (21):pH Urine,Specific gravity,Urobilinogen,Colour,Transparency,Sugar,Blood,Red Blood Cells,Pus cells (Leukocytes),Epithelial cells,Crystals,Cast,Bacteria,Yeast Cells,Nitrate,URINE KETONE,URINE PROTEIN,Leucocyte Esterase,Bile Pigments (Bilirubin),Others - Urine,Volume - Urine"
-t(1;19): By FISH E2A (ALL) Bone Marrow,Lab Atoms,7590,6201,All,t(1;19): By FISH E2A (ALL) Bone Marrow (1):t(1;19): By FISH E2A (ALL) Bone Marrow
-t(1;19):By FISH E2A (ALL) Leukemic Blood,Lab Atoms,10530,7644,All,t(1;19):By FISH E2A (ALL) Leukemic Blood (1):t(1;19):By FISH E2A (ALL) Leukemic Blood
-t(11q23): by FISH MLL gene rearrangement (ALL AML) Bone Marrow,Lab Atoms,7590,6201,All,t(11q23): by FISH MLL gene rearrangement (ALL AML) Bone Marrow (1):t(11q23): by FISH MLL gene rearrangement (ALL AML) Bone Marrow
-t(12;21): by FISH TEL / AML1 (ALL) Bone Marrow,Lab Atoms,7590,6201,All,t(12;21): by FISH TEL / AML1 (ALL) Bone Marrow (1):t(12;21): by FISH TEL / AML1 (ALL) Bone Marrow
-t(12;21): by FISH TEL / AML1 (ALL) Leukemic Blood,Lab Atoms,9500,7762,All,t(12;21): by FISH TEL / AML1 (ALL) Leukemic Blood (1):t(12;21): by FISH TEL / AML1 (ALL) Leukemic Blood
-T(15;17): By PCR PML Ra Ra (AML-M3) Blood,Lab Atoms,13390,9604,All,T(15;17): By PCR PML Ra Ra (AML-M3) Blood (1):T(15;17): By PCR PML Ra Ra (AML-M3) Blood
-t(15;17): by PCR PML Ra Ra (AML-M3) Bone Marrow,Lab Atoms,13230,9604,All,t(15;17): by PCR PML Ra Ra (AML-M3) Bone Marrow (1):t(15;17): by PCR PML Ra Ra (AML-M3) Bone Marrow
-t(4q12): by FISH PDGFR Alpha Rearrangement (HES) Bone Marrow,Lab Atoms,13230,9604,All,t(4q12): by FISH PDGFR Alpha Rearrangement (HES) Bone Marrow (1):t(4q12): by FISH PDGFR Alpha Rearrangement (HES) Bone Marrow
-t(5q33): by FISH PDGFR Beta Rearrangement (HES) Blood,Lab Atoms,13230,9604,All,t(5q33): by FISH PDGFR Beta Rearrangement (HES) Blood (1):t(5q33): by FISH PDGFR Beta Rearrangement (HES) Blood
-t(5q33): by FISH PDGFR Beta Rearrangement (HES) Bone Marrow,Lab Atoms,13230,9604,All,t(5q33): by FISH PDGFR Beta Rearrangement (HES) Bone Marrow (1):t(5q33): by FISH PDGFR Beta Rearrangement (HES) Bone Marrow
-t(8;21): by FISH ETO / AML1 (AML-M2) Bone Marrow,Lab Atoms,11610,7644,All,t(8;21): by FISH ETO / AML1 (AML-M2) Bone Marrow (1):t(8;21): by FISH ETO / AML1 (AML-M2) Bone Marrow
-t(8;21): by FISH ETO / AML1 (AML-M2) Leukemic Blood,Lab Atoms,9500,7762,All,t(8;21): by FISH ETO / AML1 (AML-M2) Leukemic Blood (1):t(8;21): by FISH ETO / AML1 (AML-M2) Leukemic Blood
-t(9;22): by FISH Bcr-Abl (Philadelphia) Bone Marrow,Lab Atoms,7130,4077,All,t(9;22): by FISH Bcr-Abl (Philadelphia) Bone Marrow (1):t(9;22): by FISH Bcr-Abl (Philadelphia) Bone Marrow
-T(9;22): By FISH Bcr-Abl (Philadelphia) Leukemic Blood,Lab Atoms,11880,4077,All,T(9;22): By FISH Bcr-Abl (Philadelphia) Leukemic Blood (1):T(9;22): By FISH Bcr-Abl (Philadelphia) Leukemic Blood
-T(922): By Real Time PCR Bcr-Abl International Scale Blood,Lab Atoms,10000,6272,All,T(922): By Real Time PCR Bcr-Abl International Scale Blood (1):T(922): By Real Time PCR Bcr-Abl International Scale Blood
-T3 Free Free Tri-Iodothyronine,Lab Atoms,600,188,All,T3 Free Free Tri-Iodothyronine (1):T3 Free Free Tri-Iodothyronine
-T3 Total Tri Iodothyronine,Lab Atoms,430,164,All,T3 Total Tri Iodothyronine (1):T3 Total Tri Iodothyronine
-T4 Free Free Thyroxine,Lab Atoms,600,186,All,T4 Free Free Thyroxine (1):T4 Free Free Thyroxine
-T4 Total Thyroxine,Lab Atoms,430,167,All,T4 Total Thyroxine (1):T4 Total Thyroxine
-Tacrolimus By CMIA,Lab Atoms,7902,5163,All,Tacrolimus By CMIA (1):Tacrolimus By CMIA
-Tacrolimus By LCMS,Lab Atoms,6000,3763,All,Tacrolimus By LCMS (1):Tacrolimus By LCMS
-TB Detection By PCR (AFB Detection By DNA PCR),Lab Atoms,3330,2184,All,TB Detection By PCR (AFB Detection By DNA PCR) (1):TB Detection By PCR (AFB Detection By DNA PCR)
-TB Detection By PCRBlood,Lab Atoms,3670,2184,All,TB Detection By PCRBlood (1):TB Detection By PCRBlood
-TB GOLD PLUS INTERFERON GAMMA RELEASE ASSAY (IGRA),Lab Atoms,5000,3528,All,TB GOLD PLUS INTERFERON GAMMA RELEASE ASSAY (IGRA) (1):TB GOLD PLUS INTERFERON GAMMA RELEASE ASSAY (IGRA)
-TCR-Alpha Beta,Lab Atoms,6160,4508,All,TCR-Alpha Beta (1):TCR-Alpha Beta
-TCR-Gamma Delta,Lab Atoms,6160,4508,All,TCR-Gamma Delta (1):TCR-Gamma Delta
-TDT (Nuclear),Lab Atoms,2740,2576,All,TDT (Nuclear) (1):TDT (Nuclear)
-Testosterone Bioavailable,Lab Atoms,3240,2688,All,Testosterone Bioavailable (1):Testosterone Bioavailable
-Testosterone Free,Lab Atoms,2380,372,All,Testosterone Free (1):Testosterone Free
-Testosterone Total,Lab Atoms,920,332,All,Testosterone Total (1):Testosterone Total
-Tetanus Toxoid-IgG Quantitative Test,Lab Atoms,10710,7840,All,Tetanus Toxoid-IgG Quantitative Test (1):Tetanus Toxoid-IgG Quantitative Test
-Thallium Blood,Lab Atoms,3240,3025,All,Thallium Blood (1):Thallium Blood
-Thallium Serum,Lab Atoms,8040,7560,All,Thallium Serum (1):Thallium Serum
-Thallium Urine Spot,Lab Atoms,8100,5880,All,Thallium Urine Spot (1):Thallium Urine Spot
-Theophylline,Lab Atoms,1650,1110,All,Theophylline (1):Theophylline
-THIAMINE (VITAMIN B1)-By Elisa Method,Lab Atoms,300,196,All,THIAMINE (VITAMIN B1)-By Elisa Method (1):THIAMINE (VITAMIN B1)-By Elisa Method
-Threonine Quantitative Serum,Lab Atoms,15940,11662,All,Threonine Quantitative Serum (1):Threonine Quantitative Serum
-Threonine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Threonine Quantitative Urine 24H (1):Threonine Quantitative Urine 24H
-Thrombin Time (TT) Citrated plasma,Lab Atoms,1280,1008,All,Thrombin Time (TT) Citrated plasma (1):Thrombin Time (TT) Citrated plasma
-Thrombophilia Profile-1,Lab Atoms,27500,17248,All,Thrombophilia Profile-1 (1):Thrombophilia Profile-1
-Thrombophilia Profile-2,Lab Atoms,15830,9932,All,Thrombophilia Profile-2 (1):Thrombophilia Profile-2
-Thrombotic Profile,Lab Atoms,41850,16204,All,Thrombotic Profile (1):Thrombotic Profile
-Thrombotic Risk DNA Panel,Lab Atoms,29460,21560,All,Thrombotic Risk DNA Panel (1):Thrombotic Risk DNA Panel
-Thyroglobulin Antibody ATA CSF,Lab Atoms,3650,1345,All,Thyroglobulin Antibody ATA CSF (1):Thyroglobulin Antibody ATA CSF
-Thyroglobulin Tg,Lab Atoms,2090,1737,All,Thyroglobulin Tg (1):Thyroglobulin Tg
-"Thyroid Profile-Free (FT3, FT4 & TSH)",Organ Health,950,343,All,"Thyroid Profile-Free (FT3, FT4 & TSH) (3):T3 Free Free Tri-Iodothyronine,T4 Free Free Thyroxine,TSH Ultra - Sensitive"
-"Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive)",Organ Health,650,200,All,"Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive"
-Thyroxine Binding Globulin (TBG),Lab Atoms,13390,9800,All,Thyroxine Binding Globulin (TBG) (1):Thyroxine Binding Globulin (TBG)
-TIBC,Lab Atoms,300,190,All,TIBC (1):TIBC
-TISSUE PROCESSING (PER PARAFFIN BLOCK),Lab Atoms,2379,1037,All,TISSUE PROCESSING (PER PARAFFIN BLOCK) (1):TISSUE PROCESSING (PER PARAFFIN BLOCK)
-Tissue Transglutaminase Antibody - IgA,Lab Atoms,2719,517,All,Tissue Transglutaminase Antibody - IgA (1):Tissue Transglutaminase Antibody - IgA
-TNF Alpha Tumour Necrosis Factor,Lab Atoms,6500,4077,All,TNF Alpha Tumour Necrosis Factor (1):TNF Alpha Tumour Necrosis Factor
-Torch 10,Organ Health,4520,1802,All,"Torch 10 (10):CMV IgG Antibody Serum,CMV IgM Antibody Serum,HSV-1 (Herpes Simplex Virus-1) IgG Antibody,HSV-1 (Herpes Simplex Virus-1) IgM Antibody,HSV-2 (Herpes Simplex Virus-2) IgG antibody,HSV-2 (Herpes Simplex Virus-2) IgM antibody,Rubella (German Measles) Virus IgG Antibody,Rubella (German measles) virus IgM antibody,Toxoplasma-IgG IgG Antibody,Toxoplasma-IgM IgM Antibody"
-TORCH By PCR,Lab Atoms,10830,5821,All,TORCH By PCR (1):TORCH By PCR
-TORCH by PCR Amniotic Fluid,Lab Atoms,20250,14700,Female,TORCH by PCR Amniotic Fluid (1):TORCH by PCR Amniotic Fluid
-TORCH By PCR Chorionic Villus,Lab Atoms,20090,14700,Female,TORCH By PCR Chorionic Villus (1):TORCH By PCR Chorionic Villus
-TORCH by PCR CSF,Lab Atoms,20250,14700,All,TORCH by PCR CSF (1):TORCH by PCR CSF
-TORCH by PCR Urine,Lab Atoms,20250,14700,All,TORCH by PCR Urine (1):TORCH by PCR Urine
-Torch-4 IgG,Organ Health,1660,647,All,"Torch-4 IgG (4):CMV IgG Antibody Serum,HSV-1&2 (Herpes Simplex Virus-1&2) IgG antibody,Rubella (German Measles) Virus IgG Antibody,Toxoplasma-IgG IgG Antibody"
-TORCH-4 IgM,Organ Health,1660,728,All,"TORCH-4 IgM (4):CMV IgM Antibody Serum,HSV-1&2 (Herpes Simplex Virus-1&2) IgM antibody,Rubella (German measles) virus IgM antibody,Toxoplasma-IgM IgM Antibody"
-TORCH-5 IgG,Organ Health,2380,896,All,"TORCH-5 IgG (5):CMV IgG Antibody Serum,HSV-1 (Herpes Simplex Virus-1) IgG Antibody,HSV-2 (Herpes Simplex Virus-2) IgG antibody,Rubella (German Measles) Virus IgG Antibody,Toxoplasma-IgG IgG Antibody"
-TORCH-5 IgM,Organ Health,2380,944,All,"TORCH-5 IgM (5):CMV IgM Antibody Serum,HSV-1 (Herpes Simplex Virus-1) IgM Antibody,HSV-2 (Herpes Simplex Virus-2) IgM antibody,Rubella (German measles) virus IgM antibody,Toxoplasma-IgM IgM Antibody"
-Torch-8,Organ Health,3330,1375,All,"Torch-8 (8):CMV IgG Antibody Serum,CMV IgM Antibody Serum,HSV-1&2 (Herpes Simplex Virus-1&2) IgG antibody,HSV-1&2 (Herpes Simplex Virus-1&2) IgM antibody,Rubella (German Measles) Virus IgG Antibody,Rubella (German measles) virus IgM antibody,Toxoplasma-IgG IgG Antibody,Toxoplasma-IgM IgM Antibody"
-Toxoplasma Avidity test,Lab Atoms,2000,1345,All,Toxoplasma Avidity test (1):Toxoplasma Avidity test
-Toxoplasma DNA detection by PCR Amniotic Fluid,Lab Atoms,8910,5880,Female,Toxoplasma DNA detection by PCR Amniotic Fluid (1):Toxoplasma DNA detection by PCR Amniotic Fluid
-Toxoplasma DNA Detection By PCR Blood,Lab Atoms,5000,3136,All,Toxoplasma DNA Detection By PCR Blood (1):Toxoplasma DNA Detection By PCR Blood
-Toxoplasma DNA detection by PCR Chorionic Villus,Lab Atoms,8910,5880,Female,Toxoplasma DNA detection by PCR Chorionic Villus (1):Toxoplasma DNA detection by PCR Chorionic Villus
-Toxoplasma DNA detection by PCR Cord Blood,Lab Atoms,8910,5880,All,Toxoplasma DNA detection by PCR Cord Blood (1):Toxoplasma DNA detection by PCR Cord Blood
-Toxoplasma DNA detection by PCR CSF,Lab Atoms,8910,5880,All,Toxoplasma DNA detection by PCR CSF (1):Toxoplasma DNA detection by PCR CSF
-Toxoplasma DNA Detection By PCR Urine,Lab Atoms,8040,5880,All,Toxoplasma DNA Detection By PCR Urine (1):Toxoplasma DNA Detection By PCR Urine
-Toxoplasma-IgG & IgM IgG & IgM Antibody,Lab Atoms,2500,340,All,Toxoplasma-IgG & IgM IgG & IgM Antibody (1):Toxoplasma-IgG & IgM IgG & IgM Antibody
-Toxoplasma-IgG IgG Antibody,Lab Atoms,710,252,All,Toxoplasma-IgG IgG Antibody (1):Toxoplasma-IgG IgG Antibody
-Toxoplasma-IgM IgM Antibody,Lab Atoms,710,279,All,Toxoplasma-IgM IgM Antibody (1):Toxoplasma-IgM IgM Antibody
-TPHA,Lab Atoms,330,281,All,TPHA (1):TPHA
-TPMT Enzyme Activity Thiopurine Methyl Transferase,Lab Atoms,12150,10081,All,TPMT Enzyme Activity Thiopurine Methyl Transferase (1):TPMT Enzyme Activity Thiopurine Methyl Transferase
-TPO (Thyroid Peroxidase) Antibody Microsomal Antibody CSF,Lab Atoms,3380,1345,All,TPO (Thyroid Peroxidase) Antibody Microsomal Antibody CSF (1):TPO (Thyroid Peroxidase) Antibody Microsomal Antibody CSF
-TPO (Thyroid Peroxidase) Antibody Microsomal Antibody Serum,Lab Atoms,3450,391,All,TPO (Thyroid Peroxidase) Antibody Microsomal Antibody Serum (1):TPO (Thyroid Peroxidase) Antibody Microsomal Antibody Serum
-TRAB (TSH Receptor Antibody (TRAb) IgG),Lab Atoms,6830,3585,All,TRAB (TSH Receptor Antibody (TRAb) IgG) (1):TRAB (TSH Receptor Antibody (TRAb) IgG)
-Transferrin,Lab Atoms,1490,1233,All,Transferrin (1):Transferrin
-Triglycerides Body Fluid,Lab Atoms,1010,336,All,Triglycerides Body Fluid (1):Triglycerides Body Fluid
-Triglycerides Serum,Lab Atoms,470,207,All,Triglycerides Serum (1):Triglycerides Serum
-Triglycerides Urine,Lab Atoms,1010,336,All,Triglycerides Urine (1):Triglycerides Urine
-Tripeptidyl Peptidase 1 Blood,Lab Atoms,12960,8820,All,Tripeptidyl Peptidase 1 Blood (1):Tripeptidyl Peptidase 1 Blood
-Trisomy (Aneuploidy) for Chromosome 13 & 21 Amniotic Fluid,Lab Atoms,13230,4600,Female,Trisomy (Aneuploidy) for Chromosome 13 & 21 Amniotic Fluid (1):Trisomy (Aneuploidy) for Chromosome 13 & 21 Amniotic Fluid
-Trisomy (Aneuploidy) for Chromosome 13 & 21 Blood,Lab Atoms,7260,4600,All,Trisomy (Aneuploidy) for Chromosome 13 & 21 Blood (1):Trisomy (Aneuploidy) for Chromosome 13 & 21 Blood
-Trisomy (Aneuploidy) For Chromosome 13 & 21 Chorionic Villus,Lab Atoms,7330,4600,Female,Trisomy (Aneuploidy) For Chromosome 13 & 21 Chorionic Villus (1):Trisomy (Aneuploidy) For Chromosome 13 & 21 Chorionic Villus
-Trisomy (Aneuploidy) for Chromosome 13 & 21 Cord blood,Lab Atoms,13230,4600,All,Trisomy (Aneuploidy) for Chromosome 13 & 21 Cord blood (1):Trisomy (Aneuploidy) for Chromosome 13 & 21 Cord blood
-Trisomy (Aneuploidy) For Chromosome 13 & 21 POC,Lab Atoms,7330,4600,All,Trisomy (Aneuploidy) For Chromosome 13 & 21 POC (1):Trisomy (Aneuploidy) For Chromosome 13 & 21 POC
-Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y Amniotic Fluid,Lab Atoms,13330,7056,Female,Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y Amniotic Fluid (1):Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y Amniotic Fluid
-Trisomy (Aneuploidy) for Chromosome 13 18 21 X Y Blood,Lab Atoms,7560,7056,All,Trisomy (Aneuploidy) for Chromosome 13 18 21 X Y Blood (1):Trisomy (Aneuploidy) for Chromosome 13 18 21 X Y Blood
-Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y Chorionic Villus,Lab Atoms,13330,8364,Female,Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y Chorionic Villus (1):Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y Chorionic Villus
-Trisomy (Aneuploidy) for Chromosome 13 18 21 X Y Cord blood,Lab Atoms,23760,8364,All,Trisomy (Aneuploidy) for Chromosome 13 18 21 X Y Cord blood (1):Trisomy (Aneuploidy) for Chromosome 13 18 21 X Y Cord blood
-Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y POC,Lab Atoms,13330,8364,All,Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y POC (1):Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y POC
-Trisomy (Aneuploidy) for Chromosome 18 X & Y Blood,Lab Atoms,8250,4914,All,Trisomy (Aneuploidy) for Chromosome 18 X & Y Blood (1):Trisomy (Aneuploidy) for Chromosome 18 X & Y Blood
-Trisomy (Aneuploidy) For Chromosome 18 X & Y Chorionic Villus,Lab Atoms,7830,4914,Female,Trisomy (Aneuploidy) For Chromosome 18 X & Y Chorionic Villus (1):Trisomy (Aneuploidy) For Chromosome 18 X & Y Chorionic Villus
-Trisomy (Aneuploidy) for Chromosome 18 X & Y Cord blood,Lab Atoms,14310,4914,All,Trisomy (Aneuploidy) for Chromosome 18 X & Y Cord blood (1):Trisomy (Aneuploidy) for Chromosome 18 X & Y Cord blood
-Trisomy (Aneuploidy) for Chromosome 18 X Y Amniotic fluid,Lab Atoms,14310,4914,Female,Trisomy (Aneuploidy) for Chromosome 18 X Y Amniotic fluid (1):Trisomy (Aneuploidy) for Chromosome 18 X Y Amniotic fluid
-Trisomy 12 by FISH CLL Leukemic Blood,Lab Atoms,10530,7644,All,Trisomy 12 by FISH CLL Leukemic Blood (1):Trisomy 12 by FISH CLL Leukemic Blood
-Trisomy 8 by FISH AML MDS Blood,Lab Atoms,10530,7644,All,Trisomy 8 by FISH AML MDS Blood (1):Trisomy 8 by FISH AML MDS Blood
-Trisomy 8 by FISH AML MDS Bone Marrow,Lab Atoms,10530,7644,All,Trisomy 8 by FISH AML MDS Bone Marrow (1):Trisomy 8 by FISH AML MDS Bone Marrow
-Troponin I (HS Quantitative),Lab Atoms,900,588,All,Troponin I (HS Quantitative) (1):Troponin I (HS Quantitative)
-Troponin I (Qualitative),Lab Atoms,2290,308,All,Troponin I (Qualitative) (1):Troponin I (Qualitative)
-Troponin T (Qualitative),Lab Atoms,4000,1008,All,Troponin T (Qualitative) (1):Troponin T (Qualitative)
-Trypanosoma Cruzi IgG,Lab Atoms,5630,4116,All,Trypanosoma Cruzi IgG (1):Trypanosoma Cruzi IgG
-TSH Ultra - Sensitive,Lab Atoms,620,186,All,TSH Ultra - Sensitive (1):TSH Ultra - Sensitive
-TTG Antibody-IgG Tissue TransglutaminaseCeliac Disease,Lab Atoms,1390,784,All,TTG Antibody-IgG Tissue TransglutaminaseCeliac Disease (1):TTG Antibody-IgG Tissue TransglutaminaseCeliac Disease
-Typhi Dot IgG,Lab Atoms,300,211,All,Typhi Dot IgG (1):Typhi Dot IgG
-Typhi Dot IgM,Lab Atoms,590,200,All,Typhi Dot IgM (1):Typhi Dot IgM
-Typhoid DNA Blood,Lab Atoms,14730,10780,All,Typhoid DNA Blood (1):Typhoid DNA Blood
-Typhoid DNA CSF,Lab Atoms,14850,10780,All,Typhoid DNA CSF (1):Typhoid DNA CSF
-Tyrosine Quantitative,Lab Atoms,15940,11662,All,Tyrosine Quantitative (1):Tyrosine Quantitative
-Tyrosine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Tyrosine Quantitative Urine 24H (1):Tyrosine Quantitative Urine 24H
-Tzanck Smear Vesicle Fluid,Lab Atoms,1080,449,All,Tzanck Smear Vesicle Fluid (1):Tzanck Smear Vesicle Fluid
-U1-SnRNP (68 KDa),Lab Atoms,2580,1737,All,U1-SnRNP (68 KDa) (1):U1-SnRNP (68 KDa)
-UGT1A1 Gene Polymorphism TA Repeat,Lab Atoms,10000,7840,All,UGT1A1 Gene Polymorphism TA Repeat (1):UGT1A1 Gene Polymorphism TA Repeat
-UIBC Serum,Lab Atoms,310,176,All,UIBC Serum (1):UIBC Serum
-Urea Clearance Test,Lab Atoms,740,561,All,Urea Clearance Test (1):Urea Clearance Test
-Urea Serum,Lab Atoms,310,203,All,Urea Serum (1):Urea Serum
-Uric Acid Serum,Lab Atoms,310,207,All,Uric Acid Serum (1):Uric Acid Serum
-Uric Acid Spot Urine,Lab Atoms,748,360,All,Uric Acid Spot Urine (1):Uric Acid Spot Urine
-URINE ELECTROLYTES,Lab Atoms,1158,673,All,URINE ELECTROLYTES (1):URINE ELECTROLYTES
-Urine For Cytology Test,Lab Atoms,300,200,All,Urine For Cytology Test (1):Urine For Cytology Test
-URINE KETONE,Lab Atoms,300,239,All,URINE KETONE (1):URINE KETONE
-URINE PROTEIN,Lab Atoms,300,228,All,URINE PROTEIN (1):URINE PROTEIN
-Urine Routine & Microscopy Extended,Organ Health,260,249,All,"Urine Routine & Microscopy Extended (21):pH Urine,Specific gravity,Urobilinogen,Colour,Transparency,Sugar,Blood,Red Blood Cells,Pus cells (Leukocytes),Epithelial cells,Crystals,Cast,Bacteria,Yeast Cells,Nitrate,URINE KETONE,URINE PROTEIN,Leucocyte Esterase,Bile Pigments (Bilirubin),Others - Urine,Volume - Urine"
-URINE SPOT SODIUM,Lab Atoms,486,281,All,URINE SPOT SODIUM (1):URINE SPOT SODIUM
-URINE SUGAR,Lab Atoms,300,196,All,URINE SUGAR (1):URINE SUGAR
-Urobilinogen,Lab Atoms,300,196,All,Urobilinogen (1):Urobilinogen
-Valproic Acid Sodium Valporate,Lab Atoms,2487,1625,All,Valproic Acid Sodium Valporate (1):Valproic Acid Sodium Valporate
-Vancomycin,Lab Atoms,16070,11760,All,Vancomycin (1):Vancomycin
-VDRL CSF,Lab Atoms,300,224,All,VDRL CSF (1):VDRL CSF
-VGCC Antibody Voltage Gated Calcium Channel,Lab Atoms,32400,19992,All,VGCC Antibody Voltage Gated Calcium Channel (1):VGCC Antibody Voltage Gated Calcium Channel
-VGKC (LG1 and CASPR2) Antibody Autoimmune encephalitis CSF,Lab Atoms,21600,15680,All,VGKC (LG1 and CASPR2) Antibody Autoimmune encephalitis CSF (1):VGKC (LG1 and CASPR2) Antibody Autoimmune encephalitis CSF
-VGKC (LG1 And CASPR2) Antibody Autoimmune Encephalitis Serum,Lab Atoms,21430,15680,All,VGKC (LG1 And CASPR2) Antibody Autoimmune Encephalitis Serum (1):VGKC (LG1 And CASPR2) Antibody Autoimmune Encephalitis Serum
-Vitamin A Retinol,Lab Atoms,2400,1372,All,Vitamin A Retinol (1):Vitamin A Retinol
-Vitamin B1 Thiamine,Lab Atoms,5500,3450,All,Vitamin B1 Thiamine (1):Vitamin B1 Thiamine
-Vitamin B12 Active Holo Transcobalamin,Lab Atoms,1910,430,All,Vitamin B12 Active Holo Transcobalamin (1):Vitamin B12 Active Holo Transcobalamin
-Vitamin B12 Cyanocobalamin,Lab Atoms,830,277,All,Vitamin B12 Cyanocobalamin (1):Vitamin B12 Cyanocobalamin
-Vitamin B2 Riboflavin,Lab Atoms,5000,3136,All,Vitamin B2 Riboflavin (1):Vitamin B2 Riboflavin
-Vitamin B3 (Niacin),Lab Atoms,11400,7448,All,Vitamin B3 (Niacin) (1):Vitamin B3 (Niacin)
-Vitamin B6 Pyridoxal Phosphate Blood,Lab Atoms,5000,1679,All,Vitamin B6 Pyridoxal Phosphate Blood (1):Vitamin B6 Pyridoxal Phosphate Blood
-Vitamin C Ascorbic Acid,Lab Atoms,2860,1679,All,Vitamin C Ascorbic Acid (1):Vitamin C Ascorbic Acid
-Vitamin D Total-25 Hydroxy,Lab Atoms,830,301,All,Vitamin D Total-25 Hydroxy (1):Vitamin D Total-25 Hydroxy
-Vitamin D-125-Dihydroxy,Lab Atoms,4520,3346,All,Vitamin D-125-Dihydroxy (1):Vitamin D-125-Dihydroxy
-Vitamin E Tocopherol,Lab Atoms,6670,4182,All,Vitamin E Tocopherol (1):Vitamin E Tocopherol
-Vitamin K1,Lab Atoms,10710,7840,All,Vitamin K1 (1):Vitamin K1
-VMA Vanillyl Mandelic Acid Urine 24H,Lab Atoms,4790,3450,All,VMA Vanillyl Mandelic Acid Urine 24H (1):VMA Vanillyl Mandelic Acid Urine 24H
-Voriconazole,Lab Atoms,8670,5769,All,Voriconazole (1):Voriconazole
-VRE Screen Vancomycin Resistant Enterococci perianal swab,Lab Atoms,2700,1869,All,VRE Screen Vancomycin Resistant Enterococci perianal swab (1):VRE Screen Vancomycin Resistant Enterococci perianal swab
-Vw-Von Willebrand Antigen Citrated Plasma,Lab Atoms,13599,8886,All,Vw-Von Willebrand Antigen Citrated Plasma (1):Vw-Von Willebrand Antigen Citrated Plasma
-VZV-Varicella Zoster Virus DNA detection by PCR Amniotic fluid,Lab Atoms,8910,5880,Female,VZV-Varicella Zoster Virus DNA detection by PCR Amniotic fluid (1):VZV-Varicella Zoster Virus DNA detection by PCR Amniotic fluid
-VZV-Varicella Zoster Virus DNA Detection By PCR Blood,Lab Atoms,5000,3136,All,VZV-Varicella Zoster Virus DNA Detection By PCR Blood (1):VZV-Varicella Zoster Virus DNA Detection By PCR Blood
-VZV-Varicella Zoster Virus DNA detection by PCR CSF,Lab Atoms,8910,5880,All,VZV-Varicella Zoster Virus DNA detection by PCR CSF (1):VZV-Varicella Zoster Virus DNA detection by PCR CSF
-VZV-Varicella Zoster Virus DNA detection by PCR CVS,Lab Atoms,8910,5880,Female,VZV-Varicella Zoster Virus DNA detection by PCR CVS (1):VZV-Varicella Zoster Virus DNA detection by PCR CVS
-VZV-Varicella Zoster Virus DNA detection by PCR Vesicle fluid / swab,Lab Atoms,8910,5880,All,VZV-Varicella Zoster Virus DNA detection by PCR Vesicle fluid / swab (1):VZV-Varicella Zoster Virus DNA detection by PCR Vesicle fluid / swab
-VZV-Varicella Zoster Virus IgG Antibody,Lab Atoms,2380,1792,All,VZV-Varicella Zoster Virus IgG Antibody (1):VZV-Varicella Zoster Virus IgG Antibody
-VZV-Varicella Zoster Virus IgM Antibody,Lab Atoms,2670,1792,All,VZV-Varicella Zoster Virus IgM Antibody (1):VZV-Varicella Zoster Virus IgM Antibody
-Warfarin Sensitivity CYP2C9*2 CYP2C9*3 &VKORC1 Mutation,Lab Atoms,32680,23912,All,Warfarin Sensitivity CYP2C9*2 CYP2C9*3 &VKORC1 Mutation (1):Warfarin Sensitivity CYP2C9*2 CYP2C9*3 &VKORC1 Mutation
-Water Chemical Analysis,Lab Atoms,3750,3528,All,Water Chemical Analysis (1):Water Chemical Analysis
-Water Culture For Coliforms,Lab Atoms,1000,673,All,Water Culture For Coliforms (1):Water Culture For Coliforms
-Water Culture Test,Lab Atoms,300,228,All,Water Culture Test (1):Water Culture Test
-WBC:Total & Differential Counts Leucocytes Body Fluids,Lab Atoms,690,281,All,WBC:Total & Differential Counts Leucocytes Body Fluids (1):WBC:Total & Differential Counts Leucocytes Body Fluids
-WBC-Total Counts Leucocytes,Lab Atoms,330,200,All,WBC-Total Counts Leucocytes (1):WBC-Total Counts Leucocytes
-WBC-Total Counts Leucocytes Body Fluids,Lab Atoms,350,224,All,WBC-Total Counts Leucocytes Body Fluids (1):WBC-Total Counts Leucocytes Body Fluids
-Weil Felix Test,Lab Atoms,1420,953,All,Weil Felix Test (1):Weil Felix Test
-West Nile Virus IgG,Lab Atoms,8710,6370,All,West Nile Virus IgG (1):West Nile Virus IgG
-West Nile Virus IgM,Lab Atoms,8710,6370,All,West Nile Virus IgM (1):West Nile Virus IgM
-West Nile Virus PCR,Lab Atoms,13390,9800,All,West Nile Virus PCR (1):West Nile Virus PCR
-Whole Exome Sequencing 50MB(80-100x),Lab Atoms,89290,78400,All,Whole Exome Sequencing 50MB(80-100x) (1):Whole Exome Sequencing 50MB(80-100x)
-Whole Mitochondrial Genome Sequencing,Lab Atoms,42860,31360,All,Whole Mitochondrial Genome Sequencing (1):Whole Mitochondrial Genome Sequencing
-Widal Profile,Organ Health,410,183,All,"Widal Profile (4):Typhi O,Typhi H,Typhi AH,Typhi BH"
-X And Y (Sex Mismatch) by FISH Bone Marrow Transplant Blood,Lab Atoms,11880,8036,All,X And Y (Sex Mismatch) by FISH Bone Marrow Transplant Blood (1):X And Y (Sex Mismatch) by FISH Bone Marrow Transplant Blood
-X And Y (Sex Mismatch) by FISH Bone Marrow Transplant Bone Marrow,Lab Atoms,11880,8036,All,X And Y (Sex Mismatch) by FISH Bone Marrow Transplant Bone Marrow (1):X And Y (Sex Mismatch) by FISH Bone Marrow Transplant Bone Marrow
-Y Chromosome Microdeletion Analysis 16 STS Markers (only For Males) Blood,Lab Atoms,18210,13328,Male,Y Chromosome Microdeletion Analysis 16 STS Markers (only For Males) Blood (1):Y Chromosome Microdeletion Analysis 16 STS Markers (only For Males) Blood
-Yersinia Enterocolitica Culture Only Stool,Lab Atoms,4020,2939,All,Yersinia Enterocolitica Culture Only Stool (1):Yersinia Enterocolitica Culture Only Stool
-Yo Antibody Neuronal Antibody For Paraneoplastic Syndromes,Lab Atoms,7500,4704,All,Yo Antibody Neuronal Antibody For Paraneoplastic Syndromes (1):Yo Antibody Neuronal Antibody For Paraneoplastic Syndromes
-ZAP-70,Lab Atoms,14730,10780,All,ZAP-70 (1):ZAP-70
-Zika Virus Serum Or Urine,Lab Atoms,17410,12740,All,Zika Virus Serum Or Urine (1):Zika Virus Serum Or Urine
-Zinc,Lab Atoms,2630,223,All,Zinc (1):Zinc
+Kidney Function Test (KFT),Organ Health,900,216,All,"KFT With K (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR"
+Kidney Function Test Advance(P),Organ Health,1330,216,All,"Kidney Function Test (KFT) (10):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR"
+KOH MOUNT FUNGUS,Lab Atoms,300,316,All,"Kidney Function Test Advance (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR"
+KRAS Mutation Detection Codon 12/13 Tissue,Lab Atoms,20250,181,All,KOH MOUNT FUNGUS (1):KOH MOUNT FUNGUS
+Lactate CSF,Lab Atoms,2840,6272,All,KRAS Mutation Detection Codon 12/13 Tissue (1):KRAS Mutation Detection Codon 12/13 Tissue
+Lactate Plasma,Lab Atoms,1670,1119,All,Lactate CSF (1):Lactate CSF
+Lambda Light Chains By Flow Cytometry,Lab Atoms,7290,882,All,Lactate Plasma (1):Lactate Plasma
+Lamotrigine Level,Lab Atoms,10980,4404,All,Lambda Light Chains By Flow Cytometry (1):Lambda Light Chains By Flow Cytometry
+LAP Score Leucocyte Alkaline Phosphatase,Lab Atoms,1490,8036,All,Lamotrigine Level (1):Lamotrigine Level
+LC 1 Antibody Liver Cytosolic Antigen Type-1,Lab Atoms,4670,1233,All,LAP Score Leucocyte Alkaline Phosphatase (1):LAP Score Leucocyte Alkaline Phosphatase
+LD bodies Leishmania Dodovani bodies Blood,Lab Atoms,1500,2927,All,LC 1 Antibody Liver Cytosolic Antigen Type-1 (1):LC 1 Antibody Liver Cytosolic Antigen Type-1
+LD bodies Leishmania Dodovani bodies Bone Marrow,Lab Atoms,2570,1008,All,LD bodies Leishmania Dodovani bodies Blood (1):LD bodies Leishmania Dodovani bodies Blood
+LD Leigh'S Disease,Lab Atoms,40180,1008,All,LD bodies Leishmania Dodovani bodies Bone Marrow (1):LD bodies Leishmania Dodovani bodies Bone Marrow
+LDH Body Fluid,Lab Atoms,651,28420,All,LD Leigh'S Disease (1):LD Leigh'S Disease
+LDH Isoenzymes Gel Electrophoresis Serum,Lab Atoms,12420,426,All,LDH Body Fluid (1):LDH Body Fluid
+LDH Lactate Dehydrogenase Ascitic Fluid,Lab Atoms,1220,4182,All,LDH Isoenzymes Gel Electrophoresis Serum (1):LDH Isoenzymes Gel Electrophoresis Serum
+LDH Lactate Dehydrogenase Peritoneal Fluid,Lab Atoms,1220,426,All,LDH Lactate Dehydrogenase Ascitic Fluid (1):LDH Lactate Dehydrogenase Ascitic Fluid
+LDH Lactate Dehydrogenase Pleural Fluid,Lab Atoms,1220,426,All,LDH Lactate Dehydrogenase Peritoneal Fluid (1):LDH Lactate Dehydrogenase Peritoneal Fluid
+LDH Lactate Dehydrogenase Serum,Lab Atoms,590,426,All,LDH Lactate Dehydrogenase Pleural Fluid (1):LDH Lactate Dehydrogenase Pleural Fluid
+LDL Cholesterol -Direct,Lab Atoms,710,214,All,LDH Lactate Dehydrogenase Serum (1):LDH Lactate Dehydrogenase Serum
+Lead Blood,Lab Atoms,2920,192,All,LDL Cholesterol -Direct (1):LDL Cholesterol -Direct
+Lead Urine Spot,Lab Atoms,2920,1541,All,Lead Blood (1):Lead Blood
+Legionella Pneumophila Antigen Detection Urine,Lab Atoms,7500,1541,All,Lead Urine Spot (1):Lead Urine Spot
+Legionella Pneumophila IgG antibodies,Lab Atoms,4170,5488,All,Legionella Pneumophila Antigen Detection Urine (1):Legionella Pneumophila Antigen Detection Urine
+Legionella Pneumophila IgM antibodies,Lab Atoms,4170,2801,All,Legionella Pneumophila IgG antibodies (1):Legionella Pneumophila IgG antibodies
+Leishmania Antibody-IgG,Lab Atoms,2830,2801,All,Legionella Pneumophila IgM antibodies (1):Legionella Pneumophila IgM antibodies
+Leishmania Culture Blood,Lab Atoms,1690,1904,All,Leishmania Antibody-IgG (1):Leishmania Antibody-IgG
+Leishmania Culture Bone Marrow,Lab Atoms,1690,1399,All,Leishmania Culture Blood (1):Leishmania Culture Blood
+Leishmania Culture Liver Aspirate,Lab Atoms,2080,1399,All,Leishmania Culture Bone Marrow (1):Leishmania Culture Bone Marrow
+Leishmania Culture Splenic Aspirate,Lab Atoms,2080,1399,All,Leishmania Culture Liver Aspirate (1):Leishmania Culture Liver Aspirate
+Leptin Human,Lab Atoms,5000,1399,All,Leishmania Culture Splenic Aspirate (1):Leishmania Culture Splenic Aspirate
+Leptospira Detection By Smear Examination,Lab Atoms,810,3920,All,Leptin Human (1):Leptin Human
+Leptospira Detection by smear examination CSF,Lab Atoms,950,616,All,Leptospira Detection By Smear Examination (1):Leptospira Detection By Smear Examination
+Leptospira Detection By Smear Examination Urine,Lab Atoms,1080,728,All,Leptospira Detection by smear examination CSF (1):Leptospira Detection by smear examination CSF
+Leptospira DNA detection by PCR Blood,Lab Atoms,3330,561,All,Leptospira Detection By Smear Examination Urine (1):Leptospira Detection By Smear Examination Urine
+Leptospira DNA Detection By PCR Urine,Lab Atoms,3330,2241,All,Leptospira DNA detection by PCR Blood (1):Leptospira DNA detection by PCR Blood
+Leptospira IgG antibodies,Lab Atoms,1150,2241,All,Leptospira DNA Detection By PCR Urine (1):Leptospira DNA Detection By PCR Urine
+Leptospira IgM antibodies,Lab Atoms,1190,1051,All,Leptospira IgG antibodies (1):Leptospira IgG antibodies
+Leptospira Profile Leptospira IgG IgM Detection,Lab Atoms,3270,1119,All,Leptospira IgM antibodies (1):Leptospira IgM antibodies
+Leucine Quantitative Plasma,Lab Atoms,16070,2576,All,Leptospira Profile Leptospira IgG IgM Detection (1):Leptospira Profile Leptospira IgG IgM Detection
+Leucine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Leucine Quantitative Plasma (1):Leucine Quantitative Plasma
+Leucocyte Esterase,Lab Atoms,500,11662,All,Leucine Quantitative Urine 24H (1):Leucine Quantitative Urine 24H
+Leukemia -Acute Myleoid Leukemia Panel AML Blood,Lab Atoms,16800,196,All,Leucocyte Esterase (1):Leucocyte Esterase
+Leukemia ALL panel by FISH Adult Bone Marrow,Lab Atoms,35100,10976,All,Leukemia -Acute Myleoid Leukemia Panel AML Blood (1):Leukemia -Acute Myleoid Leukemia Panel AML Blood
+Leukemia AML panel by FISH Bone Marrow,Lab Atoms,40500,13068,All,Leukemia ALL panel by FISH Adult Bone Marrow (1):Leukemia ALL panel by FISH Adult Bone Marrow
+Leukemia AML panel by FISH Leukemic Blood,Lab Atoms,40500,15680,All,Leukemia AML panel by FISH Bone Marrow (1):Leukemia AML panel by FISH Bone Marrow
+Leukemia AML Panel By Flowcytometry Blood,Lab Atoms,15830,15680,All,Leukemia AML panel by FISH Leukemic Blood (1):Leukemia AML panel by FISH Leukemic Blood
+Leukemia Characterisation Panel For CLPD Immunophenotyping  Cytogenetic Studies Blood,Lab Atoms,33000,9932,All,Leukemia AML Panel By Flowcytometry Blood (1):Leukemia AML Panel By Flowcytometry Blood
+Leukemia Characterisation Panel for CLPD Immunophenotyping  Cytogenetic studies Bone marrow,Lab Atoms,53460,20698,All,Leukemia Characterisation Panel For CLPD Immunophenotyping  Cytogenetic Studies Blood (1):Leukemia Characterisation Panel For CLPD Immunophenotyping  Cytogenetic Studies Blood
+Leukemia CLL panel by FISH Bone Marrow,Lab Atoms,37800,20698,All,Leukemia Characterisation Panel for CLPD Immunophenotyping  Cytogenetic studies Bone marrow (1):Leukemia Characterisation Panel for CLPD Immunophenotyping  Cytogenetic studies Bone marrow
+Leukemia CLL Panel By FISH Leukemic Blood,Lab Atoms,37800,14636,All,Leukemia CLL panel by FISH Bone Marrow (1):Leukemia CLL panel by FISH Bone Marrow
+Leukemia CLL Panel By Flowcytometry Blood,Lab Atoms,20000,14636,All,Leukemia CLL Panel By FISH Leukemic Blood (1):Leukemia CLL Panel By FISH Leukemic Blood
+Leukemia CLL panel by flowcytometry Bone marrow,Lab Atoms,32400,12544,All,Leukemia CLL Panel By Flowcytometry Blood (1):Leukemia CLL Panel By Flowcytometry Blood
+Leukemia CMPD Panel by FISH Bone marrow,Lab Atoms,23760,12544,All,Leukemia CLL panel by flowcytometry Bone marrow (1):Leukemia CLL panel by flowcytometry Bone marrow
+Leukemia eosinophilia panel by FISH Bone Marrow,Lab Atoms,32400,9199,All,Leukemia CMPD Panel by FISH Bone marrow (1):Leukemia CMPD Panel by FISH Bone marrow
+Leukemia Eosinophilia panel by FISH Leukemic Blood,Lab Atoms,32400,12544,All,Leukemia eosinophilia panel by FISH Bone Marrow (1):Leukemia eosinophilia panel by FISH Bone Marrow
+Leukemia MDS panel by FISH Bone Marrow,Lab Atoms,24300,12544,All,Leukemia Eosinophilia panel by FISH Leukemic Blood (1):Leukemia Eosinophilia panel by FISH Leukemic Blood
+Leukemia MDS panel by FISH Leukemic Blood,Lab Atoms,24300,9408,All,Leukemia MDS panel by FISH Bone Marrow (1):Leukemia MDS panel by FISH Bone Marrow
+Leukemia MRD For B ALL,Lab Atoms,38840,9408,All,Leukemia MDS panel by FISH Leukemic Blood (1):Leukemia MDS panel by FISH Leukemic Blood
+Leukemia MRD For Lymphoma/ CLPD/ Lymphoma,Lab Atoms,38840,28420,All,Leukemia MRD For B ALL (1):Leukemia MRD For B ALL
+Leukemia Multiple myeloma panel Cytogenetics FISH (11q Del 13q Del 17q Del IGH) Bone Marrow,Lab Atoms,41850,28420,All,Leukemia MRD For Lymphoma/ CLPD/ Lymphoma (1):Leukemia MRD For Lymphoma/ CLPD/ Lymphoma
+Leukemia Panel-Ph Like B-ALL Blood,Lab Atoms,72201,16204,All,Leukemia Multiple myeloma panel Cytogenetics FISH (11q Del 13q Del 17q Del IGH) Bone Marrow (1):Leukemia Multiple myeloma panel Cytogenetics FISH (11q Del 13q Del 17q Del IGH) Bone Marrow
+LEUKEMIA PANEL-T-ALL BLOOD,Lab Atoms,60801,47172,All,Leukemia Panel-Ph Like B-ALL Blood (1):Leukemia Panel-Ph Like B-ALL Blood
+Leukemia-Acute Panel By Flowcytometry Blood,Lab Atoms,18330,39724,All,LEUKEMIA PANEL-T-ALL BLOOD (1):LEUKEMIA PANEL-T-ALL BLOOD
+Leukemia-Acute Panel By Flowcytometry Bone Marrow,Lab Atoms,28350,11500,All,Leukemia-Acute Panel By Flowcytometry Blood (1):Leukemia-Acute Panel By Flowcytometry Blood
+Levetiracetam,Lab Atoms,9210,9932,All,Leukemia-Acute Panel By Flowcytometry Bone Marrow (1):Leukemia-Acute Panel By Flowcytometry Bone Marrow
+LH-Luteinizing Hormone,Lab Atoms,710,6740,All,Levetiracetam (1):Levetiracetam
+LHON Leber'S Hereditary Optic Neuropathy,Lab Atoms,42860,206,All,LH-Luteinizing Hormone (1):LH-Luteinizing Hormone
+Lipase Serum,Lab Atoms,590,31360,All,LHON Leber'S Hereditary Optic Neuropathy (1):LHON Leber'S Hereditary Optic Neuropathy
+Lipase Urine,Lab Atoms,1780,216,All,Lipase Serum (1):Lipase Serum
+Lipid Profile – Advanced Cardiac(P),Organ Health,7600,728,All,Lipase Urine (1):Lipase Urine
+Lipid Profile,Organ Health,650,2099,All,"Lipid Profile – Advanced Cardiac (15):HsCRP High Sensitivity CRP,Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio,Apolipoproteins A1 Serum,Apolipoproteins B Serum,Apolipoproteins B/A1 Serum (Apolipoproteins B-A1-B/A1 Ratio),Homocysteine,Lp(a) Lipoprotein(a) Serum,Apolipoproteins B Serum,Apolipoproteins B/A1 Serum (Apolipoproteins B,A1,B/A1 Ratio) RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio"
+Lipid Profile (Non Fasting),Organ Health,750,227,All,"Lipid Profile (9):Cholesterol-Total Serum,HDL Cholesterol Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,CHOL/HDL RATIO,LDL Cholesterol Cal,VLDL Cholesterol Cal,LDL / HDL Cholesterol Ratio Cal,HDL / LDL Cholesterol Ratio Cal"
+Lipid Profile Advance,Organ Health,950,235,All,"Lipid Profile (Non-Fasting) (9):Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio"
+Lipid Profile-Extended(P),Organ Health,2370,238,All,"Lipid Profile Advance (9):Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio"
+Lipoprotein Electrophoresis,Lab Atoms,4170,910,All,"Lipid Profile-Extended (12):Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio,Apolipoproteins A1 Serum,Apolipoproteins B Serum,Apolipoproteins B/A1 Serum (Apolipoproteins B-A1-B/A1 Ratio) RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio"
+Lithium,Lab Atoms,710,2801,All,Lipoprotein Electrophoresis (1):Lipoprotein Electrophoresis
+Liver Function Test,Organ Health,650,277,All,Lithium (1):Lithium
+Liver Kidney Microsome (LKM) - 1 Antibody,Lab Atoms,2500,216,All,"Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio"
+LKM1 By IFA Liver Kidney Microsomes Reflex To End Point Titre,Lab Atoms,3080,1679,All,Liver Kidney Microsome (LKM) - 1 Antibody (1):Liver Kidney Microsome (LKM) - 1 Antibody
+Lp(a) Lipoprotein(a),Lab Atoms,2260,2072,All,LKM1 By IFA Liver Kidney Microsomes Reflex To End Point Titre (1):LKM1 By IFA Liver Kidney Microsomes Reflex To End Point Titre
+Lp-PLA2 PLAC,Lab Atoms,4170,263,All,Lp(a) Lipoprotein(a) (1):Lp(a) Lipoprotein(a)
+LUNG CANCER TARGETED THERAPY PANEL,Lab Atoms,60354,2801,All,Lp-PLA2 PLAC (1):Lp-PLA2 PLAC
+Lupus Anticoagulant Confirmatory Test,Lab Atoms,2860,37240,All,LUNG CANCER TARGETED THERAPY PANEL (1):LUNG CANCER TARGETED THERAPY PANEL
+Lyme Borrelia Burgdorferi IgG Antibodies By EIA,Lab Atoms,2830,2129,All,Lupus Anticoagulant Confirmatory Test (1):Lupus Anticoagulant Confirmatory Test
+Lyme Borrelia Burgdorferi IgM Antibodies By EIA,Lab Atoms,2830,1904,All,Lyme Borrelia Burgdorferi IgG Antibodies By EIA (1):Lyme Borrelia Burgdorferi IgG Antibodies By EIA
+LymeBorrelia BurgdorferiIgM antibodies CSF,Lab Atoms,8640,1904,All,Lyme Borrelia Burgdorferi IgM Antibodies By EIA (1):Lyme Borrelia Burgdorferi IgM Antibodies By EIA
+Lymphoma Panel by IHC,Lab Atoms,27000,1792,All,LymeBorrelia BurgdorferiIgM antibodies CSF (1):LymeBorrelia BurgdorferiIgM antibodies CSF
+Lysine Quantitative Plasma,Lab Atoms,15940,17640,All,Lymphoma Panel by IHC (1):Lymphoma Panel by IHC
+Lysine Quantitative Urine,Lab Atoms,15940,11662,All,Lysine Quantitative Plasma (1):Lysine Quantitative Plasma
+Macro TSH,Lab Atoms,830,11662,All,Lysine Quantitative Urine (1):Lysine Quantitative Urine
+MAG Antibodies Demyelinating Disorders,Lab Atoms,5059,561,All,Macro TSH (1):Macro TSH
+Magnesium Serum,Lab Atoms,590,4182,All,MAG Antibodies Demyelinating Disorders (1):MAG Antibodies Demyelinating Disorders
+Magnesium Urine,Lab Atoms,1540,228,All,Magnesium Serum (1):Magnesium Serum
+Magnesium Urine 24H,Lab Atoms,1540,561,All,Magnesium Urine (1):Magnesium Urine
+Malaria By Real Time PCR,Lab Atoms,3471,616,All,Magnesium Urine 24H (1):Magnesium Urine 24H
+Malaria Detection By QBC,Lab Atoms,500,2927,All,Malaria By Real Time PCR (1):Malaria By Real Time PCR
+Malaria Parasite detection by Smear examination,Lab Atoms,590,336,All,Malaria Detection By QBC (1):Malaria Detection By QBC
+Malarial Antigen Vivax & Falciparum,Lab Atoms,590,186,All,Malaria Parasite detection by Smear examination (1):Malaria Parasite detection by Smear examination
+Manganese Blood,Lab Atoms,7430,182,All,Malarial Antigen Vivax & Falciparum (1):Malarial Antigen Vivax & Falciparum
+Manganese Serum,Lab Atoms,4170,2801,All,Manganese Blood (1):Manganese Blood
+Manganese Urine 24H,Lab Atoms,7430,3417,All,Manganese Serum (1):Manganese Serum
+Mantoux Test Tuberculin Test (5TU),Lab Atoms,540,4900,All,Manganese Urine 24H (1):Manganese Urine 24H
+Maternal Screen With Pre-eclampsia Risk,Lab Atoms,11480,416,All,Mantoux Test Tuberculin Test (5TU) (1):Mantoux Test Tuberculin Test (5TU)
+Maternal Screen-1st Trimester Dual Marker Test,Lab Atoms,4050,4444,Female,Maternal Screen With Pre-eclampsia Risk (1):Maternal Screen With Pre-eclampsia Risk
+Maternal Screen-2nd Trimester Quadruple Marker Test,Lab Atoms,7380,1131,Female,Maternal Screen-1st Trimester Dual Marker Test (1):Maternal Screen-1st Trimester Dual Marker Test
+Maternal Screen-2nd Trimester Triple Marker Test,Lab Atoms,6190,1399,Female,Maternal Screen-2nd Trimester Quadruple Marker Test (1):Maternal Screen-2nd Trimester Quadruple Marker Test
+MDMA (Qualitative) Ecstasy XTC,Lab Atoms,1080,979,Female,Maternal Screen-2nd Trimester Triple Marker Test (1):Maternal Screen-2nd Trimester Triple Marker Test
+Measles (Rubeola) virus IgG antibody,Lab Atoms,2670,728,All,MDMA (Qualitative) Ecstasy XTC (1):MDMA (Qualitative) Ecstasy XTC
+Measles (Rubeola) virus IgG antibody CSF,Lab Atoms,8640,1792,All,Measles (Rubeola) virus IgG antibody (1):Measles (Rubeola) virus IgG antibody
+Measles (Rubeola) virus IgM antibody,Lab Atoms,2670,3032,All,Measles (Rubeola) virus IgG antibody CSF (1):Measles (Rubeola) virus IgG antibody CSF
+Medullary Thyroid Carinoma Mutation Detection Sequencing Method,Lab Atoms,33480,1792,All,Measles (Rubeola) virus IgM antibody (1):Measles (Rubeola) virus IgM antibody
+MELAS-Mutation Detection,Lab Atoms,16070,24500,All,Medullary Thyroid Carinoma Mutation Detection Sequencing Method (1):Medullary Thyroid Carinoma Mutation Detection Sequencing Method
+Meningitis (viral) Panel IgM,Lab Atoms,5706,11760,All,MELAS-Mutation Detection (1):MELAS-Mutation Detection
+Meningitis/Encephalitis panel by FilmArray,Lab Atoms,58764,4809,All,Meningitis (viral) Panel IgM (1):Meningitis (viral) Panel IgM
+MER (Medical examination Report),Lab Atoms,300,19340,All,Meningitis/Encephalitis panel by FilmArray (1):Meningitis/Encephalitis panel by FilmArray
+Mercury Blood,Lab Atoms,3390,210,All,MER (Medical examination Report) (1):MER (Medical examination Report)
+Mercury Serum,Lab Atoms,5000,3164,All,Mercury Blood (1):Mercury Blood
+Mercury Urine,Lab Atoms,3390,4060,All,Mercury Serum (1):Mercury Serum
+MERRF Mutation Detection,Lab Atoms,26790,3164,All,Mercury Urine (1):Mercury Urine
+MET Amplification FISH,Lab Atoms,34560,19600,All,MERRF Mutation Detection (1):MERRF Mutation Detection
+Metabolic Disorder Panel Includes 101 Different Analytes To Diagnose 22 Different Metabolic Disorders,Lab Atoms,43200,25284,All,MET Amplification FISH (1):MET Amplification FISH
+Metabolic Disorder Screen Inborn Error Of Metabolism,Lab Atoms,8236,23520,All,Metabolic Disorder Panel Includes 101 Different Analytes To Diagnose 22 Different Metabolic Disorders (1):Metabolic Disorder Panel Includes 101 Different Analytes To Diagnose 22 Different Metabolic Disorders
+Metanephrine -Total HPLC Urine 24H,Lab Atoms,3710,3660,All,Metabolic Disorder Screen Inborn Error Of Metabolism (1):Metabolic Disorder Screen Inborn Error Of Metabolism
+Metanephrine-fractionated Plasma,Lab Atoms,11670,2801,All,Metanephrine -Total HPLC Urine 24H (1):Metanephrine -Total HPLC Urine 24H
+Metanephrine-Free Plasma,Lab Atoms,5000,7318,All,Metanephrine-fractionated Plasma (1):Metanephrine-fractionated Plasma
+Methadone Dolophine,Lab Atoms,920,4182,All,Metanephrine-Free Plasma (1):Metanephrine-Free Plasma
+Methamphetamine Qualitative,Lab Atoms,920,728,All,Methadone Dolophine (1):Methadone Dolophine
+Methaquolone Qualitative,Lab Atoms,270,728,All,Methamphetamine Qualitative (1):Methamphetamine Qualitative
+Methhaemoglobin,Lab Atoms,2700,249,All,Methaquolone Qualitative (1):Methaquolone Qualitative
+Methionine Quantitative Plasma,Lab Atoms,15940,1065,All,Methhaemoglobin (1):Methhaemoglobin
+Methionine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Methionine Quantitative Plasma (1):Methionine Quantitative Plasma
+Methotrexate,Lab Atoms,5000,11662,All,Methionine Quantitative Urine 24H (1):Methionine Quantitative Urine 24H
+Methyl Malonic Acid Qualitative,Lab Atoms,1170,3136,All,Methotrexate (1):Methotrexate
+Methyl Malonic Acid Quantitative Urine,Lab Atoms,26790,904,All,Methyl Malonic Acid Qualitative (1):Methyl Malonic Acid Qualitative
+MGMT by PCR Temozolomide Resistance (MGMT Methylation assay) Tissue,Lab Atoms,44010,19600,All,Methyl Malonic Acid Quantitative Urine (1):Methyl Malonic Acid Quantitative Urine
+MICM By PCR Maternally Inherited Cardiomyopathy,Lab Atoms,18750,17640,All,MGMT by PCR Temozolomide Resistance (MGMT Methylation assay) Tissue (1):MGMT by PCR Temozolomide Resistance (MGMT Methylation assay) Tissue
+Microalbumin / Creatinine Ratio (Random),Lab Atoms,1676,13720,All,MICM By PCR Maternally Inherited Cardiomyopathy (1):MICM By PCR Maternally Inherited Cardiomyopathy
+Microalbumin / Creatinine Ratio 24hr,Lab Atoms,1586,210,All,Microalbumin / Creatinine Ratio (Random) (1):Microalbumin / Creatinine Ratio (Random)
+Microalbumin Urine 24H,Lab Atoms,1800,174,All,Microalbumin / Creatinine Ratio 24hr (1):Microalbumin / Creatinine Ratio 24hr
+Microalbumin Urine Spot,Lab Atoms,1000,169,All,Microalbumin Urine 24H (1):Microalbumin Urine 24H
+Microdeletion 15q11-13,Lab Atoms,17280,169,All,Microalbumin Urine Spot (1):Microalbumin Urine Spot
+Microdeletion 22q,Lab Atoms,14310,11564,All,Microdeletion 15q11-13 (1):Microdeletion 15q11-13
+Microfilaria Smear Examination,Lab Atoms,750,9408,All,Microdeletion 22q (1):Microdeletion 22q
+Microfilarial Antibody Detection IgG & IgM,Lab Atoms,2730,228,All,Microfilaria Smear Examination (1):Microfilaria Smear Examination
+Microsporidium Detection by smear examination,Lab Atoms,830,2548,All,Microfilarial Antibody Detection IgG & IgM (1):Microfilarial Antibody Detection IgG & IgM
+Mitochondrial (M2) Antibody Reflex to end point titre (AMA),Lab Atoms,3000,561,All,Microsporidium Detection by smear examination (1):Microsporidium Detection by smear examination
+Mixing Studies (APTT),Lab Atoms,3380,2017,All,Mitochondrial (M2) Antibody Reflex to end point titre (AMA) (1):Mitochondrial (M2) Antibody Reflex to end point titre (AMA)
+MLH1 Promoter Hypermethylation,Lab Atoms,13390,2633,All,Mixing Studies (APTT) (1):Mixing Studies (APTT)
+MMC-Mutation Detection Maternal Myopathy With Cardiomyopathy,Lab Atoms,18750,9800,All,MLH1 Promoter Hypermethylation (1):MLH1 Promoter Hypermethylation
+MM-Mutation Detection Mitochondrial Myopathy,Lab Atoms,22770,13720,All,MMC-Mutation Detection Maternal Myopathy With Cardiomyopathy (1):MMC-Mutation Detection Maternal Myopathy With Cardiomyopathy
+MPL W515 / S505 Mutation Analysis For Jak2 V617F Negative Cases Blood,Lab Atoms,16070,16660,All,MM-Mutation Detection Mitochondrial Myopathy (1):MM-Mutation Detection Mitochondrial Myopathy
+MPL W515 / S505 Mutation Analysis For Jak2 V617F Negative Cases Bone Marrow,Lab Atoms,16200,11760,All,MPL W515 / S505 Mutation Analysis For Jak2 V617F Negative Cases Blood (1):MPL W515 / S505 Mutation Analysis For Jak2 V617F Negative Cases Blood
+MPO by flowcytometry Cytoplasmic marker,Lab Atoms,3830,11760,All,MPL W515 / S505 Mutation Analysis For Jak2 V617F Negative Cases Bone Marrow (1):MPL W515 / S505 Mutation Analysis For Jak2 V617F Negative Cases Bone Marrow
+MPO stain Myeloperoxidase Stain,Lab Atoms,2160,2576,All,MPO by flowcytometry Cytoplasmic marker (1):MPO by flowcytometry Cytoplasmic marker
+MTHFR Mutations C677T / A1298C Mutations,Lab Atoms,9670,896,All,MPO stain Myeloperoxidase Stain (1):MPO stain Myeloperoxidase Stain
+Mucopolysaccharides (MPS) Screen Qualitative,Lab Atoms,830,7074,All,MTHFR Mutations C677T / A1298C Mutations (1):MTHFR Mutations C677T / A1298C Mutations
+Mucopolysaccharides (MPS) Type-I,Lab Atoms,13390,561,All,Mucopolysaccharides (MPS) Screen Qualitative (1):Mucopolysaccharides (MPS) Screen Qualitative
+Mucopolysaccharides (MPS) Type-VI,Lab Atoms,5630,9800,All,Mucopolysaccharides (MPS) Type-I (1):Mucopolysaccharides (MPS) Type-I
+Mumps virus IgG antibody,Lab Atoms,2670,4116,All,Mucopolysaccharides (MPS) Type-VI (1):Mucopolysaccharides (MPS) Type-VI
+Mumps virus IgM antibody,Lab Atoms,2670,1792,All,Mumps virus IgG antibody (1):Mumps virus IgG antibody
+MuSK Antibody Muscle Specific Kinase Ab,Lab Atoms,10330,1792,All,Mumps virus IgM antibody (1):Mumps virus IgM antibody
+Myasthenia Gravis Profile,Lab Atoms,26730,6482,All,MuSK Antibody Muscle Specific Kinase Ab (1):MuSK Antibody Muscle Specific Kinase Ab
+Mycoplasma Pneumoniae IgG Antibody,Lab Atoms,3420,10349,All,Myasthenia Gravis Profile (1):Myasthenia Gravis Profile
+Mycoplasma Pneumoniae IgM Antibody,Lab Atoms,3420,2296,All,Mycoplasma Pneumoniae IgG Antibody (1):Mycoplasma Pneumoniae IgG Antibody
+Myoglobin,Lab Atoms,3500,2296,All,Mycoplasma Pneumoniae IgM Antibody (1):Mycoplasma Pneumoniae IgM Antibody
+Myoglobin Spot Urine,Lab Atoms,1430,2352,All,Myoglobin (1):Myoglobin
+Myositis Profile-IgG,Organ Health,25650,1345,All,Myoglobin Spot Urine (1):Myoglobin Spot Urine
+Myositis Profile-IgG(16 Antigen),Lab Atoms,25450,18620,All,"Myositis Profile-IgG (16):Mi2,MI-2beta,MDA5,SAE1,TIF1,NXP2,SRP,PL7,PL-12,Jo1,EJ,OJ,PMScl 100,PM Scl 75,Ku,Ro52"
+Myotonic Dystrophy Type 1 19q 13.3,Lab Atoms,18750,18620,All,Myositis Profile-IgG(16 Antigen) (1):Myositis Profile-IgG(16 Antigen)
+Myotonic Dystrophy Type 2 3q 21,Lab Atoms,24110,13720,All,Myotonic Dystrophy Type 1 19q 13.3 (1):Myotonic Dystrophy Type 1 19q 13.3
+N- Acetyl Glucosamine 6 Sulphate Sulphatase,Lab Atoms,17820,17640,All,Myotonic Dystrophy Type 2 3q 21 (1):Myotonic Dystrophy Type 2 3q 21
+NARP Neurogenic Ataxia Retinitis Pigmentosa,Lab Atoms,18750,11760,All,N- Acetyl Glucosamine 6 Sulphate Sulphatase (1):N- Acetyl Glucosamine 6 Sulphate Sulphatase
+Neisseria Gonorrhoae Culture & Identification Urethral Discharge,Lab Atoms,1490,12740,All,NARP Neurogenic Ataxia Retinitis Pigmentosa (1):NARP Neurogenic Ataxia Retinitis Pigmentosa
+Neisseria Gonorrhoae Culture & Identification Vaginal discharge,Lab Atoms,1490,1119,All,Neisseria Gonorrhoae Culture & Identification Urethral Discharge (1):Neisseria Gonorrhoae Culture & Identification Urethral Discharge
+Neisseria Gonorrhoae Detection By Real Time PCR Urethral Discharge,Lab Atoms,9180,1119,Female,Neisseria Gonorrhoae Culture & Identification Vaginal discharge (1):Neisseria Gonorrhoae Culture & Identification Vaginal discharge
+Neisseria Gonorrhoae Detection By Real Time PCR Urine,Lab Atoms,9450,3346,All,Neisseria Gonorrhoae Detection By Real Time PCR Urethral Discharge (1):Neisseria Gonorrhoae Detection By Real Time PCR Urethral Discharge
+Neisseria Meningitidis ABCY W135 Antigen detection,Lab Atoms,6890,6860,All,Neisseria Gonorrhoae Detection By Real Time PCR Urine (1):Neisseria Gonorrhoae Detection By Real Time PCR Urine
+Neuronal Antibody Profile-1 Paraneoplastic Syndrome Profile 6,Lab Atoms,13330,2688,All,Neisseria Meningitidis ABCY W135 Antigen detection (1):Neisseria Meningitidis ABCY W135 Antigen detection
+Neuronal Antibody Profile-3 Paraneoplastic Syndrome Profile 12,Lab Atoms,15480,8364,All,Neuronal Antibody Profile-1 Paraneoplastic Syndrome Profile 6 (1):Neuronal Antibody Profile-1 Paraneoplastic Syndrome Profile 6
+Nickel Blood,Lab Atoms,6700,13590,All,Neuronal Antibody Profile-3 Paraneoplastic Syndrome Profile 12 (1):Neuronal Antibody Profile-3 Paraneoplastic Syndrome Profile 12
+Nickel Serum,Lab Atoms,4170,4900,All,Nickel Blood (1):Nickel Blood
+Nickel Urine Spot,Lab Atoms,3240,3025,All,Nickel Serum (1):Nickel Serum
+Nicotine Metabolite -Qualitative Cotinine Spot Urine,Lab Atoms,300,3025,All,Nickel Urine Spot (1):Nickel Urine Spot
+Nicotine Metabolite Quantitative Cotinine,Lab Atoms,1760,274,All,Nicotine Metabolite -Qualitative Cotinine Spot Urine (1):Nicotine Metabolite -Qualitative Cotinine Spot Urine
+Nicotine Metabolite -Quantitative Cotinine Spot Urine,Lab Atoms,1890,1457,All,Nicotine Metabolite Quantitative Cotinine (1):Nicotine Metabolite Quantitative Cotinine
+NIPT Non Invasive Prenatal Test,Lab Atoms,23810,1457,All,Nicotine Metabolite -Quantitative Cotinine Spot Urine (1):Nicotine Metabolite -Quantitative Cotinine Spot Urine
+NIPT With Microdeletion And Duplication,Lab Atoms,45000,11760,Female,NIPT Non Invasive Prenatal Test (1):NIPT Non Invasive Prenatal Test
+Nitrosonaphthol Test Qualitative Spot Urine,Lab Atoms,58930,29400,All,NIPT With Microdeletion And Duplication (1):NIPT With Microdeletion And Duplication
+NMDA Receptor Antibody (NR1) CSF,Lab Atoms,16740,43120,All,Nitrosonaphthol Test Qualitative Spot Urine (1):Nitrosonaphthol Test Qualitative Spot Urine
+NMDA Receptor Antibody (NR1) Serum,Lab Atoms,10000,6272,All,NMDA Receptor Antibody (NR1) CSF (1):NMDA Receptor Antibody (NR1) CSF
+NMO (Aquaporin 4)-IgG CSF,Lab Atoms,12150,6272,All,NMDA Receptor Antibody (NR1) Serum (1):NMDA Receptor Antibody (NR1) Serum
+NMO (Aquaporin 4)-IgG Serum,Lab Atoms,7170,4495,All,NMO (Aquaporin 4)-IgG CSF (1):NMO (Aquaporin 4)-IgG CSF
+NMO With MOG Antibody Profile,Lab Atoms,21938,4495,All,NMO (Aquaporin 4)-IgG Serum (1):NMO (Aquaporin 4)-IgG Serum
+NMO With MOG Antibody Profile For Serum,Lab Atoms,37143,14335,All,NMO With MOG Antibody Profile (1):NMO With MOG Antibody Profile
+Nocardia Detection by smear examination Sputum,Lab Atoms,830,19110,All,NMO With MOG Antibody Profile For Serum (1):NMO With MOG Antibody Profile For Serum
+Nocardia Detection by smear examination Tissue,Lab Atoms,740,561,All,Nocardia Detection by smear examination Sputum (1):Nocardia Detection by smear examination Sputum
+NorAdrenaline Nor-epinephrine Plasma,Lab Atoms,4830,561,All,Nocardia Detection by smear examination Tissue (1):Nocardia Detection by smear examination Tissue
+NorAdrenaline Nor-epinephrine Urine 24H,Lab Atoms,4190,3032,All,NorAdrenaline Nor-epinephrine Plasma (1):NorAdrenaline Nor-epinephrine Plasma
+Nor-Metanephrine Urine 24H,Lab Atoms,3110,3032,All,NorAdrenaline Nor-epinephrine Urine 24H (1):NorAdrenaline Nor-epinephrine Urine 24H
+Nor-Metanephrine-Free Plasma,Lab Atoms,6670,2241,All,Nor-Metanephrine Urine 24H (1):Nor-Metanephrine Urine 24H
+NPM1 Mutations AML Blood,Lab Atoms,10450,4182,All,Nor-Metanephrine-Free Plasma (1):Nor-Metanephrine-Free Plasma
+NPM1 mutations AML Bone Marrow,Lab Atoms,10800,7644,All,NPM1 Mutations AML Blood (1):NPM1 Mutations AML Blood
+NSE Neuron Specific Enolase CSF,Lab Atoms,9180,7644,All,NPM1 mutations AML Bone Marrow (1):NPM1 mutations AML Bone Marrow
+NSE Neuron Specific Enolase Serum,Lab Atoms,5000,6272,All,NSE Neuron Specific Enolase CSF (1):NSE Neuron Specific Enolase CSF
+NT-Pro BNP,Lab Atoms,2260,3136,All,NSE Neuron Specific Enolase Serum (1):NSE Neuron Specific Enolase Serum
+NTx N-Tellopeptide (Collagen Crosslinked) Urine 24H,Lab Atoms,5330,1380,All,NT-Pro BNP (1):NT-Pro BNP
+OA PANEL,Wellness Bundle,1400,3346,All,NTx N-Tellopeptide (Collagen Crosslinked) Urine 24H (1):NTx N-Tellopeptide (Collagen Crosslinked) Urine 24H
+Occult blood Stool,Lab Atoms,360,899,All,"OA PANEL (4):Calcium Total Serum (1):Calcium Total Serum,CRP (C Reactive Protein) Quantitative Serum (1):CRP (C Reactive Protein) Quantitative Serum,RA Test Rheumatoid Arthritis Factor Quantitative (1):RA Test Rheumatoid Arthritis Factor Quantitative,Vitamin D Total-25 Hydroxy (1):Vitamin D Total-25 Hydroxy"
+Occult blood Urine,Lab Atoms,300,189,All,Occult blood Stool (1):Occult blood Stool
+Oligoclonal Band By IEF Multiple Sclerosis CSF And Serum,Lab Atoms,6210,220,All,Occult blood Urine (1):Occult blood Urine
+Ornithine Quantitative,Lab Atoms,15940,4495,All,Oligoclonal Band By IEF Multiple Sclerosis CSF And Serum (1):Oligoclonal Band By IEF Multiple Sclerosis CSF And Serum
+Ornithine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Ornithine Quantitative (1):Ornithine Quantitative
+Osmolality Serum,Lab Atoms,1070,11662,All,Ornithine Quantitative Urine 24H (1):Ornithine Quantitative Urine 24H
+Osmolality Urine,Lab Atoms,1220,1008,All,Osmolality Serum (1):Osmolality Serum
+Osmotic Fragility Test. RBC Fragility Test Na Heparin Blood,Lab Atoms,1150,1008,All,Osmolality Urine (1):Osmolality Urine
+Osteocalcin BGP-Bone Gla Protein,Lab Atoms,4580,841,All,Osmotic Fragility Test. RBC Fragility Test Na Heparin Blood (1):Osmotic Fragility Test. RBC Fragility Test Na Heparin Blood
+Ova And Parasite Detection Concentration Method Stool,Lab Atoms,580,2876,All,Osteocalcin BGP-Bone Gla Protein (1):Osteocalcin BGP-Bone Gla Protein
+Ovarian Antibody AOA,Lab Atoms,5500,392,All,Ova And Parasite Detection Concentration Method Stool (1):Ova And Parasite Detection Concentration Method Stool
+Oxalate Oxalic Acid,Lab Atoms,3080,3450,Female,Ovarian Antibody AOA (1):Ovarian Antibody AOA
+Oxcarbazepine Metabolite Of Oxcarbamazepine,Lab Atoms,5130,1037,All,Oxalate Oxalic Acid (1):Oxalate Oxalic Acid
+Oxycodone Urine,Lab Atoms,780,4789,All,Oxcarbazepine Metabolite Of Oxcarbamazepine (1):Oxcarbazepine Metabolite Of Oxcarbamazepine
+Oxymorphone Urine,Lab Atoms,780,728,All,Oxycodone Urine (1):Oxycodone Urine
+P1NP,Lab Atoms,2750,728,All,Oxymorphone Urine (1):Oxymorphone Urine
+Palmitoyl Protein Thioesterase Leucocytes Lipofuscinosis,Lab Atoms,12960,1849,All,P1NP (1):P1NP
+P-ANCA,Lab Atoms,1880,8820,All,Palmitoyl Protein Thioesterase Leucocytes Lipofuscinosis (1):Palmitoyl Protein Thioesterase Leucocytes Lipofuscinosis
+Pancreatic Elastase Stool,Lab Atoms,12250,1190,All,P-ANCA (1):P-ANCA
+Panfungal-DNA DNA Detection By PCR Blood,Lab Atoms,15000,7000,All,Pancreatic Elastase Stool (1):Pancreatic Elastase Stool
+Panfungal-DNA DNA detection by PCR Body fluids,Lab Atoms,24300,6860,All,Panfungal-DNA DNA Detection By PCR Blood (1):Panfungal-DNA DNA Detection By PCR Blood
+Panfungal-DNA DNA detection by PCR CSF,Lab Atoms,24300,6860,All,Panfungal-DNA DNA detection by PCR Body fluids (1):Panfungal-DNA DNA detection by PCR Body fluids
+Panfungal-DNA DNA Detection By PCR Sputum,Lab Atoms,17410,6860,All,Panfungal-DNA DNA detection by PCR CSF (1):Panfungal-DNA DNA detection by PCR CSF
+Panfungal-DNA DNA detection by PCR Tissue,Lab Atoms,24300,6860,All,Panfungal-DNA DNA Detection By PCR Sputum (1):Panfungal-DNA DNA Detection By PCR Sputum
+Pap Smear Conventional Method,Lab Atoms,300,6860,All,Panfungal-DNA DNA detection by PCR Tissue (1):Panfungal-DNA DNA detection by PCR Tissue
+PAP Smear Cytology LBC,Lab Atoms,750,196,Female,Pap Smear Conventional Method (1):Pap Smear Conventional Method
+Pap Smear Second Opinion Slides,Lab Atoms,1350,699,Female,PAP Smear Cytology LBC (1):PAP Smear Cytology LBC
+PAPPa Pregnancy Associated Plasma Protein,Lab Atoms,3780,1119,Female,Pap Smear Second Opinion Slides (1):Pap Smear Second Opinion Slides
+Paracetamol Acetaminophen,Lab Atoms,1830,1457,Female,PAPPa Pregnancy Associated Plasma Protein (1):PAPPa Pregnancy Associated Plasma Protein
+Parainfluenza 12 & 3 IgM antibody,Lab Atoms,2830,1233,All,Paracetamol Acetaminophen (1):Paracetamol Acetaminophen
+Parietal Cell Antibody,Lab Atoms,3500,1904,All,Parainfluenza 12 & 3 IgM antibody (1):Parainfluenza 12 & 3 IgM antibody
+Parvovirus B19 DNA detection by PCR Amniotic fluid,Lab Atoms,7700,2352,All,Parietal Cell Antibody (1):Parietal Cell Antibody
+Parvovirus B19 DNA Detection By PCR Blood,Lab Atoms,4750,5586,Female,Parvovirus B19 DNA detection by PCR Amniotic fluid (1):Parvovirus B19 DNA detection by PCR Amniotic fluid
+Parvovirus B19 DNA detection by PCR CSF,Lab Atoms,6330,2979,All,Parvovirus B19 DNA Detection By PCR Blood (1):Parvovirus B19 DNA Detection By PCR Blood
+Parvovirus B19 IgG antibody,Lab Atoms,3059,4595,All,Parvovirus B19 DNA detection by PCR CSF (1):Parvovirus B19 DNA detection by PCR CSF
+Parvovirus B19 IgM antibody,Lab Atoms,3059,2688,All,Parvovirus B19 IgG antibody (1):Parvovirus B19 IgG antibody
+PAS Stain Blood,Lab Atoms,1170,2688,All,Parvovirus B19 IgM antibody (1):Parvovirus B19 IgM antibody
+PAS Stain Bone Marrow,Lab Atoms,1350,784,All,PAS Stain Blood (1):PAS Stain Blood
+Paul bunnel test Infectious mononucleosis test,Lab Atoms,1670,784,All,PAS Stain Bone Marrow (1):PAS Stain Bone Marrow
+PCOD Comprehensive,Wellness Bundle,4000,1119,All,Paul bunnel test Infectious mononucleosis test (1):Paul bunnel test Infectious mononucleosis test
+PCP Phencyclidine Phosphate,Lab Atoms,920,3099,Female,"PCOD Comprehensive (19):Anti Mullerian Hormone (AMH) (1):Anti Mullerian Hormone (AMH),Blood Glucose Fasting (1):Blood Glucose Fasting,DHEAS Dehydroepiandrostenedione Sulphate (1):DHEAS Dehydroepiandrostenedione Sulphate,FSH-Follicle Stimulating Hormone (1):FSH-Follicle Stimulating Hormone,Insulin - Fasting (1):Insulin - Fasting,LH-Luteinizing Hormone (1):LH-Luteinizing Hormone,Prolactin (1):Prolactin,SHBG Sex Hormone Binding Globulin (1):SHBG Sex Hormone Binding Globulin,Testosterone Total (1):Testosterone Total,TSH Ultra - Sensitive (1):TSH Ultra - Sensitive,Lipid Profile Advance (9):Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio"
+PCV Haematocrit,Lab Atoms,300,784,All,PCP Phencyclidine Phosphate (1):PCP Phencyclidine Phosphate
+Peripheral Smear Examination By Pathologist,Lab Atoms,300,200,All,PCV Haematocrit (1):PCV Haematocrit
+PH Stool,Lab Atoms,300,211,All,Peripheral Smear Examination By Pathologist (1):Peripheral Smear Examination By Pathologist
+Phenobarbitone Gardinal,Lab Atoms,1580,237,All,PH Stool (1):PH Stool
+Phenylalanine Quantitative Serum,Lab Atoms,15940,640,All,Phenobarbitone Gardinal (1):Phenobarbitone Gardinal
+Phenylalanine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Phenylalanine Quantitative Serum (1):Phenylalanine Quantitative Serum
+Phenytoin Eptoin Dilantin,Lab Atoms,1580,11662,All,Phenylalanine Quantitative Urine 24H (1):Phenylalanine Quantitative Urine 24H
+Pheochromocytoma Marker Profile-II Plasma and Urine 24H,Lab Atoms,29700,1065,All,Phenytoin Eptoin Dilantin (1):Phenytoin Eptoin Dilantin
+Phospholipid Antibodies (IGM & IGG) Serum Profile,Organ Health,4257,17248,All,Pheochromocytoma Marker Profile-II Plasma and Urine 24H (1):Pheochromocytoma Marker Profile-II Plasma and Urine 24H
+PHOSPHOLIPID ANTIBODY IgG,Lab Atoms,1330,1553,All,"Phospholipid Antibodies (IGM & IGG) Serum Profile (2):PHOSPHOLIPID ANTIBODY IgG,PHOSPHOLIPID ANTIBODY IgM"
+PHOSPHOLIPID ANTIBODY IgM,Lab Atoms,1330,1119,All,PHOSPHOLIPID ANTIBODY IgG (1):PHOSPHOLIPID ANTIBODY IgG
+Phosphorus-Inorganic Serum,Lab Atoms,470,1119,All,PHOSPHOLIPID ANTIBODY IgM (1):PHOSPHOLIPID ANTIBODY IgM
+Phosphorus-Inorganic Urine 24H,Lab Atoms,410,202,All,Phosphorus-Inorganic Serum (1):Phosphorus-Inorganic Serum
+Phosphorus-Inorganic Urine Spot,Lab Atoms,410,308,All,Phosphorus-Inorganic Urine 24H (1):Phosphorus-Inorganic Urine 24H
+Phosphotidylserine IgG antibody,Lab Atoms,1830,308,All,Phosphorus-Inorganic Urine Spot (1):Phosphorus-Inorganic Urine Spot
+Phosphotidylserine IgM antibody,Lab Atoms,1830,1233,All,Phosphotidylserine IgG antibody (1):Phosphotidylserine IgG antibody
+PLA2 Receptor Antibody,Lab Atoms,12060,1233,All,Phosphotidylserine IgM antibody (1):Phosphotidylserine IgM antibody
+Plasminogen Activator Inhibitor-1 (PAI-1) SERPINE-1 4G/5G,Lab Atoms,36160,8820,All,PLA2 Receptor Antibody (1):PLA2 Receptor Antibody
+Platelet Antibodies Qualitative Test,Lab Atoms,10000,26460,All,Plasminogen Activator Inhibitor-1 (PAI-1) SERPINE-1 4G/5G (1):Plasminogen Activator Inhibitor-1 (PAI-1) SERPINE-1 4G/5G
+Platelet Count Thrombocyte count,Lab Atoms,300,6272,All,Platelet Antibodies Qualitative Test (1):Platelet Antibodies Qualitative Test
+PLGF Placental growth factor,Lab Atoms,9050,195,All,Platelet Count Thrombocyte count (1):Platelet Count Thrombocyte count
+Pneumocystis Carinii Detection BAL/Sputum,Lab Atoms,3650,3241,Female,PLGF Placental growth factor (1):PLGF Placental growth factor
+PNH Confirmation Test FLAER Method,Lab Atoms,17410,2801,All,Pneumocystis Carinii Detection BAL/Sputum (1):Pneumocystis Carinii Detection BAL/Sputum
+PNMA2 (MA2 / TA) Antibody Neuronal Antigen For Paraneoplastic Syndromes,Lab Atoms,7500,12348,All,PNH Confirmation Test FLAER Method (1):PNH Confirmation Test FLAER Method
+Polarising Microscopy For Crystals Includes Cell count Synovial fluid,Lab Atoms,2430,4704,All,PNMA2 (MA2 / TA) Antibody Neuronal Antigen For Paraneoplastic Syndromes (1):PNMA2 (MA2 / TA) Antibody Neuronal Antigen For Paraneoplastic Syndromes
+Pompe Disease Enzyme Assay,Lab Atoms,15660,1008,All,Polarising Microscopy For Crystals Includes Cell count Synovial fluid (1):Polarising Microscopy For Crystals Includes Cell count Synovial fluid
+Porphobilinogen-PBG Quantitative Urine 24H,Lab Atoms,5130,10780,All,Pompe Disease Enzyme Assay (1):Pompe Disease Enzyme Assay
+Porphobilinogen-PBG Quantitative Urine Spot,Lab Atoms,5830,3660,All,Porphobilinogen-PBG Quantitative Urine 24H (1):Porphobilinogen-PBG Quantitative Urine 24H
+Posaconazole,Lab Atoms,23710,3660,All,Porphobilinogen-PBG Quantitative Urine Spot (1):Porphobilinogen-PBG Quantitative Urine Spot
+Potassium Serum,Lab Atoms,430,17346,All,Posaconazole (1):Posaconazole
+Potassium Urine 24H,Lab Atoms,740,211,All,Potassium Serum (1):Potassium Serum
+PRA Plasma Renin Activity,Lab Atoms,6670,308,All,Potassium Urine 24H (1):Potassium Urine 24H
+PraderWilli Methylation,Lab Atoms,18750,4182,All,PRA Plasma Renin Activity (1):PRA Plasma Renin Activity
+Pre Albumin Transthyretin,Lab Atoms,5000,13720,All,PraderWilli Methylation (1):PraderWilli Methylation
+Pregnancy Test Qualitative Serum,Lab Atoms,340,3920,All,Pre Albumin Transthyretin (1):Pre Albumin Transthyretin
+Pregnancy Test Qualitative Urine Spot,Lab Atoms,300,281,Female,Pregnancy Test Qualitative Serum (1):Pregnancy Test Qualitative Serum
+Procalcitonin,Lab Atoms,5600,248,Female,Pregnancy Test Qualitative Urine Spot (1):Pregnancy Test Qualitative Urine Spot
+Progesterone (P4),Lab Atoms,1310,3139,All,Procalcitonin (1):Procalcitonin
+Prolactin,Lab Atoms,710,238,All,Progesterone (P4) (1):Progesterone (P4)
+Prolactin active Monomeric prolactin,Lab Atoms,1500,260,All,Prolactin (1):Prolactin
+Prolactin Tripooled,Lab Atoms,740,1008,All,Prolactin active Monomeric prolactin (1):Prolactin active Monomeric prolactin
+Protein C Antigen,Lab Atoms,7500,204,All,Prolactin Tripooled (1):Prolactin Tripooled
+Protein Electrophoresis,Lab Atoms,1190,3920,All,Protein C Antigen (1):Protein C Antigen
+Protein Electrophoresis Reflex immunofixation (Qualitative),Lab Atoms,3830,812,All,Protein Electrophoresis (1):Protein Electrophoresis
+Protein Electrophoresis Urine 24H,Lab Atoms,1150,2576,All,Protein Electrophoresis Reflex immunofixation (Qualitative) (1):Protein Electrophoresis Reflex immunofixation (Qualitative)
+Protein S Activity Functional,Lab Atoms,5950,953,All,Protein Electrophoresis Urine 24H (1):Protein Electrophoresis Urine 24H
+Protein S Antigen (Free),Lab Atoms,7920,3763,All,Protein S Activity Functional (1):Protein S Activity Functional
+Proteins / Creatinine Ratio Spot Urine,Lab Atoms,300,5750,All,Protein S Antigen (Free) (1):Protein S Antigen (Free)
+Proteins Ascitic Fluid,Lab Atoms,300,210,All,Proteins / Creatinine Ratio Spot Urine (1):Proteins / Creatinine Ratio Spot Urine
+Proteins CSF,Lab Atoms,740,207,All,Proteins Ascitic Fluid (1):Proteins Ascitic Fluid
+Proteins PleuralFluid,Lab Atoms,740,308,All,Proteins CSF (1):Proteins CSF
+Proteins Serum,Lab Atoms,470,308,All,Proteins PleuralFluid (1):Proteins PleuralFluid
+Proteins SynovialFluid,Lab Atoms,740,203,All,Proteins Serum (1):Proteins Serum
+Proteins Urine 24H,Lab Atoms,430,308,All,Proteins SynovialFluid (1):Proteins SynovialFluid
+Prothrombin (Factor II) Mutation G20210A,Lab Atoms,8330,210,All,Proteins Urine 24H (1):Proteins Urine 24H
+Prothrombin Time (PT) INR,Organ Health,700,7056,All,Prothrombin (Factor II) Mutation G20210A (1):Prothrombin (Factor II) Mutation G20210A
+PSA Reflex Free PSA,Lab Atoms,800,294,All,"Prothrombin Time (PT) INR (5):Prothrombin Time (PT),INR Test For PT,Control (MNPT),PT Ratio,ISI"
+PSA-Free Prostate Specific Antigen (Prostate Cancer Marker Test),Lab Atoms,495,575,Male,PSA Reflex Free PSA (1):PSA Reflex Free PSA
+PSA-total Prostate Specific Antigen (Prostate Cancer Marker Test),Lab Atoms,720,255,Male,PSA-Free Prostate Specific Antigen (Prostate Cancer Marker Test) (1):PSA-Free Prostate Specific Antigen (Prostate Cancer Marker Test)
+Pseudo Cholinesterase OPC Poisoning,Lab Atoms,1670,273,Male,PSA-total Prostate Specific Antigen (Prostate Cancer Marker Test) (1):PSA-total Prostate Specific Antigen (Prostate Cancer Marker Test)
+PTH-Intact Molecule Parathyroid Hormone,Lab Atoms,3330,1119,All,Pseudo Cholinesterase OPC Poisoning (1):Pseudo Cholinesterase OPC Poisoning
+PUO Profile Pyrexia of Unknown origin,Lab Atoms,9000,209,All,PTH-Intact Molecule Parathyroid Hormone (1):PTH-Intact Molecule Parathyroid Hormone
+Quantiferon-TB Gold Test (QFT) - Interferon Gamma Release Assay (IGRA),Lab Atoms,3810,5228,All,PUO Profile Pyrexia of Unknown origin (1):PUO Profile Pyrexia of Unknown origin
+RA Test Rheumatoid Arthritis Factor Quantitative,Lab Atoms,620,2489,All,Quantiferon-TB Gold Test (QFT) - Interferon Gamma Release Assay (IGRA) (1):Quantiferon-TB Gold Test (QFT) - Interferon Gamma Release Assay (IGRA)
+RA test Rheumatoid Arthritis factor test Synovial Fluid,Lab Atoms,1890,269,All,RA Test Rheumatoid Arthritis Factor Quantitative (1):RA Test Rheumatoid Arthritis Factor Quantitative
+Random Blood Sugar,Lab Atoms,300,1350,All,RA test Rheumatoid Arthritis factor test Synovial Fluid (1):RA test Rheumatoid Arthritis factor test Synovial Fluid
+RBC Folate,Lab Atoms,3170,174,All,Random Blood Sugar (1):Random Blood Sugar
+Red Blood Cells - Blood,Lab Atoms,300,2129,All,RBC Folate (1):RBC Folate
+Reducing Substances Paediatric Urine,Lab Atoms,330,196,All,Red Blood Cells - Blood (1):Red Blood Cells - Blood
+Reducing Substances Stool,Lab Atoms,420,224,All,Reducing Substances Paediatric Urine (1):Reducing Substances Paediatric Urine
+Renin Direct,Lab Atoms,5170,224,All,Reducing Substances Stool (1):Reducing Substances Stool
+Reticulocyte Count,Lab Atoms,710,3241,All,Renin Direct (1):Renin Direct
+Retinol Binding Protien RBP,Lab Atoms,6960,228,All,Reticulocyte Count (1):Reticulocyte Count
+Rett Syndrome MECP2 Sequencing,Lab Atoms,14730,5096,All,Retinol Binding Protien RBP (1):Retinol Binding Protien RBP
+Rh Antibody Titre Anti D Titre-Automated CAT,Lab Atoms,1420,10780,All,Rett Syndrome MECP2 Sequencing (1):Rett Syndrome MECP2 Sequencing
+Ri Antibody Neuronal Antigen For Paraneoplastic Syndromes,Lab Atoms,7500,953,All,Rh Antibody Titre Anti D Titre-Automated CAT (1):Rh Antibody Titre Anti D Titre-Automated CAT
+Ricketssia PCR,Lab Atoms,13390,4704,All,Ri Antibody Neuronal Antigen For Paraneoplastic Syndromes (1):Ri Antibody Neuronal Antigen For Paraneoplastic Syndromes
+RNP-Sm Antibody,Lab Atoms,2670,9800,All,Ricketssia PCR (1):Ricketssia PCR
+ROS 1 Rearrangement FISH,Lab Atoms,34550,1399,All,RNP-Sm Antibody (1):RNP-Sm Antibody
+Rota virus Antigen detection,Lab Atoms,2170,25284,All,ROS 1 Rearrangement FISH (1):ROS 1 Rearrangement FISH
+Routine Body Fluid Examination Ascitic Fluid,Lab Atoms,300,1457,All,Rota virus Antigen detection (1):Rota virus Antigen detection
+Routine Body Fluid Examination(Synovial Fluid),Lab Atoms,1050,210,All,Routine Body Fluid Examination Ascitic Fluid (1):Routine Body Fluid Examination Ascitic Fluid
+Routine Examination Reflex To Cytology Ascitic Fluid,Lab Atoms,2160,210,All,Routine Body Fluid Examination(Synovial Fluid) (1):Routine Body Fluid Examination(Synovial Fluid)
+Routine examination Reflex to cytology Body fluid,Lab Atoms,2160,896,All,Routine Examination Reflex To Cytology Ascitic Fluid (1):Routine Examination Reflex To Cytology Ascitic Fluid
+Routine Examination Reflex To Cytology CSF,Lab Atoms,2160,896,All,Routine examination Reflex to cytology Body fluid (1):Routine examination Reflex to cytology Body fluid
+Routine examination Reflex to cytology Pericardial Fluid,Lab Atoms,2160,896,All,Routine Examination Reflex To Cytology CSF (1):Routine Examination Reflex To Cytology CSF
+Routine Examination Reflex To Cytology Pleural Fluid,Lab Atoms,1080,896,All,Routine examination Reflex to cytology Pericardial Fluid (1):Routine examination Reflex to cytology Pericardial Fluid
+Routine examination Reflex to cytology Prostatic Fluid,Lab Atoms,2160,896,All,Routine Examination Reflex To Cytology Pleural Fluid (1):Routine Examination Reflex To Cytology Pleural Fluid
+Routine examination Reflex to cytology Synovial Fluid,Lab Atoms,2160,896,Male,Routine examination Reflex to cytology Prostatic Fluid (1):Routine examination Reflex to cytology Prostatic Fluid
+RPR,Lab Atoms,590,896,All,Routine examination Reflex to cytology Synovial Fluid (1):Routine examination Reflex to cytology Synovial Fluid
+RSV-Respiratory Syncytial Virus IgG antibody,Lab Atoms,3170,200,All,RPR (1):RPR
+RSV-Respiratory Syncytial Virus IgM antibody,Lab Atoms,3170,2129,All,RSV-Respiratory Syncytial Virus IgG antibody (1):RSV-Respiratory Syncytial Virus IgG antibody
+RUBELLA (GERMAN MEASLES) AVIDITY IgG,Lab Atoms,890,2129,All,RSV-Respiratory Syncytial Virus IgM antibody (1):RSV-Respiratory Syncytial Virus IgM antibody
+Rubella (German measles) virus Avidity test,Lab Atoms,2000,673,All,RUBELLA (GERMAN MEASLES) AVIDITY IgG (1):RUBELLA (GERMAN MEASLES) AVIDITY IgG
+Rubella (German Measles) Virus IgG And IgM Antibody,Lab Atoms,710,1345,All,Rubella (German measles) virus Avidity test (1):Rubella (German measles) virus Avidity test
+Rubella (German Measles) Virus IgG Antibody,Lab Atoms,710,255,All,Rubella (German Measles) Virus IgG And IgM Antibody (1):Rubella (German Measles) Virus IgG And IgM Antibody
+Rubella (German measles) virus IgM antibody,Lab Atoms,710,225,All,Rubella (German Measles) Virus IgG Antibody (1):Rubella (German Measles) Virus IgG Antibody
+Rubella (German measles) virus RNA detection by PCR Amniotic Fluid,Lab Atoms,8910,224,All,Rubella (German measles) virus IgM antibody (1):Rubella (German measles) virus IgM antibody
+Rubella (German Measles) Virus RNA Detection By PCR Blood,Lab Atoms,5000,5880,Female,Rubella (German measles) virus RNA detection by PCR Amniotic Fluid (1):Rubella (German measles) virus RNA detection by PCR Amniotic Fluid
+Rubella (German measles) virus RNA detection by PCR CSF,Lab Atoms,8910,3136,All,Rubella (German Measles) Virus RNA Detection By PCR Blood (1):Rubella (German Measles) Virus RNA Detection By PCR Blood
+Rubella (German measles) virus RNA detection by PCR CVS,Lab Atoms,8910,5880,All,Rubella (German measles) virus RNA detection by PCR CSF (1):Rubella (German measles) virus RNA detection by PCR CSF
+Rubella (German Measles) Virus RNA Detection By PCR Urine,Lab Atoms,8840,5880,Female,Rubella (German measles) virus RNA detection by PCR CVS (1):Rubella (German measles) virus RNA detection by PCR CVS
+SCA Comprehensive Panel SCA1 2 3 6 7 12 and 17 Autosomal,Lab Atoms,33480,5880,All,Rubella (German Measles) Virus RNA Detection By PCR Urine (1):Rubella (German Measles) Virus RNA Detection By PCR Urine
+SCA1 Spinocerebellar Ataxia Type 1  CAG Repeats,Lab Atoms,4830,24500,All,SCA Comprehensive Panel SCA1 2 3 6 7 12 and 17 Autosomal (1):SCA Comprehensive Panel SCA1 2 3 6 7 12 and 17 Autosomal
+SCA12 Spinocerebellar Ataxia Type 12  CAG Repeats,Lab Atoms,4830,3032,All,SCA1 Spinocerebellar Ataxia Type 1  CAG Repeats (1):SCA1 Spinocerebellar Ataxia Type 1  CAG Repeats
+SCA17 PCR-Fragment Analysis,Lab Atoms,7770,3032,All,SCA12 Spinocerebellar Ataxia Type 12  CAG Repeats (1):SCA12 Spinocerebellar Ataxia Type 12  CAG Repeats
+SCA2 Spinocerebellar Ataxia Type 2  CAG Repeats,Lab Atoms,4830,5684,All,SCA17 PCR-Fragment Analysis (1):SCA17 PCR-Fragment Analysis
+SCA3 (MJD) Spinocerebellar Ataxia Type 3  CAG Repeats,Lab Atoms,4830,3032,All,SCA2 Spinocerebellar Ataxia Type 2  CAG Repeats (1):SCA2 Spinocerebellar Ataxia Type 2  CAG Repeats
+SCA6 Spinocerebellar Ataxia Type 6  CAG Repeats,Lab Atoms,4830,3032,All,SCA3 (MJD) Spinocerebellar Ataxia Type 3  CAG Repeats (1):SCA3 (MJD) Spinocerebellar Ataxia Type 3  CAG Repeats
+SCA7 Spinocerebellar Ataxia Type 7  CAG Repeats,Lab Atoms,4830,3032,All,SCA6 Spinocerebellar Ataxia Type 6  CAG Repeats (1):SCA6 Spinocerebellar Ataxia Type 6  CAG Repeats
+Scl-70 Antibody (Anti-topoisomerase I) Serum,Lab Atoms,2580,3032,All,SCA7 Spinocerebellar Ataxia Type 7  CAG Repeats (1):SCA7 Spinocerebellar Ataxia Type 7  CAG Repeats
+Scrub Typhus IgG,Lab Atoms,630,1345,All,Scl-70 Antibody (Anti-topoisomerase I) Serum (1):Scl-70 Antibody (Anti-topoisomerase I) Serum
+Scrub Typhus IgM,Lab Atoms,420,312,All,Scrub Typhus IgG (1):Scrub Typhus IgG
+Scrub typhus profile Weil felix and scrub typhus-IgM,Lab Atoms,4242,273,All,Scrub Typhus IgM (1):Scrub Typhus IgM
+Selenium Blood,Lab Atoms,2100,1233,All,Scrub typhus profile Weil felix and scrub typhus-IgM (1):Scrub typhus profile Weil felix and scrub typhus-IgM
+Selenium Serum,Lab Atoms,4170,1799,All,Selenium Blood (1):Selenium Blood
+Selenium Urine,Lab Atoms,6700,3025,All,Selenium Serum (1):Selenium Serum
+Selenium Urine 24H,Lab Atoms,6700,4900,All,Selenium Urine (1):Selenium Urine
+Serine Quantitative Plasma,Lab Atoms,15940,4900,All,Selenium Urine 24H (1):Selenium Urine 24H
+Serine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Serine Quantitative Plasma (1):Serine Quantitative Plasma
+Serotonin 5-Hydroxy Tryptamine Serum,Lab Atoms,5000,11662,All,Serine Quantitative Urine 24H (1):Serine Quantitative Urine 24H
+Serotonin 5-Hydroxy Tryptamine Urine,Lab Atoms,7000,4390,All,Serotonin 5-Hydroxy Tryptamine Serum (1):Serotonin 5-Hydroxy Tryptamine Serum
+Serum Ascites Albumin Gradient (SAAG),Lab Atoms,480,4390,All,Serotonin 5-Hydroxy Tryptamine Urine (1):Serotonin 5-Hydroxy Tryptamine Urine
+SGOT/AST,Lab Atoms,360,449,All,Serum Ascites Albumin Gradient (SAAG) (1):Serum Ascites Albumin Gradient (SAAG)
+SGPT/ALT,Lab Atoms,360,202,All,SGOT/AST (1):SGOT/AST
+SHBG Sex Hormone Binding Globulin,Lab Atoms,4700,202,All,SGPT/ALT (1):SGPT/ALT
+Sickling Test,Lab Atoms,640,414,All,SHBG Sex Hormone Binding Globulin (1):SHBG Sex Hormone Binding Globulin
+Silver Blood,Lab Atoms,9380,228,All,Sickling Test (1):Sickling Test
+Sirolimus,Lab Atoms,8330,6860,All,Silver Blood (1):Silver Blood
+SLA Soluble Liver Antigen,Lab Atoms,3500,5228,All,Sirolimus (1):Sirolimus
+Sm Antibody Smith Antibody,Lab Atoms,2580,2927,All,SLA Soluble Liver Antigen (1):SLA Soluble Liver Antigen
+SMA Carrier Detection Genetic Disorders,Lab Atoms,17410,1345,All,Sm Antibody Smith Antibody (1):Sm Antibody Smith Antibody
+Sodium Body Fluid,Lab Atoms,1080,12740,All,SMA Carrier Detection Genetic Disorders (1):SMA Carrier Detection Genetic Disorders
+Sodium Serum,Lab Atoms,310,308,All,Sodium Body Fluid (1):Sodium Body Fluid
+Sodium Urine 24H,Lab Atoms,740,211,All,Sodium Serum (1):Sodium Serum
+Soluble Transferrin Receptor sTFR,Lab Atoms,1650,281,All,Sodium Urine 24H (1):Sodium Urine 24H
+Spectral Karyotyping (SKY) (m-FISH) 24 Color Painting Blood,Lab Atoms,43200,1110,All,Soluble Transferrin Receptor sTFR (1):Soluble Transferrin Receptor sTFR
+Spectral Karyotyping (SKY) (m-FISH) 24 Color Painting Bone Marrow,Lab Atoms,43200,31360,All,Spectral Karyotyping (SKY) (m-FISH) 24 Color Painting Blood (1):Spectral Karyotyping (SKY) (m-FISH) 24 Color Painting Blood
+Sperm Antibody-Total ASAB,Lab Atoms,920,31360,All,Spectral Karyotyping (SKY) (m-FISH) 24 Color Painting Bone Marrow (1):Spectral Karyotyping (SKY) (m-FISH) 24 Color Painting Bone Marrow
+Sphingomyelinase Niemann Pick Disease,Lab Atoms,15660,755,All,Sperm Antibody-Total ASAB (1):Sperm Antibody-Total ASAB
+Spinal Muscular Atrophy (SMA ) Microdeletion SMN1 Gene Deletion Blood,Lab Atoms,8840,10780,All,Sphingomyelinase Niemann Pick Disease (1):Sphingomyelinase Niemann Pick Disease
+SRY Deletion,Lab Atoms,8250,6468,All,Spinal Muscular Atrophy (SMA ) Microdeletion SMN1 Gene Deletion Blood (1):Spinal Muscular Atrophy (SMA ) Microdeletion SMN1 Gene Deletion Blood
+SSA-Antibody Ro,Lab Atoms,2580,4900,All,SRY Deletion (1):SRY Deletion
+SSB-Antibody La,Lab Atoms,2580,1345,All,SSA-Antibody Ro (1):SSA-Antibody Ro
+Stone Analysis,Lab Atoms,980,1345,All,SSB-Antibody La (1):SSB-Antibody La
+Stone Analysis Gall Bladder Calculus,Lab Atoms,980,910,All,Stone Analysis (1):Stone Analysis
+Stone Analysis Other calculus,Lab Atoms,1830,910,All,Stone Analysis Gall Bladder Calculus (1):Stone Analysis Gall Bladder Calculus
+Stone Analysis Urine Calculus,Lab Atoms,1830,1233,All,Stone Analysis Other calculus (1):Stone Analysis Other calculus
+Stool Routine And Microscopic Examination,Organ Health,290,910,All,Stone Analysis Urine Calculus (1):Stone Analysis Urine Calculus
+Streptococcus group B Antigen detection CSF,Lab Atoms,1760,167,All,"Stool Routine And Microscopic Examination (10):Color Stool,Consistency Stool,Mucus Stool,Blood Stool,Pus Cells Stool,RBC Stool,Cysts Stool,Parasites Stool,OVA Stool,Others Stool"
+Streptococcus group B Antigen detection Serum,Lab Atoms,2000,1345,All,Streptococcus group B Antigen detection CSF (1):Streptococcus group B Antigen detection CSF
+Streptococcus pneumoniae Antigen detection CSF,Lab Atoms,1760,1345,All,Streptococcus group B Antigen detection Serum (1):Streptococcus group B Antigen detection Serum
+Streptococcus pneumoniae Antigen detection Serum,Lab Atoms,2000,1345,All,Streptococcus pneumoniae Antigen detection CSF (1):Streptococcus pneumoniae Antigen detection CSF
+Streptococcus pneumoniae Antigen detection Urine,Lab Atoms,1760,1345,All,Streptococcus pneumoniae Antigen detection Serum (1):Streptococcus pneumoniae Antigen detection Serum
+Sucrose Lysis Test Acidified serum test Serum & Blood,Lab Atoms,950,1345,All,Streptococcus pneumoniae Antigen detection Urine (1):Streptococcus pneumoniae Antigen detection Urine
+Sulfamethoxazole By Elisa,Lab Atoms,429,896,All,Sucrose Lysis Test Acidified serum test Serum & Blood (1):Sucrose Lysis Test Acidified serum test Serum & Blood
+Swab For MRSA,Lab Atoms,276,253,All,Sulfamethoxazole By Elisa (1):Sulfamethoxazole By Elisa
+Swasthya Mitra ADVANCE,Wellness Bundle,1300,251,All,Swab For MRSA (1):Swab For MRSA
+Swasthya Mitra Antenatal Profile (Random Sugar),Wellness Bundle,1200,1099,All,"Swasthya Mitra ADVANCE (68):Blood Glucose Fasting (1):Blood Glucose Fasting,ESR Automated (1):ESR Automated,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width), Neutrophils, Eosinophils, Lymphocytes, Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,KFT With K (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR,Lipid Profile (9):Cholesterol-Total Serum,HDL Cholesterol Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,CHOL/HDL RATIO,LDL Cholesterol Cal,VLDL Cholesterol Cal,LDL / HDL Cholesterol Ratio Cal,HDL / LDL Cholesterol Ratio Cal,Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio,Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive, HbA1c (2):Glycated Hemoglobin (HbA1c),Average blood glucose,Iron Studies (4):Iron Serum,TIBC,UIBC Serum,Transferrin Saturation"
+SWASTHYA Mitra APLA Panel,Wellness Bundle,5000,999,All,"Swasthya Mitra Antenatal Profile (Random Sugar) (54):Anti HCV Antibody (qualitative) (1):Anti HCV Antibody (qualitative),ESR Automated (1):ESR Automated,Hepatitis B Virus (HBV) HbsAg-Screening Surface Antigen (1):Hepatitis B Virus (HBV) HbsAg-Screening Surface Antigen,HIV 1&2 Antibodies (1):HIV 1&2 Antibodies,Random Blood Sugar (1):Random Blood Sugar,RPR (1):RPR,TSH Ultra - Sensitive (1):TSH Ultra - Sensitive,Blood Group Profile ABO & Rh Typing (manual), Blood (2):Blood Group ABO,Blood Group RH Typing,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,Urine Routine & Microscopy Extended (21):pH Urine,Specific gravity,Urobilinogen,Colour,Transparency,Sugar,Blood,Red Blood Cells,Pus cells (Leukocytes),Epithelial cells,Crystals,Cast,Bacteria,Yeast Cells,Nitrate,URINE KETONE,URINE PROTEIN,Leucocyte Esterase,Bile Pigments (Bilirubin),Others - Urine,Volume - Urine"
+SWASTHYA Mitra Arthritis Panel Advance,Wellness Bundle,1500,3899,All,"SWASTHYA Mitra APLA Panel (5):Beta 2 Glycoprotein 1 IgG Antibody Serum (1):Beta 2 Glycoprotein 1 IgG Antibody Serum,Beta 2 Glycoprotein 1 IgM Antibody Serum (1):Beta 2 Glycoprotein 1 IgM Antibody Serum,Cardiolipin Antibody ACL-IgG Antibody (1):Cardiolipin Antibody ACL-IgG Antibody,Cardiolipin Antibody ACL-IgM Antibody (1):Cardiolipin Antibody ACL-IgM Antibody,Lupus Anticoagulant Confirmatory Test (1):Lupus Anticoagulant Confirmatory Test"
+SWASTHYA Mitra Arthritis Panel Basic,Wellness Bundle,1000,1274,All,"SWASTHYA Mitra Arthritis Panel Advance (30):ASO Titre Quantitative Serum (1):ASO Titre Quantitative Serum,CRP (C Reactive Protein) Quantitative Serum (1):CRP (C Reactive Protein) Quantitative Serum,ESR Automated (1):ESR Automated,RA Test Rheumatoid Arthritis Factor Quantitative (1):RA Test Rheumatoid Arthritis Factor Quantitative,Uric Acid Serum (1):Uric Acid Serum,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index, CCP (Antibody Cyclic Citrullinated Peptide) (1):CCP (Antibody Cyclic Citrullinated Peptide)"
+Swasthya Mitra BASIC,Wellness Bundle,1000,849,All,"SWASTHYA Mitra Arthritis Panel Basic (29):ASO Titre Quantitative Serum (1):ASO Titre Quantitative Serum,CRP (C Reactive Protein) Quantitative Serum (1):CRP (C Reactive Protein) Quantitative Serum,ESR Automated (1):ESR Automated,RA Test Rheumatoid Arthritis Factor Quantitative (1):RA Test Rheumatoid Arthritis Factor Quantitative,Uric Acid Serum (1):Uric Acid Serum,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index"
+Swasthya Mitra COMPLETE,Wellness Bundle,2500,799,All,"Swasthya Mitra BASIC (62):Blood Glucose Fasting (1):Blood Glucose Fasting,ESR Automated (1):ESR Automated,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width), Neutrophils, Eosinophils, Lymphocytes, Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,KFT With K (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR,Lipid Profile (9):Cholesterol-Total Serum,HDL Cholesterol Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,CHOL/HDL RATIO,LDL Cholesterol Cal,VLDL Cholesterol Cal,LDL / HDL Cholesterol Ratio Cal,HDL / LDL Cholesterol Ratio Cal,Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio,Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive"
+Swasthya Mitra PREMIUM,Wellness Bundle,2100,1959,All,"Swasthya Mitra COMPLETE (97):Amylase Enzymatic Serum (1):Amylase Enzymatic Serum,Apolipoproteins A1 Serum (1):Apolipoproteins A1 Serum,Apolipoproteins B Serum (1):Apolipoproteins B Serum,Blood Glucose Fasting (1):Blood Glucose Fasting,ESR Automated (1):ESR Automated,Hepatitis B Virus (HBV) HbsAg-Screening Surface Antigen (1):Hepatitis B Virus (HBV) HbsAg-Screening Surface Antigen,HsCRP High Sensitivity CRP (1):HsCRP High Sensitivity CRP,Vitamin B12 Cyanocobalamin (1):Vitamin B12 Cyanocobalamin,Vitamin D Total-25 Hydroxy (1):Vitamin D Total-25 Hydroxy,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,HbA1c (2):Glycated Hemoglobin (HbA1c),Average blood glucose,Iron Studies With Ferritin (5):Ferritin,Iron Serum,TIBC,UIBC Serum,Transferrin Saturation,KFT With K (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR,Lipid Profile (9):Cholesterol-Total Serum,HDL Cholesterol Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,CHOL/HDL RATIO,LDL Cholesterol Cal,VLDL Cholesterol Cal,LDL / HDL Cholesterol Ratio Cal,HDL / LDL Cholesterol Ratio Cal,Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio,Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive,Urine Routine & Microscopy Extended (21):pH Urine,Specific gravity,Urobilinogen,Colour,Transparency,Sugar,Blood,Red Blood Cells,Pus cells (Leukocytes),Epithelial cells,Crystals,Cast,Bacteria,Yeast Cells,Nitrate,URINE KETONE,URINE PROTEIN,Leucocyte Esterase,Bile Pigments (Bilirubin),Others - Urine,Volume - Urine"
+Swasthya Mitra PreOperative Panel,Wellness Bundle,1400,1372,All,"Swasthya Mitra PREMIUM (70):Blood Glucose Fasting (1):Blood Glucose Fasting,ESR Automated (1):ESR Automated,Vitamin B12 Cyanocobalamin (1):Vitamin B12 Cyanocobalamin, Vitamin D Total-25 Hydroxy (1):Vitamin D Total-25 Hydroxy, COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width), Neutrophils, Eosinophils, Lymphocytes, Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,KFT With K (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR,Lipid Profile (9):Cholesterol-Total Serum,HDL Cholesterol Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,CHOL/HDL RATIO,LDL Cholesterol Cal,VLDL Cholesterol Cal,LDL / HDL Cholesterol Ratio Cal,HDL / LDL Cholesterol Ratio Cal,Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio,Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive, HbA1c (2):Glycated Hemoglobin (HbA1c),Average blood glucose,Iron Studies (4):Iron Serum,TIBC,UIBC Serum,Transferrin Saturation"
+Swasthya Mitra Super,Wellness Bundle,2300,1199,All,"Swasthya Mitra PreOperative Panel (40):Anti HCV Antibody (qualitative) (1):Anti HCV Antibody (qualitative),BUN Urea Nitrogen Serum (1):BUN Urea Nitrogen Serum,Creatinine Serum (1):Creatinine Serum,ESR Automated (1):ESR Automated,Hepatitis B Virus (HBV) HbsAg-Screening Surface Antigen (1):Hepatitis B Virus (HBV) HbsAg-Screening Surface Antigen,HIV 1&2 Antibodies (1):HIV 1&2 Antibodies,Random Blood Sugar (1):Random Blood Sugar,RPR (1):RPR,TSH Ultra - Sensitive (1):TSH Ultra - Sensitive,Blood Group Profile ABO & Rh Typing (manual), Blood (2):Blood Group ABO,Blood Group RH Typing,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,Prothrombin Time (PT) INR (5):Prothrombin Time (PT),INR Test For PT,Control (MNPT),PT Ratio,ISI"
+Swasthya Mitra Super With PSA,Wellness Bundle,2500,1568,All,"Swasthya Mitra Super (72):Blood Glucose Fasting (1):Blood Glucose Fasting,CRP (C Reactive Protein) Quantitative Serum (1):CRP (C Reactive Protein) Quantitative Serum,ESR Automated (1):ESR Automated,RA Test Rheumatoid Arthritis Factor Quantitative (1):RA Test Rheumatoid Arthritis Factor Quantitative,Vitamin B12 Cyanocobalamin (1):Vitamin B12 Cyanocobalamin,Vitamin D Total-25 Hydroxy (1):Vitamin D Total-25 Hydroxy,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,HbA1c (2):Glycated Hemoglobin (HbA1c),Average blood glucose,Iron Studies (4):Iron Serum,TIBC,UIBC Serum,Transferrin Saturation,KFT With K (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR,Lipid Profile Advance (9):Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio,Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio,Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive"
+t(1;19): By FISH E2A (ALL) Bone Marrow,Lab Atoms,7590,1627,Male,"Swasthya Mitra Super With PSA (94):Blood Glucose Fasting (1):Blood Glucose Fasting,CRP (C Reactive Protein) Quantitative Serum (1):CRP (C Reactive Protein) Quantitative Serum,ESR Automated (1):ESR Automated,RA Test Rheumatoid Arthritis Factor Quantitative (1):RA Test Rheumatoid Arthritis Factor Quantitative,PSA-total Prostate Specific Antigen (Prostate Cancer Marker Test) (1):PSA-total Prostate Specific Antigen (Prostate Cancer Marker Test), Vitamin B12 Cyanocobalamin (1):Vitamin B12 Cyanocobalamin,Vitamin D Total-25 Hydroxy (1):Vitamin D Total-25 Hydroxy,COMPLETE BLOOD COUNT (24):Absolute Basophils Count,Blood,Absolute Eosinophil Count,Blood,Absolute Lymphocyte Count,Blood,Absolute Monocyte Count,Blood,Absolute Neutrophil Count,Blood,Hemoglobin Hb,MCH,MCHC,MCV,MPV Mean Platelet Volume,PCV Haematocrit,Platelet Count Thrombocyte count,WBC-Total Counts Leucocytes,RDW (Red Cell Distribution Width),Neutrophils,Eosinophils,Lymphocytes,Monocytes,Basophils,RDW-CV,MENTZER INDEX9MCV/RCC,Red Blood Cells - Blood,RDWI,GK Index,HbA1c (2):Glycated Hemoglobin (HbA1c),Average blood glucose,Iron Studies (4):Iron Serum,TIBC,UIBC Serum,Transferrin Saturation,KFT With K (12):BUN Urea Nitrogen Serum,Calcium Total Serum,Chlorides Serum,Creatinine Serum,Phosphorus-Inorganic Serum,Potassium Serum,Sodium Serum,Urea Serum,Uric Acid Serum,BUN/Creatinine Ratio,Urea/Creatinine Ratio,EGFR,Lipid Profile Advance (9):Cholesterol-Total Serum,HDL Cholesterol Direct,LDL Cholesterol -Direct,Triglycerides Serum,Non - HDL Cholesterol Serum,VLDL,LDL/HDL RATIO,CHOL/HDL RATIO,HDL / LDL Cholesterol Ratio,Liver Function Test (12):Albumin Serum,Alkaline Phosphatase Serum,Bilirubin Direct Serum,Bilirubin Total Serum,GGTP (Gamma GT),Proteins Serum,SGOT/AST,SGPT/ALT,Bilirubin- Indirect Serum,Globulin,A/G Ratio,SGOT/SGPT Ratio,Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive, Urine Routine & Microscopy Extended (21):pH Urine,Specific gravity,Urobilinogen,Colour,Transparency,Sugar,Blood,Red Blood Cells,Pus cells (Leukocytes),Epithelial cells,Crystals,Cast,Bacteria,Yeast Cells,Nitrate,URINE KETONE,URINE PROTEIN,Leucocyte Esterase,Bile Pigments (Bilirubin),Others - Urine,Volume - Urine"
+t(1;19):By FISH E2A (ALL) Leukemic Blood,Lab Atoms,10530,6201,All,t(1;19): By FISH E2A (ALL) Bone Marrow (1):t(1;19): By FISH E2A (ALL) Bone Marrow
+t(11q23): by FISH MLL gene rearrangement (ALL AML) Bone Marrow,Lab Atoms,7590,7644,All,t(1;19):By FISH E2A (ALL) Leukemic Blood (1):t(1;19):By FISH E2A (ALL) Leukemic Blood
+t(12;21): by FISH TEL / AML1 (ALL) Bone Marrow,Lab Atoms,7590,6201,All,t(11q23): by FISH MLL gene rearrangement (ALL AML) Bone Marrow (1):t(11q23): by FISH MLL gene rearrangement (ALL AML) Bone Marrow
+t(12;21): by FISH TEL / AML1 (ALL) Leukemic Blood,Lab Atoms,9500,6201,All,t(12;21): by FISH TEL / AML1 (ALL) Bone Marrow (1):t(12;21): by FISH TEL / AML1 (ALL) Bone Marrow
+T(15;17): By PCR PML Ra Ra (AML-M3) Blood,Lab Atoms,13390,7762,All,t(12;21): by FISH TEL / AML1 (ALL) Leukemic Blood (1):t(12;21): by FISH TEL / AML1 (ALL) Leukemic Blood
+t(15;17): by PCR PML Ra Ra (AML-M3) Bone Marrow,Lab Atoms,13230,9604,All,T(15;17): By PCR PML Ra Ra (AML-M3) Blood (1):T(15;17): By PCR PML Ra Ra (AML-M3) Blood
+t(4q12): by FISH PDGFR Alpha Rearrangement (HES) Bone Marrow,Lab Atoms,13230,9604,All,t(15;17): by PCR PML Ra Ra (AML-M3) Bone Marrow (1):t(15;17): by PCR PML Ra Ra (AML-M3) Bone Marrow
+t(5q33): by FISH PDGFR Beta Rearrangement (HES) Blood,Lab Atoms,13230,9604,All,t(4q12): by FISH PDGFR Alpha Rearrangement (HES) Bone Marrow (1):t(4q12): by FISH PDGFR Alpha Rearrangement (HES) Bone Marrow
+t(5q33): by FISH PDGFR Beta Rearrangement (HES) Bone Marrow,Lab Atoms,13230,9604,All,t(5q33): by FISH PDGFR Beta Rearrangement (HES) Blood (1):t(5q33): by FISH PDGFR Beta Rearrangement (HES) Blood
+t(8;21): by FISH ETO / AML1 (AML-M2) Bone Marrow,Lab Atoms,11610,9604,All,t(5q33): by FISH PDGFR Beta Rearrangement (HES) Bone Marrow (1):t(5q33): by FISH PDGFR Beta Rearrangement (HES) Bone Marrow
+t(8;21): by FISH ETO / AML1 (AML-M2) Leukemic Blood,Lab Atoms,9500,7644,All,t(8;21): by FISH ETO / AML1 (AML-M2) Bone Marrow (1):t(8;21): by FISH ETO / AML1 (AML-M2) Bone Marrow
+t(9;22): by FISH Bcr-Abl (Philadelphia) Bone Marrow,Lab Atoms,7130,7762,All,t(8;21): by FISH ETO / AML1 (AML-M2) Leukemic Blood (1):t(8;21): by FISH ETO / AML1 (AML-M2) Leukemic Blood
+T(9;22): By FISH Bcr-Abl (Philadelphia) Leukemic Blood,Lab Atoms,11880,4077,All,t(9;22): by FISH Bcr-Abl (Philadelphia) Bone Marrow (1):t(9;22): by FISH Bcr-Abl (Philadelphia) Bone Marrow
+T(922): By Real Time PCR Bcr-Abl International Scale Blood,Lab Atoms,10000,4077,All,T(9;22): By FISH Bcr-Abl (Philadelphia) Leukemic Blood (1):T(9;22): By FISH Bcr-Abl (Philadelphia) Leukemic Blood
+T3 Free Free Tri-Iodothyronine,Lab Atoms,600,6272,All,T(922): By Real Time PCR Bcr-Abl International Scale Blood (1):T(922): By Real Time PCR Bcr-Abl International Scale Blood
+T3 Total Tri Iodothyronine,Lab Atoms,430,188,All,T3 Free Free Tri-Iodothyronine (1):T3 Free Free Tri-Iodothyronine
+T4 Free Free Thyroxine,Lab Atoms,600,164,All,T3 Total Tri Iodothyronine (1):T3 Total Tri Iodothyronine
+T4 Total Thyroxine,Lab Atoms,430,186,All,T4 Free Free Thyroxine (1):T4 Free Free Thyroxine
+Tacrolimus By CMIA,Lab Atoms,7902,167,All,T4 Total Thyroxine (1):T4 Total Thyroxine
+Tacrolimus By LCMS,Lab Atoms,6000,5163,All,Tacrolimus By CMIA (1):Tacrolimus By CMIA
+TB Detection By PCR (AFB Detection By DNA PCR),Lab Atoms,3330,3763,All,Tacrolimus By LCMS (1):Tacrolimus By LCMS
+TB Detection By PCRBlood,Lab Atoms,3670,2184,All,TB Detection By PCR (AFB Detection By DNA PCR) (1):TB Detection By PCR (AFB Detection By DNA PCR)
+TB GOLD PLUS INTERFERON GAMMA RELEASE ASSAY (IGRA),Lab Atoms,5000,2184,All,TB Detection By PCRBlood (1):TB Detection By PCRBlood
+TCR-Alpha Beta,Lab Atoms,6160,3528,All,TB GOLD PLUS INTERFERON GAMMA RELEASE ASSAY (IGRA) (1):TB GOLD PLUS INTERFERON GAMMA RELEASE ASSAY (IGRA)
+TCR-Gamma Delta,Lab Atoms,6160,4508,All,TCR-Alpha Beta (1):TCR-Alpha Beta
+TDT (Nuclear),Lab Atoms,2740,4508,All,TCR-Gamma Delta (1):TCR-Gamma Delta
+Testosterone Bioavailable,Lab Atoms,3240,2576,All,TDT (Nuclear) (1):TDT (Nuclear)
+Testosterone Free,Lab Atoms,2380,2688,All,Testosterone Bioavailable (1):Testosterone Bioavailable
+Testosterone Total,Lab Atoms,920,372,All,Testosterone Free (1):Testosterone Free
+Tetanus Toxoid-IgG Quantitative Test,Lab Atoms,10710,332,All,Testosterone Total (1):Testosterone Total
+Thallium Blood,Lab Atoms,3240,7840,All,Tetanus Toxoid-IgG Quantitative Test (1):Tetanus Toxoid-IgG Quantitative Test
+Thallium Serum,Lab Atoms,8040,3025,All,Thallium Blood (1):Thallium Blood
+Thallium Urine Spot,Lab Atoms,8100,7560,All,Thallium Serum (1):Thallium Serum
+Theophylline,Lab Atoms,1650,5880,All,Thallium Urine Spot (1):Thallium Urine Spot
+THIAMINE (VITAMIN B1)-By Elisa Method,Lab Atoms,300,1110,All,Theophylline (1):Theophylline
+Threonine Quantitative Serum,Lab Atoms,15940,196,All,THIAMINE (VITAMIN B1)-By Elisa Method (1):THIAMINE (VITAMIN B1)-By Elisa Method
+Threonine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Threonine Quantitative Serum (1):Threonine Quantitative Serum
+Thrombin Time (TT) Citrated plasma,Lab Atoms,1280,11662,All,Threonine Quantitative Urine 24H (1):Threonine Quantitative Urine 24H
+Thrombophilia Profile-1,Lab Atoms,27500,1008,All,Thrombin Time (TT) Citrated plasma (1):Thrombin Time (TT) Citrated plasma
+Thrombophilia Profile-2,Lab Atoms,15830,17248,All,Thrombophilia Profile-1 (1):Thrombophilia Profile-1
+Thrombotic Profile,Lab Atoms,41850,9932,All,Thrombophilia Profile-2 (1):Thrombophilia Profile-2
+Thrombotic Risk DNA Panel,Lab Atoms,29460,16204,All,Thrombotic Profile (1):Thrombotic Profile
+Thyroglobulin Antibody ATA CSF,Lab Atoms,3650,21560,All,Thrombotic Risk DNA Panel (1):Thrombotic Risk DNA Panel
+Thyroglobulin Tg,Lab Atoms,2090,1345,All,Thyroglobulin Antibody ATA CSF (1):Thyroglobulin Antibody ATA CSF
+"Thyroid Profile-Free (FT3, FT4 & TSH)",Organ Health,950,1737,All,Thyroglobulin Tg (1):Thyroglobulin Tg
+"Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive)",Organ Health,650,343,All,"Thyroid Profile-Free (FT3, FT4 & TSH) (3):T3 Free Free Tri-Iodothyronine,T4 Free Free Thyroxine,TSH Ultra - Sensitive"
+Thyroxine Binding Globulin (TBG),Lab Atoms,13390,200,All,"Thyroid Profile-Total (T3, T4 & TSH Ultra-sensitive) (3):T3 Total Tri Iodothyronine,T4 Total Thyroxine,TSH Ultra - Sensitive"
+TIBC,Lab Atoms,300,9800,All,Thyroxine Binding Globulin (TBG) (1):Thyroxine Binding Globulin (TBG)
+TISSUE PROCESSING (PER PARAFFIN BLOCK),Lab Atoms,2379,190,All,TIBC (1):TIBC
+Tissue Transglutaminase Antibody - IgA,Lab Atoms,2719,1037,All,TISSUE PROCESSING (PER PARAFFIN BLOCK) (1):TISSUE PROCESSING (PER PARAFFIN BLOCK)
+TNF Alpha Tumour Necrosis Factor,Lab Atoms,6500,517,All,Tissue Transglutaminase Antibody - IgA (1):Tissue Transglutaminase Antibody - IgA
+Torch 10,Organ Health,4520,4077,All,TNF Alpha Tumour Necrosis Factor (1):TNF Alpha Tumour Necrosis Factor
+TORCH By PCR,Lab Atoms,10830,1802,All,"Torch 10 (10):CMV IgG Antibody Serum,CMV IgM Antibody Serum,HSV-1 (Herpes Simplex Virus-1) IgG Antibody,HSV-1 (Herpes Simplex Virus-1) IgM Antibody,HSV-2 (Herpes Simplex Virus-2) IgG antibody,HSV-2 (Herpes Simplex Virus-2) IgM antibody,Rubella (German Measles) Virus IgG Antibody,Rubella (German measles) virus IgM antibody,Toxoplasma-IgG IgG Antibody,Toxoplasma-IgM IgM Antibody"
+TORCH by PCR Amniotic Fluid,Lab Atoms,20250,5821,All,TORCH By PCR (1):TORCH By PCR
+TORCH By PCR Chorionic Villus,Lab Atoms,20090,14700,Female,TORCH by PCR Amniotic Fluid (1):TORCH by PCR Amniotic Fluid
+TORCH by PCR CSF,Lab Atoms,20250,14700,Female,TORCH By PCR Chorionic Villus (1):TORCH By PCR Chorionic Villus
+TORCH by PCR Urine,Lab Atoms,20250,14700,All,TORCH by PCR CSF (1):TORCH by PCR CSF
+Torch-4 IgG,Organ Health,1660,14700,All,TORCH by PCR Urine (1):TORCH by PCR Urine
+TORCH-4 IgM,Organ Health,1660,647,All,"Torch-4 IgG (4):CMV IgG Antibody Serum,HSV-1&2 (Herpes Simplex Virus-1&2) IgG antibody,Rubella (German Measles) Virus IgG Antibody,Toxoplasma-IgG IgG Antibody"
+TORCH-5 IgG,Organ Health,2380,728,All,"TORCH-4 IgM (4):CMV IgM Antibody Serum,HSV-1&2 (Herpes Simplex Virus-1&2) IgM antibody,Rubella (German measles) virus IgM antibody,Toxoplasma-IgM IgM Antibody"
+TORCH-5 IgM,Organ Health,2380,896,All,"TORCH-5 IgG (5):CMV IgG Antibody Serum,HSV-1 (Herpes Simplex Virus-1) IgG Antibody,HSV-2 (Herpes Simplex Virus-2) IgG antibody,Rubella (German Measles) Virus IgG Antibody,Toxoplasma-IgG IgG Antibody"
+Torch-8,Organ Health,3330,944,All,"TORCH-5 IgM (5):CMV IgM Antibody Serum,HSV-1 (Herpes Simplex Virus-1) IgM Antibody,HSV-2 (Herpes Simplex Virus-2) IgM antibody,Rubella (German measles) virus IgM antibody,Toxoplasma-IgM IgM Antibody"
+Toxoplasma Avidity test,Lab Atoms,2000,1375,All,"Torch-8 (8):CMV IgG Antibody Serum,CMV IgM Antibody Serum,HSV-1&2 (Herpes Simplex Virus-1&2) IgG antibody,HSV-1&2 (Herpes Simplex Virus-1&2) IgM antibody,Rubella (German Measles) Virus IgG Antibody,Rubella (German measles) virus IgM antibody,Toxoplasma-IgG IgG Antibody,Toxoplasma-IgM IgM Antibody"
+Toxoplasma DNA detection by PCR Amniotic Fluid,Lab Atoms,8910,1345,All,Toxoplasma Avidity test (1):Toxoplasma Avidity test
+Toxoplasma DNA Detection By PCR Blood,Lab Atoms,5000,5880,Female,Toxoplasma DNA detection by PCR Amniotic Fluid (1):Toxoplasma DNA detection by PCR Amniotic Fluid
+Toxoplasma DNA detection by PCR Chorionic Villus,Lab Atoms,8910,3136,All,Toxoplasma DNA Detection By PCR Blood (1):Toxoplasma DNA Detection By PCR Blood
+Toxoplasma DNA detection by PCR Cord Blood,Lab Atoms,8910,5880,Female,Toxoplasma DNA detection by PCR Chorionic Villus (1):Toxoplasma DNA detection by PCR Chorionic Villus
+Toxoplasma DNA detection by PCR CSF,Lab Atoms,8910,5880,All,Toxoplasma DNA detection by PCR Cord Blood (1):Toxoplasma DNA detection by PCR Cord Blood
+Toxoplasma DNA Detection By PCR Urine,Lab Atoms,8040,5880,All,Toxoplasma DNA detection by PCR CSF (1):Toxoplasma DNA detection by PCR CSF
+Toxoplasma-IgG & IgM IgG & IgM Antibody,Lab Atoms,2500,5880,All,Toxoplasma DNA Detection By PCR Urine (1):Toxoplasma DNA Detection By PCR Urine
+Toxoplasma-IgG IgG Antibody,Lab Atoms,710,340,All,Toxoplasma-IgG & IgM IgG & IgM Antibody (1):Toxoplasma-IgG & IgM IgG & IgM Antibody
+Toxoplasma-IgM IgM Antibody,Lab Atoms,710,252,All,Toxoplasma-IgG IgG Antibody (1):Toxoplasma-IgG IgG Antibody
+TPHA,Lab Atoms,330,279,All,Toxoplasma-IgM IgM Antibody (1):Toxoplasma-IgM IgM Antibody
+TPMT Enzyme Activity Thiopurine Methyl Transferase,Lab Atoms,12150,281,All,TPHA (1):TPHA
+TPO (Thyroid Peroxidase) Antibody Microsomal Antibody CSF,Lab Atoms,3380,10081,All,TPMT Enzyme Activity Thiopurine Methyl Transferase (1):TPMT Enzyme Activity Thiopurine Methyl Transferase
+TPO (Thyroid Peroxidase) Antibody Microsomal Antibody Serum,Lab Atoms,3450,1345,All,TPO (Thyroid Peroxidase) Antibody Microsomal Antibody CSF (1):TPO (Thyroid Peroxidase) Antibody Microsomal Antibody CSF
+TRAB (TSH Receptor Antibody (TRAb) IgG),Lab Atoms,6830,391,All,TPO (Thyroid Peroxidase) Antibody Microsomal Antibody Serum (1):TPO (Thyroid Peroxidase) Antibody Microsomal Antibody Serum
+Transferrin,Lab Atoms,1490,3585,All,TRAB (TSH Receptor Antibody (TRAb) IgG) (1):TRAB (TSH Receptor Antibody (TRAb) IgG)
+Triglycerides Body Fluid,Lab Atoms,1010,1233,All,Transferrin (1):Transferrin
+Triglycerides Serum,Lab Atoms,470,336,All,Triglycerides Body Fluid (1):Triglycerides Body Fluid
+Triglycerides Urine,Lab Atoms,1010,207,All,Triglycerides Serum (1):Triglycerides Serum
+Tripeptidyl Peptidase 1 Blood,Lab Atoms,12960,336,All,Triglycerides Urine (1):Triglycerides Urine
+Trisomy (Aneuploidy) for Chromosome 13 & 21 Amniotic Fluid,Lab Atoms,13230,8820,All,Tripeptidyl Peptidase 1 Blood (1):Tripeptidyl Peptidase 1 Blood
+Trisomy (Aneuploidy) for Chromosome 13 & 21 Blood,Lab Atoms,7260,4600,Female,Trisomy (Aneuploidy) for Chromosome 13 & 21 Amniotic Fluid (1):Trisomy (Aneuploidy) for Chromosome 13 & 21 Amniotic Fluid
+Trisomy (Aneuploidy) For Chromosome 13 & 21 Chorionic Villus,Lab Atoms,7330,4600,All,Trisomy (Aneuploidy) for Chromosome 13 & 21 Blood (1):Trisomy (Aneuploidy) for Chromosome 13 & 21 Blood
+Trisomy (Aneuploidy) for Chromosome 13 & 21 Cord blood,Lab Atoms,13230,4600,Female,Trisomy (Aneuploidy) For Chromosome 13 & 21 Chorionic Villus (1):Trisomy (Aneuploidy) For Chromosome 13 & 21 Chorionic Villus
+Trisomy (Aneuploidy) For Chromosome 13 & 21 POC,Lab Atoms,7330,4600,All,Trisomy (Aneuploidy) for Chromosome 13 & 21 Cord blood (1):Trisomy (Aneuploidy) for Chromosome 13 & 21 Cord blood
+Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y Amniotic Fluid,Lab Atoms,13330,4600,All,Trisomy (Aneuploidy) For Chromosome 13 & 21 POC (1):Trisomy (Aneuploidy) For Chromosome 13 & 21 POC
+Trisomy (Aneuploidy) for Chromosome 13 18 21 X Y Blood,Lab Atoms,7560,7056,Female,Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y Amniotic Fluid (1):Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y Amniotic Fluid
+Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y Chorionic Villus,Lab Atoms,13330,7056,All,Trisomy (Aneuploidy) for Chromosome 13 18 21 X Y Blood (1):Trisomy (Aneuploidy) for Chromosome 13 18 21 X Y Blood
+Trisomy (Aneuploidy) for Chromosome 13 18 21 X Y Cord blood,Lab Atoms,23760,8364,Female,Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y Chorionic Villus (1):Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y Chorionic Villus
+Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y POC,Lab Atoms,13330,8364,All,Trisomy (Aneuploidy) for Chromosome 13 18 21 X Y Cord blood (1):Trisomy (Aneuploidy) for Chromosome 13 18 21 X Y Cord blood
+Trisomy (Aneuploidy) for Chromosome 18 X & Y Blood,Lab Atoms,8250,8364,All,Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y POC (1):Trisomy (Aneuploidy) For Chromosome 13 18 21 X Y POC
+Trisomy (Aneuploidy) For Chromosome 18 X & Y Chorionic Villus,Lab Atoms,7830,4914,All,Trisomy (Aneuploidy) for Chromosome 18 X & Y Blood (1):Trisomy (Aneuploidy) for Chromosome 18 X & Y Blood
+Trisomy (Aneuploidy) for Chromosome 18 X & Y Cord blood,Lab Atoms,14310,4914,Female,Trisomy (Aneuploidy) For Chromosome 18 X & Y Chorionic Villus (1):Trisomy (Aneuploidy) For Chromosome 18 X & Y Chorionic Villus
+Trisomy (Aneuploidy) for Chromosome 18 X Y Amniotic fluid,Lab Atoms,14310,4914,All,Trisomy (Aneuploidy) for Chromosome 18 X & Y Cord blood (1):Trisomy (Aneuploidy) for Chromosome 18 X & Y Cord blood
+Trisomy 12 by FISH CLL Leukemic Blood,Lab Atoms,10530,4914,Female,Trisomy (Aneuploidy) for Chromosome 18 X Y Amniotic fluid (1):Trisomy (Aneuploidy) for Chromosome 18 X Y Amniotic fluid
+Trisomy 8 by FISH AML MDS Blood,Lab Atoms,10530,7644,All,Trisomy 12 by FISH CLL Leukemic Blood (1):Trisomy 12 by FISH CLL Leukemic Blood
+Trisomy 8 by FISH AML MDS Bone Marrow,Lab Atoms,10530,7644,All,Trisomy 8 by FISH AML MDS Blood (1):Trisomy 8 by FISH AML MDS Blood
+Troponin I (HS Quantitative),Lab Atoms,900,7644,All,Trisomy 8 by FISH AML MDS Bone Marrow (1):Trisomy 8 by FISH AML MDS Bone Marrow
+Troponin I (Qualitative),Lab Atoms,2290,588,All,Troponin I (HS Quantitative) (1):Troponin I (HS Quantitative)
+Troponin T (Qualitative),Lab Atoms,4000,308,All,Troponin I (Qualitative) (1):Troponin I (Qualitative)
+Trypanosoma Cruzi IgG,Lab Atoms,5630,1008,All,Troponin T (Qualitative) (1):Troponin T (Qualitative)
+TSH Ultra - Sensitive,Lab Atoms,620,4116,All,Trypanosoma Cruzi IgG (1):Trypanosoma Cruzi IgG
+TTG Antibody-IgG Tissue TransglutaminaseCeliac Disease,Lab Atoms,1390,186,All,TSH Ultra - Sensitive (1):TSH Ultra - Sensitive
+Typhi Dot IgG,Lab Atoms,300,784,All,TTG Antibody-IgG Tissue TransglutaminaseCeliac Disease (1):TTG Antibody-IgG Tissue TransglutaminaseCeliac Disease
+Typhi Dot IgM,Lab Atoms,590,211,All,Typhi Dot IgG (1):Typhi Dot IgG
+Typhoid DNA Blood,Lab Atoms,14730,200,All,Typhi Dot IgM (1):Typhi Dot IgM
+Typhoid DNA CSF,Lab Atoms,14850,10780,All,Typhoid DNA Blood (1):Typhoid DNA Blood
+Tyrosine Quantitative,Lab Atoms,15940,10780,All,Typhoid DNA CSF (1):Typhoid DNA CSF
+Tyrosine Quantitative Urine 24H,Lab Atoms,16740,11662,All,Tyrosine Quantitative (1):Tyrosine Quantitative
+Tzanck Smear Vesicle Fluid,Lab Atoms,1080,11662,All,Tyrosine Quantitative Urine 24H (1):Tyrosine Quantitative Urine 24H
+U1-SnRNP (68 KDa),Lab Atoms,2580,449,All,Tzanck Smear Vesicle Fluid (1):Tzanck Smear Vesicle Fluid
+UGT1A1 Gene Polymorphism TA Repeat,Lab Atoms,10000,1737,All,U1-SnRNP (68 KDa) (1):U1-SnRNP (68 KDa)
+UIBC Serum,Lab Atoms,310,7840,All,UGT1A1 Gene Polymorphism TA Repeat (1):UGT1A1 Gene Polymorphism TA Repeat
+Urea Clearance Test,Lab Atoms,740,176,All,UIBC Serum (1):UIBC Serum
+Urea Serum,Lab Atoms,310,561,All,Urea Clearance Test (1):Urea Clearance Test
+Uric Acid Serum,Lab Atoms,310,203,All,Urea Serum (1):Urea Serum
+Uric Acid Spot Urine,Lab Atoms,748,207,All,Uric Acid Serum (1):Uric Acid Serum
+URINE ELECTROLYTES,Lab Atoms,1158,360,All,Uric Acid Spot Urine (1):Uric Acid Spot Urine
+Urine For Cytology Test,Lab Atoms,300,673,All,URINE ELECTROLYTES (1):URINE ELECTROLYTES
+URINE KETONE,Lab Atoms,300,200,All,Urine For Cytology Test (1):Urine For Cytology Test
+URINE PROTEIN,Lab Atoms,300,239,All,URINE KETONE (1):URINE KETONE
+Urine Routine & Microscopy Extended,Organ Health,260,228,All,URINE PROTEIN (1):URINE PROTEIN
+URINE SPOT SODIUM,Lab Atoms,486,249,All,"Urine Routine & Microscopy Extended (21):pH Urine,Specific gravity,Urobilinogen,Colour,Transparency,Sugar,Blood,Red Blood Cells,Pus cells (Leukocytes),Epithelial cells,Crystals,Cast,Bacteria,Yeast Cells,Nitrate,URINE KETONE,URINE PROTEIN,Leucocyte Esterase,Bile Pigments (Bilirubin),Others - Urine,Volume - Urine"
+URINE SUGAR,Lab Atoms,300,281,All,URINE SPOT SODIUM (1):URINE SPOT SODIUM
+Urobilinogen,Lab Atoms,300,196,All,URINE SUGAR (1):URINE SUGAR
+Valproic Acid Sodium Valporate,Lab Atoms,2487,196,All,Urobilinogen (1):Urobilinogen
+Vancomycin,Lab Atoms,16070,1625,All,Valproic Acid Sodium Valporate (1):Valproic Acid Sodium Valporate
+VDRL CSF,Lab Atoms,300,11760,All,Vancomycin (1):Vancomycin
+VGCC Antibody Voltage Gated Calcium Channel,Lab Atoms,32400,224,All,VDRL CSF (1):VDRL CSF
+VGKC (LG1 and CASPR2) Antibody Autoimmune encephalitis CSF,Lab Atoms,21600,19992,All,VGCC Antibody Voltage Gated Calcium Channel (1):VGCC Antibody Voltage Gated Calcium Channel
+VGKC (LG1 And CASPR2) Antibody Autoimmune Encephalitis Serum,Lab Atoms,21430,15680,All,VGKC (LG1 and CASPR2) Antibody Autoimmune encephalitis CSF (1):VGKC (LG1 and CASPR2) Antibody Autoimmune encephalitis CSF
+Vitamin A Retinol,Lab Atoms,2400,15680,All,VGKC (LG1 And CASPR2) Antibody Autoimmune Encephalitis Serum (1):VGKC (LG1 And CASPR2) Antibody Autoimmune Encephalitis Serum
+Vitamin B1 Thiamine,Lab Atoms,5500,1372,All,Vitamin A Retinol (1):Vitamin A Retinol
+Vitamin B12 Active Holo Transcobalamin,Lab Atoms,1910,3450,All,Vitamin B1 Thiamine (1):Vitamin B1 Thiamine
+Vitamin B12 Cyanocobalamin,Lab Atoms,830,430,All,Vitamin B12 Active Holo Transcobalamin (1):Vitamin B12 Active Holo Transcobalamin
+Vitamin B2 Riboflavin,Lab Atoms,5000,277,All,Vitamin B12 Cyanocobalamin (1):Vitamin B12 Cyanocobalamin
+Vitamin B3 (Niacin),Lab Atoms,11400,3136,All,Vitamin B2 Riboflavin (1):Vitamin B2 Riboflavin
+Vitamin B6 Pyridoxal Phosphate Blood,Lab Atoms,5000,7448,All,Vitamin B3 (Niacin) (1):Vitamin B3 (Niacin)
+Vitamin C Ascorbic Acid,Lab Atoms,2860,1679,All,Vitamin B6 Pyridoxal Phosphate Blood (1):Vitamin B6 Pyridoxal Phosphate Blood
+Vitamin D Total-25 Hydroxy,Lab Atoms,830,1679,All,Vitamin C Ascorbic Acid (1):Vitamin C Ascorbic Acid
+Vitamin D-125-Dihydroxy,Lab Atoms,4520,301,All,Vitamin D Total-25 Hydroxy (1):Vitamin D Total-25 Hydroxy
+Vitamin E Tocopherol,Lab Atoms,6670,3346,All,Vitamin D-125-Dihydroxy (1):Vitamin D-125-Dihydroxy
+Vitamin K1,Lab Atoms,10710,4182,All,Vitamin E Tocopherol (1):Vitamin E Tocopherol
+VMA Vanillyl Mandelic Acid Urine 24H,Lab Atoms,4790,7840,All,Vitamin K1 (1):Vitamin K1
+Voriconazole,Lab Atoms,8670,3450,All,VMA Vanillyl Mandelic Acid Urine 24H (1):VMA Vanillyl Mandelic Acid Urine 24H
+VRE Screen Vancomycin Resistant Enterococci perianal swab,Lab Atoms,2700,5769,All,Voriconazole (1):Voriconazole
+Vw-Von Willebrand Antigen Citrated Plasma,Lab Atoms,13599,1869,All,VRE Screen Vancomycin Resistant Enterococci perianal swab (1):VRE Screen Vancomycin Resistant Enterococci perianal swab
+VZV-Varicella Zoster Virus DNA detection by PCR Amniotic fluid,Lab Atoms,8910,8886,All,Vw-Von Willebrand Antigen Citrated Plasma (1):Vw-Von Willebrand Antigen Citrated Plasma
+VZV-Varicella Zoster Virus DNA Detection By PCR Blood,Lab Atoms,5000,5880,Female,VZV-Varicella Zoster Virus DNA detection by PCR Amniotic fluid (1):VZV-Varicella Zoster Virus DNA detection by PCR Amniotic fluid
+VZV-Varicella Zoster Virus DNA detection by PCR CSF,Lab Atoms,8910,3136,All,VZV-Varicella Zoster Virus DNA Detection By PCR Blood (1):VZV-Varicella Zoster Virus DNA Detection By PCR Blood
+VZV-Varicella Zoster Virus DNA detection by PCR CVS,Lab Atoms,8910,5880,All,VZV-Varicella Zoster Virus DNA detection by PCR CSF (1):VZV-Varicella Zoster Virus DNA detection by PCR CSF
+VZV-Varicella Zoster Virus DNA detection by PCR Vesicle fluid / swab,Lab Atoms,8910,5880,Female,VZV-Varicella Zoster Virus DNA detection by PCR CVS (1):VZV-Varicella Zoster Virus DNA detection by PCR CVS
+VZV-Varicella Zoster Virus IgG Antibody,Lab Atoms,2380,5880,All,VZV-Varicella Zoster Virus DNA detection by PCR Vesicle fluid / swab (1):VZV-Varicella Zoster Virus DNA detection by PCR Vesicle fluid / swab
+VZV-Varicella Zoster Virus IgM Antibody,Lab Atoms,2670,1792,All,VZV-Varicella Zoster Virus IgG Antibody (1):VZV-Varicella Zoster Virus IgG Antibody
+Warfarin Sensitivity CYP2C9*2 CYP2C9*3 &VKORC1 Mutation,Lab Atoms,32680,1792,All,VZV-Varicella Zoster Virus IgM Antibody (1):VZV-Varicella Zoster Virus IgM Antibody
+Water Chemical Analysis,Lab Atoms,3750,23912,All,Warfarin Sensitivity CYP2C9*2 CYP2C9*3 &VKORC1 Mutation (1):Warfarin Sensitivity CYP2C9*2 CYP2C9*3 &VKORC1 Mutation
+Water Culture For Coliforms,Lab Atoms,1000,3528,All,Water Chemical Analysis (1):Water Chemical Analysis
+Water Culture Test,Lab Atoms,300,673,All,Water Culture For Coliforms (1):Water Culture For Coliforms
+WBC:Total & Differential Counts Leucocytes Body Fluids,Lab Atoms,690,228,All,Water Culture Test (1):Water Culture Test
+WBC-Total Counts Leucocytes,Lab Atoms,330,281,All,WBC:Total & Differential Counts Leucocytes Body Fluids (1):WBC:Total & Differential Counts Leucocytes Body Fluids
+WBC-Total Counts Leucocytes Body Fluids,Lab Atoms,350,200,All,WBC-Total Counts Leucocytes (1):WBC-Total Counts Leucocytes
+Weil Felix Test,Lab Atoms,1420,224,All,WBC-Total Counts Leucocytes Body Fluids (1):WBC-Total Counts Leucocytes Body Fluids
+West Nile Virus IgG,Lab Atoms,8710,953,All,Weil Felix Test (1):Weil Felix Test
+West Nile Virus IgM,Lab Atoms,8710,6370,All,West Nile Virus IgG (1):West Nile Virus IgG
+West Nile Virus PCR,Lab Atoms,13390,6370,All,West Nile Virus IgM (1):West Nile Virus IgM
+Whole Exome Sequencing 50MB(80-100x),Lab Atoms,89290,9800,All,West Nile Virus PCR (1):West Nile Virus PCR
+Whole Mitochondrial Genome Sequencing,Lab Atoms,42860,78400,All,Whole Exome Sequencing 50MB(80-100x) (1):Whole Exome Sequencing 50MB(80-100x)
+Widal Profile,Organ Health,410,31360,All,Whole Mitochondrial Genome Sequencing (1):Whole Mitochondrial Genome Sequencing
+X And Y (Sex Mismatch) by FISH Bone Marrow Transplant Blood,Lab Atoms,11880,183,All,"Widal Profile (4):Typhi O,Typhi H,Typhi AH,Typhi BH"
+X And Y (Sex Mismatch) by FISH Bone Marrow Transplant Bone Marrow,Lab Atoms,11880,8036,All,X And Y (Sex Mismatch) by FISH Bone Marrow Transplant Blood (1):X And Y (Sex Mismatch) by FISH Bone Marrow Transplant Blood
+Y Chromosome Microdeletion Analysis 16 STS Markers (only For Males) Blood,Lab Atoms,18210,8036,All,X And Y (Sex Mismatch) by FISH Bone Marrow Transplant Bone Marrow (1):X And Y (Sex Mismatch) by FISH Bone Marrow Transplant Bone Marrow
+Yersinia Enterocolitica Culture Only Stool,Lab Atoms,4020,13328,Male,Y Chromosome Microdeletion Analysis 16 STS Markers (only For Males) Blood (1):Y Chromosome Microdeletion Analysis 16 STS Markers (only For Males) Blood
+Yo Antibody Neuronal Antibody For Paraneoplastic Syndromes,Lab Atoms,7500,2939,All,Yersinia Enterocolitica Culture Only Stool (1):Yersinia Enterocolitica Culture Only Stool
+ZAP-70,Lab Atoms,14730,4704,All,Yo Antibody Neuronal Antibody For Paraneoplastic Syndromes (1):Yo Antibody Neuronal Antibody For Paraneoplastic Syndromes
+Zika Virus Serum Or Urine,Lab Atoms,17410,10780,All,ZAP-70 (1):ZAP-70
+Zinc,Lab Atoms,2630,12740,All,Zika Virus Serum Or Urine (1):Zika Virus Serum Or Urine
+,,,223,All,Zinc (1):Zinc
